@@ -34,7 +34,7 @@ Hostinger 연결 위치: hPanel → 웹사이트 대시보드 → Advanced → G
 ## 운영 전 체크리스트
 
 - [ ] 대괄호 `[ ]` 자리표시자를 실제 정보로 교체 — 한국어·영어 모두 (푸터 회사 정보, 사례, 인사이트 날짜 등)
-- [ ] 문의 폼 수신 주소 연결 — 현재는 데모 모드라 **전송되지 않습니다** (`contact.html`, `en/contact.html`의 `data-endpoint`)
+- [x] 문의 폼 수신 연결 — `contact.php`(PHP mail)로 drtk@wedoax.com에 발송. push 후 운영 사이트에서 실제 수신 1회 확인 필요
 - [ ] 개인정보처리방침 페이지 필요 여부 확인
 - [ ] 대표 프로필 사진 추가 (`about.html`, `en/about.html`)
 

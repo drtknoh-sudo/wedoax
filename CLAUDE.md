@@ -10,6 +10,7 @@
 - 한국어 6페이지 + 영어 6페이지(`en/`), 헤더 언어 선택 메뉴, 9-Cell·필터·FAQ·폼 인터랙션
 - GitHub `drtknoh-sudo/wedoax` main → Hostinger 자동 배포 → wedoax.com 라이브 중
 - `.htaccess`로 `.md` 문서와 `.git` 공개 차단, 폴더 목록 차단
+- 문의 폼 실제 전송: `contact.php`(Hostinger PHP mail)가 한국어·영어 폼을 받아 `drtk@wedoax.com`으로 메일 발송. 허니팟 + 제출 시간 검사로 스팸 차단 (2026-12-10)
 
 **사용자(DR. TK)가 결정한 디자인 방향 — 바꾸지 말 것**
 - 레퍼런스: skax.co.kr 방향(다크 시네마틱 히어로, 굵은 Pretendard, 다크/화이트 교차, 이미지형 타일). 단 SK의 로고·색·이미지는 쓰지 않는다.
@@ -17,7 +18,7 @@
 - 메뉴 4개(About, Work, Insight, FAQ) + "프로젝트 문의하기" 버튼 + 언어 선택(한국어/영어, 영어판은 KOR/ENG).
 
 **다음 작업 (우선순위 순)**
-1. 문의 폼 실제 전송 연결 — 현재 데모 모드(전송 안 됨). Hostinger는 PHP를 지원하므로 `contact.php`(메일 발송) 방식도 가능. 방식은 사용자에게 먼저 확인.
+1. ~~문의 폼 실제 전송 연결~~ — 완료(`contact.php`, 아래 "문의 폼 연동" 참고). 운영 서버(wedoax.com)에서 실제 수신 테스트를 1회 하고, 메일이 스팸함으로 가면 Hostinger 이메일의 SPF/DKIM 설정을 확인한다.
 2. 자리표시자 `[ ]`를 실제 정보로 교체(한국어·영어 동시). 값은 사용자에게 받는다.
 3. 개인정보처리방침 페이지 필요 여부 확인 및 작성(법무 검토 전제).
 4. 개선 후보: 모바일 햄버거 메뉴, Insight 글 상세, OG 이미지·sitemap.xml·robots.txt, 방문 분석.
@@ -82,6 +83,7 @@
 index.html        홈 (히어로, Services, How we work, AIDX 9-Cell, Work, Insight, CTA)
 about.html        회사 소개, 서비스 상세, 9-Cell 프레임워크, 일하는 원칙, 대표 소개
 work.html         프로젝트 사례 (분야 필터)
+contact.php       문의 폼 수신(PHP mail → drtk@wedoax.com). 받는 주소는 파일 상단 RECIPIENT 상수
 insight.html      인사이트 목록 (분류 탭)
 faq.html          자주 묻는 질문 (<details> 아코디언)
 contact.html      프로젝트 문의 폼
@@ -117,7 +119,7 @@ CNAME             GitHub Pages 커스텀 도메인 (Hostinger에서는 미사용
 1. **AIDX 9-Cell** — `[data-matrix]` 안의 `button.cell` 클릭 시 주 유형 선택, 행·열 라벨 강조, 캡션 갱신. 보조 유형은 `data-secondary` 값(현재 `S·P`).
 2. **필터** — `[data-filter-group="대상 id"]` 안의 `[data-filter]` 버튼이 대상 안의 `[data-cat]` 요소를 숨기고 보인다. Work(칩)와 Insight(탭)가 같은 코드를 쓴다. 새 항목은 `data-cat` 값만 맞추면 된다.
 3. **FAQ** — `<details name="faq">`로 한 번에 하나만 열림. 구형 브라우저용 보조 코드 포함.
-4. **문의 폼** — `#contact-form`의 `data-endpoint`로 POST(FormData). 아래 "문의 폼 연동" 참고.
+4. **문의 폼** — `#contact-form`의 `data-endpoint`(한국어 `contact.php`, 영어 `../contact.php`)로 POST(FormData). 페이지 로드 시 숨은 `ts` 필드에 현재 시각을 넣는다(봇 판별용). 아래 "문의 폼 연동" 참고.
 
 ## 해야 할 일 (TODO)
 
@@ -132,13 +134,13 @@ CNAME             GitHub Pages 커스텀 도메인 (Hostinger에서는 미사용
 
 내용을 채울 때 확인되지 않은 수치·고객명·성과를 지어내지 않는다. 모르면 자리표시자로 남기고 사용자에게 묻는다.
 
-### 2. 문의 폼 연동 (중요)
-현재 `data-endpoint=""`(데모 모드): 폼을 보내도 **어디에도 전송되지 않고** 완료 화면만 보인다. 운영 전에 수신 방식을 정해야 한다. 예:
-- 폼 수신 SaaS(Formspree, Getform 등)의 POST 주소를 `data-endpoint`에 넣기 (JSON 응답 `res.ok` 기준으로 처리됨)
-- 직접 만든 API / 서버리스 함수(Cloudflare Workers, Vercel Functions 등)
-- 어떤 방식을 쓸지는 사용자에게 확인한다. 스팸 방지(허니팟 필드 등)도 함께 검토.
-필드 name: `language(ko|en, hidden), name, organization, email, phone, type, budget, timeline, message, privacy_agree`
-한국어·영어 폼 모두 같은 `data-endpoint`를 쓴다. `language` 값으로 어느 언어판에서 온 문의인지 구분한다.
+### 2. 문의 폼 연동 — 완료 (2026-12-10)
+- 수신: 저장소 루트의 `contact.php`. 한국어 폼은 `data-endpoint="contact.php"`, 영어 폼은 `"../contact.php"`로 같은 파일에 POST한다. `data-endpoint`를 비우면 전송하지 않는 데모 모드로 돌아간다.
+- 메일: PHP `mail()`로 `RECIPIENT`(현재 `drtk@wedoax.com`)에 발송. 보내는 주소 `no-reply@wedoax.com`, Reply-To는 문의자 이메일이라 메일 앱에서 바로 답장하면 문의자에게 간다. 제목 `[wedoax.com 문의] 유형 — 이름` (영어판은 `[wedoax.com inquiry] …`). 받는 주소를 바꾸려면 `contact.php` 상단 상수만 수정.
+- 응답: 성공 `200 {"ok":true}`, 입력 누락 `400`, 메일 실패 `500` → main.js가 `res.ok`로 완료/오류 화면을 가른다.
+- 스팸 방지: (1) 허니팟 `website` 필드(`.hp`로 화면 밖, `tabindex=-1`) — 채워지면 조용히 200으로 버림. (2) `ts`(페이지 로드 시각)로부터 3초 안에 제출되면 봇으로 간주. (3) `Origin` 헤더가 있으면 wedoax.com인지 확인.
+- 필드 name: `language(ko|en, hidden), name, organization, email, phone, type, budget, timeline, message, privacy_agree, website(허니팟), ts(hidden)`. `language` 값으로 어느 언어판에서 온 문의인지 구분한다.
+- 테스트: `python3 -m http.server`는 PHP를 실행하지 못한다(폼 전송 시 501). 로컬에 PHP가 있으면 `php -S localhost:8000`으로 확인하되 `mail()`은 보통 로컬에서 실패한다. 실제 수신 테스트는 push 후 wedoax.com/contact.html에서 한다.
 
 ### 3. 법적 고지 확인
 문의 폼이 개인정보를 수집하므로 개인정보처리방침 페이지와 푸터 링크가 필요한지 확인한다 (개인정보 보호법). 문구는 법무 검토 후 확정.
@@ -155,6 +157,7 @@ CNAME             GitHub Pages 커스텀 도메인 (Hostinger에서는 미사용
 python3 -m http.server 8000   # 저장소 루트에서 실행 후 http://localhost:8000
 ```
 - `file://`로 직접 열면 브라우저 보안 정책 때문에 웹폰트가 로드되지 않을 수 있다. 로컬 서버로 확인한다.
+- 문의 폼 전송은 PHP가 필요해 위 Python 서버에서는 동작하지 않는다(오류 화면이 뜬다). 화면·검증만 로컬에서 보고, 실제 전송은 운영 서버에서 확인한다.
 - 수정 후 한국어 6개 + 영어 6개 페이지를 데스크톱(1440px)과 모바일(375px)에서 확인하고, 콘솔 오류가 없는지 본다. 언어 선택 링크가 같은 페이지의 다른 언어판으로 가는지도 확인한다.
 
 ## 배포

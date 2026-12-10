@@ -74,6 +74,8 @@
     var error = document.getElementById('contact-error');
     var submitBtn = form.querySelector('[type="submit"]');
     var endpoint = form.getAttribute('data-endpoint');
+    var ts = form.querySelector('input[name="ts"]');
+    if (ts) ts.value = String(Date.now()); // contact.php가 너무 빨리 제출된 폼(봇)을 걸러내는 데 쓴다
 
     function showSent() {
       form.hidden = true;
@@ -86,7 +88,7 @@
       if (!form.checkValidity()) { form.reportValidity(); return; }
       error.hidden = true;
 
-      // TODO: set data-endpoint on #contact-form (see CLAUDE.md → 문의 폼 연동).
+      // data-endpoint가 비어 있으면 데모 모드 (CLAUDE.md → 문의 폼 연동).
       if (!endpoint) {
         console.warn('[contact-form] data-endpoint가 비어 있어 전송하지 않았습니다. (데모 모드)');
         showSent();

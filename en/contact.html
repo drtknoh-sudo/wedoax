@@ -78,9 +78,12 @@
       </aside>
 
       <div class="contact-panel">
-        <!-- data-endpoint: same receiver as ../contact.html. Empty = demo mode (nothing is sent). See CLAUDE.md -->
-        <form class="form" id="contact-form" data-endpoint="" novalidate>
+        <!-- data-endpoint: same PHP receiver as ../contact.html (../contact.php). Empty = demo mode (nothing is sent). See CLAUDE.md -->
+        <form class="form" id="contact-form" data-endpoint="../contact.php" novalidate>
           <input type="hidden" name="language" value="en">
+          <input type="hidden" name="ts" value="">
+          <!-- Honeypot: invisible anti-spam field. If filled, contact.php silently drops the submission -->
+          <div class="hp" aria-hidden="true"><label for="f-website">Website</label><input class="input" id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
           <div class="form-grid">
             <div class="field"><label for="f-name">Name <span class="req">*</span></label><input class="input" id="f-name" name="name" type="text" required autocomplete="name" placeholder="Your name"></div>
             <div class="field"><label for="f-org">Company / Organization</label><input class="input" id="f-org" name="organization" type="text" autocomplete="organization" placeholder="Company name"></div>

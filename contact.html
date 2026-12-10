@@ -78,9 +78,12 @@
       </aside>
 
       <div class="contact-panel">
-        <!-- data-endpoint: 폼 수신 주소(POST). 비어 있으면 전송하지 않고 완료 화면만 보여 주는 데모 모드입니다. CLAUDE.md 참고 -->
-        <form class="form" id="contact-form" data-endpoint="" novalidate>
+        <!-- data-endpoint: 문의 수신 PHP(contact.php, 저장소 루트). 비우면 전송하지 않고 완료 화면만 보여 주는 데모 모드. CLAUDE.md 참고 -->
+        <form class="form" id="contact-form" data-endpoint="contact.php" novalidate>
           <input type="hidden" name="language" value="ko">
+          <input type="hidden" name="ts" value="">
+          <!-- 허니팟: 사람에게는 보이지 않는 스팸 방지 필드. 채워지면 contact.php가 조용히 버린다 -->
+          <div class="hp" aria-hidden="true"><label for="f-website">Website</label><input class="input" id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
           <div class="form-grid">
             <div class="field"><label for="f-name">이름 <span class="req">*</span></label><input class="input" id="f-name" name="name" type="text" required autocomplete="name" placeholder="홍길동"></div>
             <div class="field"><label for="f-org">회사 · 기관명</label><input class="input" id="f-org" name="organization" type="text" autocomplete="organization" placeholder="회사명"></div>
