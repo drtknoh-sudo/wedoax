@@ -9,6 +9,9 @@
   <meta property="og:site_name" content="WEDOAX · AIDX Modeling Studio">
   <meta property="og:title" content="프로젝트 문의하기 — AIDX Modeling Studio">
   <meta property="og:url" content="https://wedoax.com/contact.html">
+  <meta property="og:locale" content="ko_KR">
+  <link rel="alternate" hreflang="ko" href="https://wedoax.com/contact.html">
+  <link rel="alternate" hreflang="en" href="https://wedoax.com/en/contact.html">
   <meta name="theme-color" content="#0D0E11">
   <link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
@@ -31,7 +34,13 @@
         <a href="faq.html">FAQ</a>
       </nav>
     </div>
-    <a class="btn btn--primary btn--sm" href="contact.html" aria-current="page">프로젝트 문의하기</a>
+    <div class="site-header__right">
+      <a class="btn btn--primary btn--sm" href="contact.html" aria-current="page">프로젝트 문의하기</a>
+      <nav class="lang" aria-label="Language">
+        <span class="lang__label" aria-hidden="true">Language</span>
+        <span class="lang__opts"><a href="contact.html" hreflang="ko" aria-current="true">한국어</a><span aria-hidden="true">/</span><a href="en/contact.html" hreflang="en">영어</a></span>
+      </nav>
+    </div>
   </div>
 </header>
 
@@ -71,6 +80,7 @@
       <div class="contact-panel">
         <!-- data-endpoint: 폼 수신 주소(POST). 비어 있으면 전송하지 않고 완료 화면만 보여 주는 데모 모드입니다. CLAUDE.md 참고 -->
         <form class="form" id="contact-form" data-endpoint="" novalidate>
+          <input type="hidden" name="language" value="ko">
           <div class="form-grid">
             <div class="field"><label for="f-name">이름 <span class="req">*</span></label><input class="input" id="f-name" name="name" type="text" required autocomplete="name" placeholder="홍길동"></div>
             <div class="field"><label for="f-org">회사 · 기관명</label><input class="input" id="f-org" name="organization" type="text" autocomplete="organization" placeholder="회사명"></div>

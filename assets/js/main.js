@@ -117,7 +117,7 @@
       again.addEventListener('click', function () {
         sent.hidden = true;
         form.hidden = false;
-        form.querySelector('input, textarea').focus();
+        form.querySelector('.input').focus();
       });
     }
   }

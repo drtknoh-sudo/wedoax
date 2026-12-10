@@ -7,7 +7,7 @@
 - 회사명: 위두에이엑스 (WEDOAX)
 - 브랜드: AIDX Modeling Studio — 인공지능 전환(AX) 컨설팅 및 구축·외주 대행
 - 도메인: wedoax.com
-- 성격: 회사 소개용 정적 웹사이트 (6페이지). 모든 상담·프로젝트는 온라인 진행.
+- 성격: 회사 소개용 정적 웹사이트 (6페이지 × 한국어/영어 2개 언어). 모든 상담·프로젝트는 온라인 진행.
 - 디자인 원본: Claude 디자인 캔버스 "wedoax.com — AIDX Modeling 웹사이트" (다크 시네마틱 히어로 + 다크/화이트 교차 섹션, Pretendard).
 
 ## 기술 스택과 원칙
@@ -15,8 +15,42 @@
 - 순수 HTML + CSS + JavaScript. 빌드 도구·프레임워크·npm 의존성 없음. 사용자가 요청하기 전에는 프레임워크(React, Next.js 등)나 빌드 단계를 추가하지 않는다.
 - CSS는 `assets/css/style.css` 한 파일. 색·폰트·여백은 `:root` 토큰만 바꿔서 조정한다. 페이지 HTML에 인라인 `style` 속성을 넣지 않는다.
 - JS는 `assets/js/main.js` 한 파일, 외부 라이브러리 없음.
-- 헤더와 푸터는 6개 HTML에 동일하게 복제되어 있다. 메뉴·로고·회사 정보를 바꿀 때는 **6개 파일 모두** 같이 수정한다. (현재 메뉴의 `aria-current="page"`만 페이지별로 다름)
+- 헤더와 푸터는 각 HTML에 복제되어 있다. 메뉴·로고·회사 정보를 바꿀 때는 **한국어 6개 + 영어 6개, 12개 파일 모두** 같이 수정한다. (페이지별로 다른 것은 메뉴의 `aria-current="page"`와 언어 선택 링크뿐)
 - 일러스트는 모두 `assets/img/*.svg` (장식용, `alt=""` + `aria-hidden="true"`). 사진을 쓸 때는 `assets/img/`에 넣고 의미 있는 `alt`를 단다.
+
+## 다국어 (한국어 원본 → 영어 번역) — 반드시 지킬 규칙
+
+- **한국어가 원본(source of truth)이다.** 루트의 `*.html`이 한국어, `en/*.html`이 영어 번역본이다. 두 언어는 파일 이름과 HTML 구조(섹션 순서, 클래스, `data-*` 속성, 이미지)가 1:1로 같아야 한다.
+- **한국어 페이지를 바꾸면 같은 커밋에서 `en/`의 같은 파일도 똑같이 바꾼다.** 문구는 번역하고, 구조·클래스·이미지·링크 변경은 그대로 옮긴다. 새 한국어 페이지를 만들면 `en/`에도 같은 이름으로 만든다. 사용자가 "한국어만"이라고 명시하지 않는 한 영어를 빠뜨리지 않는다.
+- 작업을 마치기 전에 확인: `for f in *.html; do [ -f "en/$f" ] || echo "영어 없음: $f"; done` 그리고 두 파일의 섹션 수가 같은지 본다.
+- 영어 파일 차이점: `<html lang="en">`, 자산 경로는 `../assets/…`, `og:locale` = `en_US`, 폼의 `<input type="hidden" name="language" value="en">`.
+- 각 페이지 `<head>`에는 `hreflang="ko"`/`hreflang="en"` 대체 링크가 서로를 가리킨다. 새 페이지에도 넣는다.
+- 번역 원칙: 직역보다 영어권 B2B 독자에게 자연스러운 문장. 고유명사·서비스명은 아래 용어집을 따른다. 한국어에 없는 내용을 영어에 추가하지 않는다. 대괄호 자리표시자도 영어로 옮긴다(예: `[대표자명]` → `[Name]`).
+
+### 언어 선택 메뉴 (헤더 오른쪽, "프로젝트 문의하기" 버튼 옆)
+
+- 한국어 페이지: `Language` 아래 `한국어 / 영어` — 현재 언어(한국어)에 `aria-current="true"`.
+- 영어 페이지: `Language` 아래 `KOR / ENG` — 현재 언어(ENG)에 `aria-current="true"`.
+- 링크는 **같은 페이지의 다른 언어판**으로 연결한다: `about.html` ↔ `en/about.html` (영어 쪽에서는 `../about.html`).
+- 스타일: `.lang`, `.lang__label`, `.lang__opts` (style.css). 마우스를 올리면 `--glow` 색으로 바뀐다.
+
+### 용어집 (KO → EN)
+
+| 한국어 | English |
+|---|---|
+| 프로젝트 문의하기 | Start a Project |
+| AX 진단 | AX Diagnosis |
+| 전략기획 · AX 로드맵 | Strategy · AX Roadmap |
+| 구축 · 외주 대행 | Build · Outsourced Delivery |
+| 데이터 구축 | Data Engineering |
+| AI 검색 최적화 | AI Search Optimization |
+| 프로젝트 사례 | Case Studies |
+| 인사이트 | Insights |
+| 규제 · 거버넌스 / 구축 노트 | Regulation · Governance / Build Notes |
+| AI 기본법 | Korea's AI Basic Act (첫 언급), AI Basic Act |
+| 진단 결과 주 유형 / 보조 유형 | Primary type (diagnosis result) / Secondary type |
+| 위두에이엑스 | WEDOAX (위두에이엑스) |
+| 대표 / 사업자등록번호 | Representative / Business Registration No. |
 
 ## 파일 구조
 
@@ -27,6 +61,7 @@ work.html         프로젝트 사례 (분야 필터)
 insight.html      인사이트 목록 (분류 탭)
 faq.html          자주 묻는 질문 (<details> 아코디언)
 contact.html      프로젝트 문의 폼
+en/               위 6개 페이지의 영어판 (파일 이름 동일)
 assets/css/style.css
 assets/js/main.js
 assets/img/       SVG 일러스트, 로고 마크(파비콘)
@@ -62,7 +97,7 @@ CNAME             GitHub Pages 커스텀 도메인 (wedoax.com)
 ## 해야 할 일 (TODO)
 
 ### 1. 실제 정보로 바꿔야 하는 자리표시자
-대괄호 `[ ]` 표기는 모두 실제 값으로 교체해야 한다. 찾기: `grep -rn "\[" --include=*.html .`
+대괄호 `[ ]` 표기는 모두 실제 값으로 교체해야 한다. 찾기: `grep -rn "\[" --include=*.html .` — 영어판(`en/`)의 같은 자리도 함께 채운다.
 - 푸터(6개 파일): `[대표자명]`, `[000-00-00000]`(사업자등록번호), `[대표 이메일]`
 - contact.html: `[N영업일]`, `[보유 기간]`, `[대표 이메일]` (mailto 링크로)
 - about.html: `[약력과 주요 경력…]`, 프로필 사진 자리(`.principal__photo`)
@@ -77,7 +112,8 @@ CNAME             GitHub Pages 커스텀 도메인 (wedoax.com)
 - 폼 수신 SaaS(Formspree, Getform 등)의 POST 주소를 `data-endpoint`에 넣기 (JSON 응답 `res.ok` 기준으로 처리됨)
 - 직접 만든 API / 서버리스 함수(Cloudflare Workers, Vercel Functions 등)
 - 어떤 방식을 쓸지는 사용자에게 확인한다. 스팸 방지(허니팟 필드 등)도 함께 검토.
-필드 name: `name, organization, email, phone, type, budget, timeline, message, privacy_agree`
+필드 name: `language(ko|en, hidden), name, organization, email, phone, type, budget, timeline, message, privacy_agree`
+한국어·영어 폼 모두 같은 `data-endpoint`를 쓴다. `language` 값으로 어느 언어판에서 온 문의인지 구분한다.
 
 ### 3. 법적 고지 확인
 문의 폼이 개인정보를 수집하므로 개인정보처리방침 페이지와 푸터 링크가 필요한지 확인한다 (개인정보 보호법). 문구는 법무 검토 후 확정.
@@ -94,8 +130,10 @@ CNAME             GitHub Pages 커스텀 도메인 (wedoax.com)
 python3 -m http.server 8000   # 저장소 루트에서 실행 후 http://localhost:8000
 ```
 - `file://`로 직접 열면 브라우저 보안 정책 때문에 웹폰트가 로드되지 않을 수 있다. 로컬 서버로 확인한다.
-- 수정 후 6개 페이지를 데스크톱(1440px)과 모바일(375px)에서 확인하고, 콘솔 오류가 없는지 본다.
+- 수정 후 한국어 6개 + 영어 6개 페이지를 데스크톱(1440px)과 모바일(375px)에서 확인하고, 콘솔 오류가 없는지 본다. 언어 선택 링크가 같은 페이지의 다른 언어판으로 가는지도 확인한다.
 
 ## 배포
 
-GitHub Pages(main 브랜치 루트) 기준. `README.md`의 "배포" 참고. 다른 호스팅(Netlify, Vercel, Cloudflare Pages)도 빌드 없이 루트 폴더를 그대로 올리면 된다.
+- **main 브랜치에 push하면 호스팅(Hostinger, wedoax.com)에 자동 반영된다.** 즉 push = 바로 공개. push 전에 로컬 서버로 한국어·영어 페이지를 모두 확인한다.
+- 빌드 단계가 없으므로 저장소 루트가 그대로 사이트 루트(`public_html`)가 된다.
+- `CNAME`, `.nojekyll`은 GitHub Pages용 파일로 Hostinger에서는 쓰이지 않는다(있어도 무해).
