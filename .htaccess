@@ -1,0 +1,13 @@
+# wedoax.com — Hostinger (Apache/LiteSpeed)
+
+# 저장소 내부 문서(README.md, CLAUDE.md 등)는 웹에 공개하지 않는다
+<FilesMatch "\.md$">
+  Order allow,deny
+  Deny from all
+</FilesMatch>
+
+# Git 메타데이터 숨김 (.git, .gitignore)
+RedirectMatch 404 /\.git
+
+# 폴더 목록 노출 금지
+Options -Indexes

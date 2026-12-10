@@ -2,6 +2,30 @@
 
 이 파일은 Claude Code가 이 저장소에서 작업할 때 먼저 읽는 프로젝트 안내서입니다.
 
+## 인수인계 — 현재 상태 (2026-12-10 기준)
+
+이 프로젝트는 claude.ai 대화에서 디자인·초기 개발을 마치고 Claude Code로 옮겨 왔다. **이제 이 저장소의 코드가 원본이다.** 디자인 캔버스는 참고용이며 더 이상 코드와 동기화하지 않는다(캔버스에는 언어 선택 메뉴·영어판이 없다).
+
+**지금까지 된 것**
+- 한국어 6페이지 + 영어 6페이지(`en/`), 헤더 언어 선택 메뉴, 9-Cell·필터·FAQ·폼 인터랙션
+- GitHub `drtknoh-sudo/wedoax` main → Hostinger 자동 배포 → wedoax.com 라이브 중
+- `.htaccess`로 `.md` 문서와 `.git` 공개 차단, 폴더 목록 차단
+
+**사용자(DR. TK)가 결정한 디자인 방향 — 바꾸지 말 것**
+- 레퍼런스: skax.co.kr 방향(다크 시네마틱 히어로, 굵은 Pretendard, 다크/화이트 교차, 이미지형 타일). 단 SK의 로고·색·이미지는 쓰지 않는다.
+- 로고: 3×3 마크 + 두 줄 워드마크 — 위 `AIDX Modeling Studio`(작게), 아래 `WEDOAX`(크게, 블루). 회사명 표기는 `위두에이엑스`.
+- 메뉴 4개(About, Work, Insight, FAQ) + "프로젝트 문의하기" 버튼 + 언어 선택(한국어/영어, 영어판은 KOR/ENG).
+
+**다음 작업 (우선순위 순)**
+1. 문의 폼 실제 전송 연결 — 현재 데모 모드(전송 안 됨). Hostinger는 PHP를 지원하므로 `contact.php`(메일 발송) 방식도 가능. 방식은 사용자에게 먼저 확인.
+2. 자리표시자 `[ ]`를 실제 정보로 교체(한국어·영어 동시). 값은 사용자에게 받는다.
+3. 개인정보처리방침 페이지 필요 여부 확인 및 작성(법무 검토 전제).
+4. 개선 후보: 모바일 햄버거 메뉴, Insight 글 상세, OG 이미지·sitemap.xml·robots.txt, 방문 분석.
+
+**작업 방식**
+- 사용자는 비개발자이며 바이브 코딩으로 진행한다. 변경 전 무엇을 바꿀지 한두 문장으로 설명하고, 끝나면 무엇이 바뀌었는지 쉽게 알려 준다. 답변은 한국어로.
+- push = 즉시 공개. 사용자가 확인을 원하면 push 전에 로컬 미리보기를 먼저 보여 준다.
+
 ## 프로젝트 개요
 
 - 회사명: 위두에이엑스 (WEDOAX)
@@ -66,8 +90,9 @@ assets/css/style.css
 assets/js/main.js
 assets/img/       SVG 일러스트, 로고 마크(파비콘)
 assets/fonts/     PretendardVariable.woff2 (SIL OFL 1.1, Pretendard-OFL.txt)
-CNAME             GitHub Pages 커스텀 도메인 (wedoax.com)
-.nojekyll         GitHub Pages에서 Jekyll 처리 끄기
+.htaccess         Hostinger 서버 설정 (.md·.git 공개 차단, 폴더 목록 차단)
+CNAME             GitHub Pages 커스텀 도메인 (Hostinger에서는 미사용)
+.nojekyll         GitHub Pages에서 Jekyll 처리 끄기 (Hostinger에서는 미사용)
 ```
 
 ## 디자인 토큰 (style.css :root)
