@@ -41,6 +41,7 @@
 - 순수 HTML + CSS + JavaScript. 빌드 도구·프레임워크·npm 의존성 없음. 사용자가 요청하기 전에는 프레임워크(React, Next.js 등)나 빌드 단계를 추가하지 않는다.
 - CSS는 `assets/css/style.css` 한 파일. 색·폰트·여백은 `:root` 토큰만 바꿔서 조정한다. 페이지 HTML에 인라인 `style` 속성을 넣지 않는다.
 - JS는 `assets/js/main.js` 한 파일, 외부 라이브러리 없음.
+- **캐시 버전:** Hostinger CDN이 CSS·JS를 브라우저에 7일간 저장하게 한다(`Cache-Control: max-age=604800`). 그래서 12개 HTML은 `style.css?v=…`, `main.js?v=…`처럼 버전을 붙여 부른다. **style.css나 main.js를 바꾸면 같은 커밋에서 12개 파일의 `?v=` 값을 올린다**(형식 `YYYYMMDD-N`). 안 올리면 재방문자는 새 HTML에 옛 CSS가 섞여 화면이 깨진다.
 - 헤더와 푸터는 각 HTML에 복제되어 있다. 메뉴·로고·회사 정보를 바꿀 때는 **한국어 6개 + 영어 6개, 12개 파일 모두** 같이 수정한다. (페이지별로 다른 것은 메뉴의 `aria-current="page"`와 언어 선택 링크뿐)
 - 일러스트는 모두 `assets/img/*.svg` (장식용, `alt=""` + `aria-hidden="true"`). 예외: 언어 선택 국기는 링크 이름이므로 `alt`에 언어명을 넣는다. 사진을 쓸 때는 `assets/img/`에 넣고 의미 있는 `alt`를 단다.
 
