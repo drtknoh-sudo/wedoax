@@ -65,7 +65,7 @@ h1, h2, h3, p { margin: 0; }
 
 /* ---------- Header ---------- */
 .site-header { position: sticky; top: 0; z-index: 50; background: var(--night); border-bottom: 1px solid var(--line-dark); }
-.site-header__inner { min-height: 80px; padding-block: 8px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 40px; }
+.site-header__inner { min-height: 80px; padding-block: 8px; display: flex; align-items: center; justify-content: space-between; gap: 8px 40px; }
 .site-header__left { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 48px; }
 
 .brand { display: flex; align-items: center; gap: 12px; min-height: 44px; color: #fff; }
@@ -75,17 +75,22 @@ h1, h2, h3, p { margin: 0; }
 .brand__sub b { font-weight: 800; }
 .brand__name { font-size: 17px; font-weight: 700; letter-spacing: .16em; color: var(--glow); }
 
-.site-header__right { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; }
+/* 프로젝트 문의하기 버튼 + 바로 오른쪽 Language — 항상 같은 줄, 세로 가운데 정렬, 오른쪽 끝 */
+.site-header__right { display: flex; flex-wrap: nowrap; align-items: center; gap: 24px; margin-left: auto; }
+.btn__label-short { display: none; } /* 휴대폰(480px 이하)에서만 쓰는 짧은 버튼 문구 */
 
-/* Language switcher — "Language" label over 한국어 / 영어 (KR) or KOR / ENG (EN) */
-.lang { display: flex; flex-direction: column; gap: 2px; line-height: 1; }
+/* Language switcher — "Language" label over two flags (태극기 = 한국어, 성조기 = 영어).
+   Hovering or focusing a flag swaps it for its name: 한국어 / 영어 (KR pages), KOR / ENG (EN pages). */
+.lang { display: flex; flex-direction: column; gap: 5px; line-height: 1; }
 .lang__label { font-size: 11px; font-weight: 600; letter-spacing: .04em; color: var(--fog); }
-.lang__opts { display: flex; align-items: center; gap: 2px; font-size: 14px; color: var(--line-dark); }
-.lang__opts a { display: inline-flex; align-items: center; min-height: 28px; padding: 0 4px; font-weight: 600; color: var(--fog); transition: color .15s; }
-.lang__opts a:first-child { padding-left: 0; }
-.lang__opts a:hover { color: var(--glow); }
-.lang__opts a[aria-current="true"] { color: #fff; font-weight: 700; }
-.lang__opts a[aria-current="true"]:hover { color: var(--glow); }
+.lang__opts { display: flex; align-items: center; gap: 6px; }
+.lang__opts a { display: grid; place-items: center start; min-width: 40px; min-height: 24px; font-size: 13px; font-weight: 700; color: var(--glow); }
+.lang__opts a > * { grid-area: 1 / 1; transition: opacity .18s; }
+.lang__flag { width: 24px; height: 16px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .25); opacity: .65; }
+.lang__opts a[aria-current="true"] .lang__flag { opacity: 1; box-shadow: 0 0 0 1.5px #fff; }
+.lang__text { opacity: 0; white-space: nowrap; }
+.lang__opts a:hover .lang__flag, .lang__opts a:focus-visible .lang__flag { opacity: 0; }
+.lang__opts a:hover .lang__text, .lang__opts a:focus-visible .lang__text { opacity: 1; }
 
 .gnb { display: flex; flex-wrap: wrap; align-items: center; }
 .gnb a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; font-size: 16px; font-weight: 600; color: var(--fog); transition: color .15s; }
@@ -376,6 +381,23 @@ textarea.input { height: auto; padding: 16px 18px; line-height: 1.7; resize: ver
 .sent__actions .btn { min-height: 50px; padding: 0 26px; font-size: 15px; }
 
 /* ---------- Responsive ---------- */
+@media (max-width: 960px) {
+  .site-header__inner { flex-wrap: wrap; gap: 4px 16px; }
+  .site-header__left { display: contents; }
+  .site-header__right { order: 2; }
+  .gnb { order: 3; flex-basis: 100%; margin-left: -16px; }
+}
+@media (max-width: 480px) {
+  /* 360px 폭 휴대폰까지 로고 | 문의하기 + 국기를 한 줄에 */
+  .site-header__inner { column-gap: 10px; }
+  .site-header__right { gap: 10px; }
+  .site-header__right .btn { padding: 0 14px; font-size: 13px; }
+  .lang__opts { gap: 4px; }
+  .lang__opts a { min-width: 0; font-size: 12px; }
+  .btn__label { display: none; }
+  .btn__label-short { display: inline; }
+}
+
 @media (max-width: 720px) {
   .site-header { position: static; }
   .section { padding-block: 80px; }

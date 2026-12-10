@@ -15,7 +15,8 @@
 **사용자(DR. TK)가 결정한 디자인 방향 — 바꾸지 말 것**
 - 레퍼런스: skax.co.kr 방향(다크 시네마틱 히어로, 굵은 Pretendard, 다크/화이트 교차, 이미지형 타일). 단 SK의 로고·색·이미지는 쓰지 않는다.
 - 로고: 3×3 마크 + 두 줄 워드마크 — 위 `AIDX Modeling Studio`(작게), 아래 `WEDOAX`(크게, 블루). 회사명 표기는 `위두에이엑스`.
-- 메뉴 4개(About, Work, Insight, FAQ) + "프로젝트 문의하기" 버튼 + 언어 선택(한국어/영어, 영어판은 KOR/ENG).
+- 메뉴 4개(About, Work, Insight, FAQ) + "프로젝트 문의하기" 버튼 + 언어 선택(국기: 태극기/성조기, 마우스를 올리면 한국어/영어, 영어판은 KOR/ENG 글자로 바뀜).
+- 헤더 오른쪽: "프로젝트 문의하기" 버튼은 오른쪽 위 안쪽, 그 바로 오른쪽에 Language 영역 — 둘은 항상 같은 줄(세로 가운데 정렬)이며 갈라지지 않는다. (2026-12-10 사용자 지시)
 
 **다음 작업 (우선순위 순)**
 1. ~~문의 폼 실제 전송 연결~~ — 완료(`contact.php`, 아래 "문의 폼 연동" 참고). 운영 서버(wedoax.com)에서 실제 수신 테스트를 1회 하고, 메일이 스팸함으로 가면 Hostinger 이메일의 SPF/DKIM 설정을 확인한다.
@@ -41,7 +42,7 @@
 - CSS는 `assets/css/style.css` 한 파일. 색·폰트·여백은 `:root` 토큰만 바꿔서 조정한다. 페이지 HTML에 인라인 `style` 속성을 넣지 않는다.
 - JS는 `assets/js/main.js` 한 파일, 외부 라이브러리 없음.
 - 헤더와 푸터는 각 HTML에 복제되어 있다. 메뉴·로고·회사 정보를 바꿀 때는 **한국어 6개 + 영어 6개, 12개 파일 모두** 같이 수정한다. (페이지별로 다른 것은 메뉴의 `aria-current="page"`와 언어 선택 링크뿐)
-- 일러스트는 모두 `assets/img/*.svg` (장식용, `alt=""` + `aria-hidden="true"`). 사진을 쓸 때는 `assets/img/`에 넣고 의미 있는 `alt`를 단다.
+- 일러스트는 모두 `assets/img/*.svg` (장식용, `alt=""` + `aria-hidden="true"`). 예외: 언어 선택 국기는 링크 이름이므로 `alt`에 언어명을 넣는다. 사진을 쓸 때는 `assets/img/`에 넣고 의미 있는 `alt`를 단다.
 
 ## 다국어 (한국어 원본 → 영어 번역) — 반드시 지킬 규칙
 
@@ -52,18 +53,21 @@
 - 각 페이지 `<head>`에는 `hreflang="ko"`/`hreflang="en"` 대체 링크가 서로를 가리킨다. 새 페이지에도 넣는다.
 - 번역 원칙: 직역보다 영어권 B2B 독자에게 자연스러운 문장. 고유명사·서비스명은 아래 용어집을 따른다. 한국어에 없는 내용을 영어에 추가하지 않는다. 대괄호 자리표시자도 영어로 옮긴다(예: `[대표자명]` → `[Name]`).
 
-### 언어 선택 메뉴 (헤더 오른쪽, "프로젝트 문의하기" 버튼 옆)
+### 언어 선택 메뉴 (헤더 오른쪽, "프로젝트 문의하기" 버튼 바로 오른쪽)
 
-- 한국어 페이지: `Language` 아래 `한국어 / 영어` — 현재 언어(한국어)에 `aria-current="true"`.
-- 영어 페이지: `Language` 아래 `KOR / ENG` — 현재 언어(ENG)에 `aria-current="true"`.
-- 링크는 **같은 페이지의 다른 언어판**으로 연결한다: `about.html` ↔ `en/about.html` (영어 쪽에서는 `../about.html`).
-- 스타일: `.lang`, `.lang__label`, `.lang__opts` (style.css). 마우스를 올리면 `--glow` 색으로 바뀐다.
+- `Language` 라벨 아래 국기 두 개: 태극기(`assets/img/flag-kr.svg`) = 한국어, 성조기(`assets/img/flag-us.svg`) = 영어. 현재 언어의 국기는 흰 테두리, 다른 언어는 살짝 흐리게.
+- 국기에 마우스를 올리거나 키보드로 포커스하면 국기가 사라지고 그 자리에 글자가 `--glow` 색으로 나타난다: 한국어 페이지 `한국어` / `영어`, 영어 페이지 `KOR` / `ENG`.
+- 마크업: `<a …><img class="lang__flag" alt="한국어" …><span class="lang__text" aria-hidden="true">한국어</span></a>` — 링크 이름은 국기 `alt`가 맡고, 호버 글자는 화면 읽기에서 숨긴다. 영어판 링크에는 기존처럼 `aria-label`(한국어/English)과 `lang="ko"`가 있다.
+- 현재 언어에 `aria-current="true"`. 링크는 **같은 페이지의 다른 언어판**으로 연결한다: `about.html` ↔ `en/about.html` (영어 쪽에서는 `../about.html`).
+- 스타일: `.lang`, `.lang__label`, `.lang__opts`, `.lang__flag`, `.lang__text` (style.css). 국기와 글자는 같은 grid 칸에 겹쳐 놓고 opacity로 바꾼다.
+- 반응형 헤더: 960px 초과 — 한 줄(로고·메뉴 | 버튼·Language). 960px 이하 — 1줄 로고 | 버튼·Language, 2줄 메뉴. 480px 이하 — 버튼 문구가 짧아진다(`.btn__label` → `.btn__label-short`: 문의하기 / Contact). 360px 폭까지 한 줄에 들어가고, 그보다 좁으면 버튼·Language가 함께 다음 줄 오른쪽으로 내려간다.
 
 ### 용어집 (KO → EN)
 
 | 한국어 | English |
 |---|---|
 | 프로젝트 문의하기 | Start a Project |
+| 문의하기 (휴대폰 헤더 버튼) | Contact |
 | AX 진단 | AX Diagnosis |
 | 전략기획 · AX 로드맵 | Strategy · AX Roadmap |
 | 구축 · 외주 대행 | Build · Outsourced Delivery |
@@ -90,7 +94,7 @@ contact.html      프로젝트 문의 폼
 en/               위 6개 페이지의 영어판 (파일 이름 동일)
 assets/css/style.css
 assets/js/main.js
-assets/img/       SVG 일러스트, 로고 마크(파비콘)
+assets/img/       SVG 일러스트, 로고 마크(파비콘), 언어 선택 국기(flag-kr.svg 태극기, flag-us.svg 성조기)
 assets/fonts/     PretendardVariable.woff2 (SIL OFL 1.1, Pretendard-OFL.txt)
 .htaccess         Hostinger 서버 설정 (.md·.git 공개 차단, 폴더 목록 차단)
 CNAME             GitHub Pages 커스텀 도메인 (Hostinger에서는 미사용)
