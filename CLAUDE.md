@@ -15,7 +15,7 @@
 **사용자(DR. TK)가 결정한 디자인 방향 — 바꾸지 말 것**
 - 레퍼런스: skax.co.kr 방향(다크 시네마틱 히어로, 굵은 Pretendard, 다크/화이트 교차, 이미지형 타일). 단 SK의 로고·색·이미지는 쓰지 않는다.
 - 로고: 3×3 마크 + 두 줄 워드마크 — 위 `AIDX Modeling Studio`(작게), 아래 `WEDOAX`(크게, 블루). 회사명 표기는 `위두에이엑스`.
-- 메뉴 4개(About, Work, Insight, FAQ) + "프로젝트 문의하기" 버튼 + 언어 선택(국기: 태극기/성조기, 마우스를 올리면 한국어/영어, 영어판은 KOR/ENG 글자로 바뀜).
+- 메뉴 4개(About, Work, Insight, FAQ) + "프로젝트 문의하기" 버튼 + 언어 선택(국기: 태극기/성조기, 마우스를 올리면 글자로 바뀜 — 한국어 페이지는 KOR/ENG, 영어 페이지는 한국어/영어. 그 언어가 필요한 사람이 읽을 수 있게 일부러 반대로 표기, 2026-12-10 사용자 지시).
 - 헤더 오른쪽: "프로젝트 문의하기" 버튼은 오른쪽 위 안쪽, 그 바로 오른쪽에 Language 영역 — 둘은 항상 같은 줄(세로 가운데 정렬)이며 갈라지지 않는다. (2026-12-10 사용자 지시)
 
 **다음 작업 (우선순위 순)**
@@ -57,8 +57,8 @@
 ### 언어 선택 메뉴 (헤더 오른쪽, "프로젝트 문의하기" 버튼 바로 오른쪽)
 
 - `Language` 라벨 아래 국기 두 개: 태극기(`assets/img/flag-kr.svg`) = 한국어, 성조기(`assets/img/flag-us.svg`) = 영어. 현재 언어의 국기는 흰 테두리, 다른 언어는 살짝 흐리게.
-- 국기에 마우스를 올리거나 키보드로 포커스하면 국기가 사라지고 그 자리에 글자가 `--glow` 색으로 나타난다: 한국어 페이지 `한국어` / `영어`, 영어 페이지 `KOR` / `ENG`.
-- 마크업: `<a …><img class="lang__flag" alt="한국어" …><span class="lang__text" aria-hidden="true">한국어</span></a>` — 링크 이름은 국기 `alt`가 맡고, 호버 글자는 화면 읽기에서 숨긴다. 영어판 링크에는 기존처럼 `aria-label`(한국어/English)과 `lang="ko"`가 있다.
+- 국기에 마우스를 올리거나 키보드로 포커스하면 국기가 사라지고 그 자리에 글자가 `--glow` 색으로 나타난다. **표기는 페이지 언어와 반대**: 한국어 페이지 `KOR` / `ENG`, 영어 페이지 `한국어` / `영어`. (다른 언어가 필요한 방문자가 자기 언어로 읽도록 — 바꾸지 말 것)
+- 마크업(양쪽 공통 형식): `<a href="…" hreflang="ko" lang="ko" aria-label="한국어"><img class="lang__flag" alt="KOR" …><span class="lang__text" lang="en" aria-hidden="true">KOR</span></a>` — 링크 이름은 `aria-label`(한국어 / English)이 맡고, 국기 `alt`와 호버 글자는 보이는 표기와 같다. 호버 글자에는 그 글자의 언어를 `lang`으로 단다.
 - 현재 언어에 `aria-current="true"`. 링크는 **같은 페이지의 다른 언어판**으로 연결한다: `about.html` ↔ `en/about.html` (영어 쪽에서는 `../about.html`).
 - 스타일: `.lang`, `.lang__label`, `.lang__opts`, `.lang__flag`, `.lang__text` (style.css). 국기와 글자는 같은 grid 칸에 겹쳐 놓고 opacity로 바꾼다.
 - 반응형 헤더: 960px 초과 — 한 줄(로고·메뉴 | 버튼·Language). 960px 이하 — 1줄 로고 | 버튼·Language, 2줄 메뉴. 480px 이하 — 버튼 문구가 짧아진다(`.btn__label` → `.btn__label-short`: 문의하기 / Contact). 360px 폭까지 한 줄에 들어가고, 그보다 좁으면 버튼·Language가 함께 다음 줄 오른쪽으로 내려간다.
