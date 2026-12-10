@@ -15,7 +15,7 @@
 **사용자(DR. TK)가 결정한 디자인 방향 — 바꾸지 말 것**
 - 레퍼런스: skax.co.kr 방향(다크 시네마틱 히어로, 굵은 Pretendard, 다크/화이트 교차, 이미지형 타일). 단 SK의 로고·색·이미지는 쓰지 않는다.
 - 로고: 3×3 마크 + 두 줄 워드마크 — 위 `AIDX Modeling Studio`(작게), 아래 `WEDOAX`(크게, 블루). 회사명 표기는 `위두에이엑스`.
-- 메뉴 4개(About, Work, Insight, FAQ) + "프로젝트 문의하기" 버튼 + 언어 선택(국기: 태극기/성조기, 마우스를 올리면 글자로 바뀜 — 한국어 페이지는 KOR/ENG, 영어 페이지는 한국어/영어. 그 언어가 필요한 사람이 읽을 수 있게 일부러 반대로 표기, 2026-12-10 사용자 지시).
+- 메뉴 5개(About, Work, Insight, FAQ, Glocalisation — 2026-12-10 사용자 지시로 FAQ 오른쪽에 추가) + "프로젝트 문의하기" 버튼 + 언어 선택(국기: 태극기/성조기, 마우스를 올리면 글자로 바뀜 — 한국어 페이지는 KOR/ENG, 영어 페이지는 한국어/영어. 그 언어가 필요한 사람이 읽을 수 있게 일부러 반대로 표기, 2026-12-10 사용자 지시).
 - 헤더 오른쪽: "프로젝트 문의하기" 버튼은 오른쪽 위 안쪽, 그 바로 오른쪽에 Language 영역 — 둘은 항상 같은 줄(세로 가운데 정렬)이며 갈라지지 않는다. (2026-12-10 사용자 지시)
 
 **다음 작업 (우선순위 순)**
@@ -33,7 +33,7 @@
 - 회사명: 위두에이엑스 (WEDOAX)
 - 브랜드: AIDX Modeling Studio — 인공지능 전환(AX) 컨설팅 및 구축·외주 대행
 - 도메인: wedoax.com
-- 성격: 회사 소개용 정적 웹사이트 (6페이지 × 한국어/영어 2개 언어). 모든 상담·프로젝트는 온라인 진행.
+- 성격: 회사 소개용 정적 웹사이트 (7페이지 × 한국어/영어 2개 언어). 모든 상담·프로젝트는 온라인 진행.
 - 디자인 원본: Claude 디자인 캔버스 "wedoax.com — AIDX Modeling 웹사이트" (다크 시네마틱 히어로 + 다크/화이트 교차 섹션, Pretendard).
 
 ## 기술 스택과 원칙
@@ -41,8 +41,8 @@
 - 순수 HTML + CSS + JavaScript. 빌드 도구·프레임워크·npm 의존성 없음. 사용자가 요청하기 전에는 프레임워크(React, Next.js 등)나 빌드 단계를 추가하지 않는다.
 - CSS는 `assets/css/style.css` 한 파일. 색·폰트·여백은 `:root` 토큰만 바꿔서 조정한다. 페이지 HTML에 인라인 `style` 속성을 넣지 않는다.
 - JS는 `assets/js/main.js` 한 파일, 외부 라이브러리 없음.
-- **캐시 버전:** Hostinger CDN이 CSS·JS를 브라우저에 7일간 저장하게 한다(`Cache-Control: max-age=604800`). 그래서 12개 HTML은 `style.css?v=…`, `main.js?v=…`처럼 버전을 붙여 부른다. **style.css나 main.js를 바꾸면 같은 커밋에서 12개 파일의 `?v=` 값을 올린다**(형식 `YYYYMMDD-N`). 안 올리면 재방문자는 새 HTML에 옛 CSS가 섞여 화면이 깨진다.
-- 헤더와 푸터는 각 HTML에 복제되어 있다. 메뉴·로고·회사 정보를 바꿀 때는 **한국어 6개 + 영어 6개, 12개 파일 모두** 같이 수정한다. (페이지별로 다른 것은 메뉴의 `aria-current="page"`와 언어 선택 링크뿐)
+- **캐시 버전:** Hostinger CDN이 CSS·JS를 브라우저에 7일간 저장하게 한다(`Cache-Control: max-age=604800`). 그래서 14개 HTML은 `style.css?v=…`, `main.js?v=…`처럼 버전을 붙여 부른다. **style.css나 main.js를 바꾸면 같은 커밋에서 14개 파일의 `?v=` 값을 올린다**(형식 `YYYYMMDD-N`). 안 올리면 재방문자는 새 HTML에 옛 CSS가 섞여 화면이 깨진다.
+- 헤더와 푸터는 각 HTML에 복제되어 있다. 메뉴·로고·회사 정보를 바꿀 때는 **한국어 7개 + 영어 7개, 14개 파일 모두** 같이 수정한다. (페이지별로 다른 것은 메뉴의 `aria-current="page"`와 언어 선택 링크뿐)
 - 일러스트는 모두 `assets/img/*.svg` (장식용, `alt=""` + `aria-hidden="true"`). 예외: 언어 선택 국기는 링크 이름이므로 `alt`에 언어명을 넣는다. 사진을 쓸 때는 `assets/img/`에 넣고 의미 있는 `alt`를 단다.
 
 ## 다국어 (한국어 원본 → 영어 번역) — 반드시 지킬 규칙
@@ -61,7 +61,7 @@
 - 마크업(양쪽 공통 형식): `<a href="…" hreflang="ko" lang="ko" aria-label="한국어"><img class="lang__flag" alt="KOR" …><span class="lang__text" lang="en" aria-hidden="true">KOR</span></a>` — 링크 이름은 `aria-label`(한국어 / English)이 맡고, 국기 `alt`와 호버 글자는 보이는 표기와 같다. 호버 글자에는 그 글자의 언어를 `lang`으로 단다.
 - 현재 언어에 `aria-current="true"`. 링크는 **같은 페이지의 다른 언어판**으로 연결한다: `about.html` ↔ `en/about.html` (영어 쪽에서는 `../about.html`).
 - 스타일: `.lang`, `.lang__label`, `.lang__opts`, `.lang__flag`, `.lang__text` (style.css). 국기와 글자는 같은 grid 칸에 겹쳐 놓고 opacity로 바꾼다.
-- 반응형 헤더: 960px 초과 — 한 줄(로고·메뉴 | 버튼·Language). 960px 이하 — 1줄 로고 | 버튼·Language, 2줄 메뉴. 480px 이하 — 버튼 문구가 짧아진다(`.btn__label` → `.btn__label-short`: 문의하기 / Contact). 360px 폭까지 한 줄에 들어가고, 그보다 좁으면 버튼·Language가 함께 다음 줄 오른쪽으로 내려간다.
+- 반응형 헤더: 1080px 초과 — 한 줄(로고·메뉴 | 버튼·Language). 1080px 이하 — 1줄 로고 | 버튼·Language, 2줄 메뉴. (메뉴 5개가 한 줄에 들어가는 최소 폭이 약 1060px이라 960→1080으로 올림) 480px 이하 — 버튼 문구가 짧아진다(`.btn__label` → `.btn__label-short`: 문의하기 / Contact). 360px 폭까지 한 줄에 들어가고, 그보다 좁으면 버튼·Language가 함께 다음 줄 오른쪽으로 내려간다.
 
 ### 용어집 (KO → EN)
 
@@ -80,6 +80,9 @@
 | AI 기본법 | Korea's AI Basic Act (첫 언급), AI Basic Act |
 | 진단 결과 주 유형 / 보조 유형 | Primary type (diagnosis result) / Secondary type |
 | 위두에이엑스 | WEDOAX (위두에이엑스) |
+| 한국 수요 진단 / 매칭 · 랜딩 PMO | Korea Demand Assessment / Matching · Landing PMO |
+| 한국형 공동개발 PMO / 글로벌 공동 진출 PMO | Korea Co-development PMO / Joint Global Expansion PMO |
+| 메이드 인 코리아 / 산업 에너지·탄소 × AX | Made in Korea / Industrial Energy & Carbon × AX |
 | 대표 / 사업자등록번호 | Representative / Business Registration No. |
 
 ## 파일 구조
@@ -91,8 +94,9 @@ work.html         프로젝트 사례 (분야 필터)
 contact.php       문의 폼 수신(PHP mail → drtk@wedoax.com). 받는 주소는 파일 상단 RECIPIENT 상수
 insight.html      인사이트 목록 (분류 탭)
 faq.html          자주 묻는 질문 (<details> 아코디언)
-contact.html      프로젝트 문의 폼
-en/               위 6개 페이지의 영어판 (파일 이름 동일)
+contact.html      프로젝트 문의 폼 (문의 유형에 Glocalisation 포함)
+glocalisation.html Glocalisation — 글로벌 기업·투자자 ↔ 한국 기업 매칭, 기술·자금 유입 → 메이드 인 코리아 → 글로벌 공동 진출 협력 모델과 컨설팅·PMO 서비스 (출처: KLP 사업계획서 대외용 V2, 가격·재무 수치는 넣지 않음)
+en/               위 7개 페이지의 영어판 (파일 이름 동일)
 assets/css/style.css
 assets/js/main.js
 assets/img/       SVG 일러스트, 로고 마크(파비콘), 언어 선택 국기(flag-kr.svg 태극기, flag-us.svg 성조기)
@@ -163,7 +167,7 @@ python3 -m http.server 8000   # 저장소 루트에서 실행 후 http://localho
 ```
 - `file://`로 직접 열면 브라우저 보안 정책 때문에 웹폰트가 로드되지 않을 수 있다. 로컬 서버로 확인한다.
 - 문의 폼 전송은 PHP가 필요해 위 Python 서버에서는 동작하지 않는다(오류 화면이 뜬다). 화면·검증만 로컬에서 보고, 실제 전송은 운영 서버에서 확인한다.
-- 수정 후 한국어 6개 + 영어 6개 페이지를 데스크톱(1440px)과 모바일(375px)에서 확인하고, 콘솔 오류가 없는지 본다. 언어 선택 링크가 같은 페이지의 다른 언어판으로 가는지도 확인한다.
+- 수정 후 한국어 7개 + 영어 7개 페이지를 데스크톱(1440px)과 모바일(375px)에서 확인하고, 콘솔 오류가 없는지 본다. 언어 선택 링크가 같은 페이지의 다른 언어판으로 가는지도 확인한다.
 
 ## 배포
 
