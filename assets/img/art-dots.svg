@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2F5BEA" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#2F5BEA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g)"/>
+  <g fill="#5E8BFF" fill-opacity="0.45">
+    <circle cx="120" cy="120" r="4"/><circle cx="160" cy="120" r="4"/><circle cx="200" cy="120" r="4"/><circle cx="240" cy="120" r="4"/><circle cx="280" cy="120" r="4"/>
+    <circle cx="120" cy="160" r="4"/><circle cx="160" cy="160" r="4"/><circle cx="240" cy="160" r="4"/><circle cx="280" cy="160" r="4"/>
+    <circle cx="120" cy="200" r="4"/><circle cx="200" cy="200" r="4"/><circle cx="240" cy="200" r="4"/>
+    <circle cx="120" cy="240" r="4"/><circle cx="160" cy="240" r="4"/><circle cx="200" cy="240" r="4"/><circle cx="280" cy="240" r="4"/>
+    <circle cx="120" cy="280" r="4"/><circle cx="200" cy="280" r="4"/><circle cx="240" cy="280" r="4"/><circle cx="280" cy="280" r="4"/>
+  </g>
+  <path d="M160 200 L200 160 L280 200 L240 240" fill="none" stroke="#6FD3FF" stroke-width="1.5"/>
+  <g fill="#FFFFFF"><circle cx="160" cy="200" r="5"/><circle cx="200" cy="160" r="5"/><circle cx="280" cy="200" r="5"/></g>
+  <circle cx="240" cy="240" r="7" fill="#6FD3FF"/>
+</svg>

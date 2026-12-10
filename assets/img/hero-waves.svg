@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="hg" cx="74%" cy="46%" r="58%">
+      <stop offset="0" stop-color="#1F47C9" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#132A70" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#0D0E11" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5E8BFF" stop-opacity="0"/>
+      <stop offset="0.42" stop-color="#5E8BFF" stop-opacity="0.85"/>
+      <stop offset="0.72" stop-color="#6FD3FF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.15"/>
+    </linearGradient>
+    <filter id="hb" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="nb" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+    <g id="waves">
+      <path d="M-80 720 C420 820 820 150 1520 300"/>
+      <path d="M-80 730 C420 798 820 176 1520 314"/>
+      <path d="M-80 740 C420 776 820 202 1520 328"/>
+      <path d="M-80 750 C420 754 820 228 1520 342"/>
+      <path d="M-80 760 C420 732 820 254 1520 356"/>
+      <path d="M-80 770 C420 710 820 280 1520 370"/>
+      <path d="M-80 780 C420 688 820 306 1520 384"/>
+      <path d="M-80 790 C420 666 820 332 1520 398"/>
+      <path d="M-80 800 C420 644 820 358 1520 412"/>
+      <path d="M-80 810 C420 622 820 384 1520 426"/>
+      <path d="M-80 820 C420 600 820 410 1520 440"/>
+      <path d="M-80 830 C420 578 820 436 1520 454"/>
+      <path d="M-80 840 C420 556 820 462 1520 468"/>
+      <path d="M-80 850 C420 534 820 488 1520 482"/>
+    </g>
+  </defs>
+  <rect width="1440" height="860" fill="url(#hg)"/>
+  <use href="#waves" fill="none" stroke="url(#hl)" stroke-width="4" opacity="0.55" filter="url(#hb)"/>
+  <use href="#waves" fill="none" stroke="url(#hl)" stroke-width="1.1" opacity="0.95"/>
+  <path d="M1060 250 H1300 M1060 370 H1300 M1060 490 H1300 M1060 250 V490 M1180 250 V490 M1300 250 V490" fill="none" stroke="#5E8BFF" stroke-opacity="0.35"/>
+  <g fill="#5E8BFF" opacity="0.55" filter="url(#nb)">
+    <circle cx="1060" cy="250" r="14"/><circle cx="1180" cy="250" r="14"/><circle cx="1300" cy="250" r="26"/>
+    <circle cx="1060" cy="370" r="14"/><circle cx="1180" cy="370" r="22"/><circle cx="1300" cy="370" r="14"/>
+    <circle cx="1060" cy="490" r="14"/><circle cx="1180" cy="490" r="14"/><circle cx="1300" cy="490" r="14"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="1060" cy="250" r="3"/><circle cx="1180" cy="250" r="3"/><circle cx="1300" cy="250" r="6" fill="#6FD3FF"/>
+    <circle cx="1060" cy="370" r="3"/><circle cx="1180" cy="370" r="5"/><circle cx="1300" cy="370" r="3"/>
+    <circle cx="1060" cy="490" r="3"/><circle cx="1180" cy="490" r="3"/><circle cx="1300" cy="490" r="3"/>
+  </g>
+</svg>

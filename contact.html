@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>프로젝트 문의하기 — WEDOAX · AIDX Modeling Studio</title>
+  <meta name="description" content="AX 진단, 전략기획, 구축·외주 대행, AI-EO 프로젝트를 문의하세요. 모든 상담은 온라인으로 진행됩니다.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WEDOAX · AIDX Modeling Studio">
+  <meta property="og:title" content="프로젝트 문의하기 — AIDX Modeling Studio">
+  <meta property="og:url" content="https://wedoax.com/contact.html">
+  <meta name="theme-color" content="#0D0E11">
+  <link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <div class="site-header__left">
+      <a class="brand" href="index.html" aria-label="AIDX Modeling Studio 홈">
+        <svg class="brand__mark" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="6.5" height="6.5" rx="1.5" fill="#FFFFFF"/><rect x="9.75" y="1" width="6.5" height="6.5" rx="1.5" fill="#FFFFFF"/><rect x="18.5" y="1" width="6.5" height="6.5" rx="1.5" fill="#6FD3FF"/><rect x="1" y="9.75" width="6.5" height="6.5" rx="1.5" fill="#FFFFFF"/><rect x="9.75" y="9.75" width="6.5" height="6.5" rx="1.5" fill="#2F5BEA"/><rect x="18.5" y="9.75" width="6.5" height="6.5" rx="1.5" fill="#FFFFFF"/><rect x="1" y="18.5" width="6.5" height="6.5" rx="1.5" fill="#FFFFFF"/><rect x="9.75" y="18.5" width="6.5" height="6.5" rx="1.5" fill="#FFFFFF"/><rect x="18.5" y="18.5" width="6.5" height="6.5" rx="1.5" fill="#FFFFFF"/></svg>
+        <span class="brand__text"><span class="brand__sub"><b>AIDX</b> Modeling Studio</span><span class="brand__name">WEDOAX</span></span>
+      </a>
+      <nav class="gnb" aria-label="주요 메뉴">
+        <a href="about.html">About</a>
+        <a href="work.html">Work</a>
+        <a href="insight.html">Insight</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+    </div>
+    <a class="btn btn--primary btn--sm" href="contact.html" aria-current="page">프로젝트 문의하기</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="section--dark has-art" aria-labelledby="contact-title">
+    <img class="bg-art" src="assets/img/page-waves.svg" alt="" aria-hidden="true">
+    <div class="container page-hero__inner">
+      <div class="page-hero__titles">
+        <p class="eyebrow">Contact</p>
+        <h1 class="page-title" id="contact-title">프로젝트 문의하기</h1>
+      </div>
+      <p class="page-lead">과제를 간단히 적어 주세요. 정리된 문서가 없어도 괜찮습니다. 확인 후 [N영업일] 안에 회신드립니다.</p>
+    </div>
+  </section>
+
+  <section class="section section--light on-light" aria-label="문의 양식">
+    <div class="container contact-layout">
+
+      <aside class="contact-aside">
+        <div class="process">
+          <h2 class="process__title">문의 후 진행 순서</h2>
+          <ol>
+            <li><span class="process__num">01</span><span class="process__step"><strong>접수 확인</strong><span>내용을 검토하고 이메일로 회신드립니다.</span></span></li>
+            <li><span class="process__num">02</span><span class="process__step"><strong>온라인 상담</strong><span>화상 미팅으로 과제와 목표를 함께 정리합니다.</span></span></li>
+            <li><span class="process__num">03</span><span class="process__step"><strong>진단 범위 · 제안</strong><span>진단 범위와 일정, 견적을 제안드립니다.</span></span></li>
+          </ol>
+        </div>
+        <div class="mail-box">
+          <h2 class="mail-box__label">이메일로 직접 문의</h2>
+          <!-- TODO: <a href="mailto:주소">로 교체 -->
+          <p class="mail-box__addr">[대표 이메일]</p>
+          <p class="mail-box__note">모든 상담과 프로젝트는 온라인으로 진행됩니다.</p>
+        </div>
+      </aside>
+
+      <div class="contact-panel">
+        <!-- data-endpoint: 폼 수신 주소(POST). 비어 있으면 전송하지 않고 완료 화면만 보여 주는 데모 모드입니다. CLAUDE.md 참고 -->
+        <form class="form" id="contact-form" data-endpoint="" novalidate>
+          <div class="form-grid">
+            <div class="field"><label for="f-name">이름 <span class="req">*</span></label><input class="input" id="f-name" name="name" type="text" required autocomplete="name" placeholder="홍길동"></div>
+            <div class="field"><label for="f-org">회사 · 기관명</label><input class="input" id="f-org" name="organization" type="text" autocomplete="organization" placeholder="회사명"></div>
+            <div class="field"><label for="f-email">이메일 <span class="req">*</span></label><input class="input" id="f-email" name="email" type="email" required autocomplete="email" placeholder="name@company.com"></div>
+            <div class="field"><label for="f-tel">연락처</label><input class="input" id="f-tel" name="phone" type="tel" autocomplete="tel" placeholder="010-0000-0000"></div>
+          </div>
+
+          <fieldset>
+            <legend>문의 유형 <span class="req">*</span></legend>
+            <div class="radio-chips">
+              <label class="radio-chip"><input type="radio" name="type" value="AX 진단 · 컨설팅" required checked><span>AX 진단 · 컨설팅</span></label>
+              <label class="radio-chip"><input type="radio" name="type" value="전략기획 · 로드맵"><span>전략기획 · 로드맵</span></label>
+              <label class="radio-chip"><input type="radio" name="type" value="구축 · 외주 대행"><span>구축 · 외주 대행</span></label>
+              <label class="radio-chip"><input type="radio" name="type" value="AI-EO"><span>AI-EO</span></label>
+              <label class="radio-chip"><input type="radio" name="type" value="기타"><span>기타</span></label>
+            </div>
+          </fieldset>
+
+          <div class="form-grid">
+            <div class="field"><label for="f-budget">예산 범위</label><input class="input" id="f-budget" name="budget" type="text" placeholder="예: 협의 가능, 대략적인 범위"></div>
+            <div class="field"><label for="f-when">희망 일정</label><input class="input" id="f-when" name="timeline" type="text" placeholder="예: 다음 분기 착수"></div>
+          </div>
+
+          <div class="field"><label for="f-msg">프로젝트 내용 <span class="req">*</span></label><textarea class="input" id="f-msg" name="message" required rows="7" placeholder="해결하고 싶은 과제, 현재 상황, 기대하는 결과를 자유롭게 적어 주세요."></textarea></div>
+
+          <div class="agree">
+            <input id="f-agree" name="privacy_agree" type="checkbox" value="yes" required>
+            <label for="f-agree"><strong>개인정보 수집·이용에 동의합니다 (필수)</strong><br>수집 항목: 이름, 이메일, 연락처, 회사명<br>이용 목적: 문의 응대<br>보유 기간: [보유 기간]</label>
+          </div>
+
+          <p class="form-error" id="contact-error" role="alert" hidden>전송하지 못했습니다. 잠시 후 다시 시도하거나 이메일로 문의해 주세요.</p>
+
+          <div class="form-foot">
+            <span>* 표시는 필수 항목입니다.</span>
+            <button class="btn btn--primary" type="submit">문의 보내기</button>
+          </div>
+        </form>
+
+        <div class="sent" id="contact-sent" role="status" tabindex="-1" hidden>
+          <span class="sent__icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>
+          <h2 class="sent__title">문의가 접수되었습니다.</h2>
+          <p class="sent__text">보내 주신 내용을 확인한 뒤 [N영업일] 안에 입력하신 이메일로 회신드립니다.</p>
+          <div class="sent__actions">
+            <a class="btn btn--dark" href="index.html">홈으로</a>
+            <button class="btn btn--ghost" type="button" id="contact-again">새 문의 작성</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="footer-brand">
+      <span class="brand__text"><span class="brand__sub"><b>AIDX</b> Modeling Studio</span><span class="brand__name">WEDOAX</span></span>
+      <p class="footer-desc">AI 전환 진단 · 설계 · 구축 스튜디오<br>wedoax.com</p>
+    </div>
+    <nav class="footer-nav" aria-label="하단 메뉴">
+      <a href="about.html">About</a>
+      <a href="work.html">Work</a>
+      <a href="insight.html">Insight</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">문의하기</a>
+    </nav>
+    <div class="footer-info">
+      <span>위두에이엑스</span>
+      <span>대표 [대표자명]</span>
+      <span>사업자등록번호 [000-00-00000]</span>
+      <span>[대표 이메일]</span>
+      <span class="footer-info__copy">© 2026 위두에이엑스</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
