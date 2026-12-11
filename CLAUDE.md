@@ -45,6 +45,10 @@
 - 헤더와 푸터는 각 HTML에 복제되어 있다. 메뉴·로고·회사 정보를 바꿀 때는 **한국어 7개 + 영어 7개, 14개 파일 모두** 같이 수정한다. (페이지별로 다른 것은 메뉴의 `aria-current="page"`와 언어 선택 링크뿐)
 - 일러스트는 모두 `assets/img/*.svg` (장식용, `alt=""` + `aria-hidden="true"`). 예외: 언어 선택 국기는 링크 이름이므로 `alt`에 언어명을 넣는다. 사진을 쓸 때는 `assets/img/`에 넣고 의미 있는 `alt`를 단다.
 
+## 문구 기준 — AIDX Modeling 근본 정의 (2026-12-12, 원고 v1.2)
+
+모든 문구는 다음 다섯 가지에 어긋나지 않아야 한다: ① AI가 초래하는 미래 변화를 단계별로 내다본다 ② 인간 존엄성과 올바른 가치관을 반영한다 ③ 사람을 위한, 사람 중심 미래를 디자인한다 ④ 인류를 위한 이상적 변화·혁신의 로드맵과 청사진을 제시한다 ⑤ 학제적 융합을 통해 제시한다. 차별점: 다른 AX가 "어떤 AI를 어떻게 도입·자동화할까"를 묻는다면, AIDX Modeling은 "AI를 어디까지, 어떻게 써야 사람이 더 나아지는가"를 묻는다. 스케일: 사회 → 산업 → 기업 → 사람.
+
 ## 다국어 (한국어 원본 → 영어 번역) — 반드시 지킬 규칙
 
 - **한국어가 원본(source of truth)이다.** 루트의 `*.html`이 한국어, `en/*.html`이 영어 번역본이다. 두 언어는 파일 이름과 HTML 구조(섹션 순서, 클래스, `data-*` 속성, 이미지)가 1:1로 같아야 한다.
@@ -70,7 +74,10 @@
 | 프로젝트 문의하기 | Start a Project |
 | 문의하기 (휴대폰 헤더 버튼) | Contact |
 | AX 진단 | AX Diagnosis |
-| 전략기획 · AX 로드맵 | Strategy · AX Roadmap |
+| 미래 전략 · AX 로드맵 (구 전략기획 · AX 로드맵) | Future Strategy · AX Roadmap |
+| AX 진단 · 미래 전략 / AX · 미래 전략 | AX Diagnosis · Future Strategy / AX · Future Strategy |
+| 사람 중심 AX / 미래 디자인 / 미래 전략 | Human-centered AX / Future Design / Future Strategy |
+| 인간의 존엄성 / 학제적 융합 / 실행 가이드 | Human dignity / Interdisciplinary convergence / Execution guide |
 | 구축 · 외주 대행 | Build · Outsourced Delivery |
 | 데이터 구축 | Data Engineering |
 | AI 검색 최적화 | AI Search Optimization |
@@ -88,8 +95,8 @@
 ## 파일 구조
 
 ```
-index.html        홈 (히어로, Services, How we work, AIDX 9-Cell, Work, Insight, CTA)
-about.html        회사 소개, 서비스 상세, 9-Cell 프레임워크, 일하는 원칙, 대표 소개
+index.html        홈 (히어로, Why AIDX 비교표, From Society to Company 4단계, Services, How we work, AIDX 9-Cell, Work, Insight, CTA)
+about.html        회사 소개, Our Constitution(근본 정의 5개), 서비스 상세, 9-Cell 프레임워크, 일하는 원칙, 대표 소개
 work.html         프로젝트 사례 (분야 필터)
 contact.php       문의 폼 수신(PHP mail → drtk@wedoax.com). 받는 주소는 파일 상단 RECIPIENT 상수
 insight.html      인사이트 목록 (분류 탭)

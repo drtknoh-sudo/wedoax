@@ -269,6 +269,9 @@ button.cell:hover { background: #2C313B; }
 .svc-row__facts dd { margin: 0; color: var(--slate); }
 
 .principles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px; }
+.principles--five { grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); } /* About · Our Constitution */
+.principles--five .principle { padding: 36px 28px 40px; }
+.principles--five .principle__title { font-size: 21px; }
 .principle { display: flex; flex-direction: column; gap: 16px; padding: 40px 36px 44px; background: var(--paper); border-top: 3px solid var(--ink); }
 .principle--accent { border-top-color: var(--blue); }
 .principle__title { font-size: 24px; line-height: 1.4; font-weight: 700; letter-spacing: -.02em; }
@@ -289,6 +292,10 @@ button.cell:hover { background: #2C313B; }
 .compare tbody th { width: 22%; font-weight: 600; color: var(--fog); }
 .compare td { color: var(--fog); }
 .compare td:last-child { color: #fff; font-weight: 600; }
+/* Light-section variant (Home · Why AIDX) */
+.on-light .compare th, .on-light .compare td { border-top-color: var(--line); color: var(--slate); }
+.on-light .compare thead th:last-child { color: var(--blue); }
+.on-light .compare td:last-child { color: var(--ink); }
 
 .principal { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 40px 80px; }
 .principal__photo { flex: 0 1 420px; width: 420px; max-width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: var(--line); display: grid; place-items: center; font-size: 15px; color: var(--slate); }
