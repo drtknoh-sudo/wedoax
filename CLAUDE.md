@@ -49,6 +49,10 @@
 
 모든 문구는 다음 다섯 가지에 어긋나지 않아야 한다: ① AI가 초래하는 미래 변화를 단계별로 내다본다 ② 인간 존엄성과 올바른 가치관을 반영한다 ③ 사람을 위한, 사람 중심 미래를 디자인한다 ④ 인류를 위한 이상적 변화·혁신의 로드맵과 청사진을 제시한다 ⑤ 학제적 융합을 통해 제시한다. 차별점: 다른 AX가 "어떤 AI를 어떻게 도입·자동화할까"를 묻는다면, AIDX Modeling은 "AI를 어디까지, 어떻게 써야 사람이 더 나아지는가"를 묻는다. 스케일: 사회 → 산업 → 기업 → 사람.
 
+### 원고 v2 — 서비스 소개서 반영 (2026-12-12)
+
+원본: claude.ai 문서 「AIDX Modeling 서비스 소개서」. 사이트 원고는 저장소 밖 `WEDOAX_website/wedoax_com_웹사이트_원고_v2_서비스소개서반영.docx`. 대상: 중소기업·스타트업·개인사업자(AI·에너지·피지컬 AI 기술 제조, 한국 진출 해외 기업). 상담은 화상·대면 모두 가능(이전의 "모든 과정 온라인" 문구는 쓰지 않는다). 통계·예산 수치는 출처 링크와 함께만 쓴다.
+
 ## 다국어 (한국어 원본 → 영어 번역) — 반드시 지킬 규칙
 
 - **한국어가 원본(source of truth)이다.** 루트의 `*.html`이 한국어, `en/*.html`이 영어 번역본이다. 두 언어는 파일 이름과 HTML 구조(섹션 순서, 클래스, `data-*` 속성, 이미지)가 1:1로 같아야 한다.
@@ -79,6 +83,12 @@
 | 사람 중심 AX / 미래 디자인 / 미래 전략 | Human-centered AX / Future Design / Future Strategy |
 | 인간의 존엄성 / 학제적 융합 / 실행 가이드 | Human dignity / Interdisciplinary convergence / Execution guide |
 | 구축 · 외주 대행 | Build · Outsourced Delivery |
+| 과제 기획 · 협력 연결 | Project Planning · Partner Matching |
+| 글로컬라이제이션 · 공동 진출 | Glocalisation · Joint Expansion |
+| AX 교육 | AX Training |
+| 상담 / 진단 / 미래 기획 / 설계 및 제안 / 제작·실행 / 운영 및 유지보수 리테이너 / 확장 | Consultation / Diagnosis / Future planning / Design & proposal / Build / execution / Operation & maintenance retainer / Scale-up |
+| AI에게 맡기지 않을 일 | Work we won't hand to AI |
+| 이노베이션 플랫폼 / 『지혜의 시대』 | Innovation platform / The Age of Wisdom (Korean: 『지혜의 시대』) |
 | 데이터 구축 | Data Engineering |
 | AI 검색 최적화 | AI Search Optimization |
 | 프로젝트 사례 | Case Studies |
@@ -95,13 +105,13 @@
 ## 파일 구조
 
 ```
-index.html        홈 (히어로, Why AIDX 비교표, From Society to Company 4단계, Services, How we work, AIDX 9-Cell, Work, Insight, CTA)
-about.html        회사 소개, Our Constitution(근본 정의 5개), 서비스 상세, 9-Cell 프레임워크, 일하는 원칙, 대표 소개
+index.html        홈 (히어로, Who we serve 4대상, The Problem 통계·4가지 불확실성, Why AIDX 비교표, From Society to Company 4단계, Services 7개+상담 타일, How we work 7단계, AIDX 9-Cell, Work, Insight, CTA)
+about.html        회사 소개, Our Constitution(근본 정의 5개), Why now(이노베이션 플랫폼 5기준·현황·출처), 서비스 상세 7개(#services), 9-Cell, How we work 7단계, What you get 단계별 산출물, Partners·NDA, 일하는 원칙·판단 기준 6개, 대표 소개
 work.html         프로젝트 사례 (분야 필터)
 contact.php       문의 폼 수신(PHP mail → drtk@wedoax.com). 받는 주소는 파일 상단 RECIPIENT 상수
 insight.html      인사이트 목록 (분류 탭)
 faq.html          자주 묻는 질문 (<details> 아코디언)
-contact.html      프로젝트 문의 폼 (문의 유형에 Glocalisation 포함)
+contact.html      프로젝트 문의 폼 (문의 유형 8개: 서비스 7개 + 기타). 공개 문의 메일은 support@wedoax.com
 glocalisation.html Glocalisation — 글로벌 기업·투자자 ↔ 한국 기업 매칭, 기술·자금 유입 → 메이드 인 코리아 → 글로벌 공동 진출 협력 모델과 컨설팅·PMO 서비스 (출처: KLP 사업계획서 대외용 V2, 가격·재무 수치는 넣지 않음)
 en/               위 7개 페이지의 영어판 (파일 이름 동일)
 assets/css/style.css
