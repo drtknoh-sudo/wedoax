@@ -68,12 +68,9 @@ h1, h2, h3, p { margin: 0; }
 .site-header__inner { min-height: 80px; padding-block: 8px; display: flex; align-items: center; justify-content: space-between; gap: 8px 40px; }
 .site-header__left { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 48px; }
 
-.brand { display: flex; align-items: center; gap: 12px; min-height: 44px; color: #fff; }
-.brand__mark { width: 26px; height: 26px; flex: none; }
-.brand__text { display: flex; flex-direction: column; gap: 6px; line-height: 1; }
-.brand__sub { font-size: 11px; font-weight: 400; letter-spacing: .02em; }
-.brand__sub b { font-weight: 800; }
-.brand__name { font-size: 17px; font-weight: 700; letter-spacing: .16em; color: var(--glow); }
+/* 공식 로고(2026-12-13): assets/img/logo-white.svg — 원본 brand-logo/ 폴더. 흰 바탕에서는 logo-black.svg */
+.brand { display: flex; align-items: center; min-height: 44px; }
+.brand__logo { display: block; height: 46px; width: auto; }
 
 /* 프로젝트 문의하기 버튼 + 바로 오른쪽 Language — 항상 같은 줄, 세로 가운데 정렬, 오른쪽 끝 */
 .site-header__right { display: flex; flex-wrap: nowrap; align-items: center; gap: 24px; margin-left: auto; }
@@ -240,9 +237,7 @@ button.cell:hover { background: #2C313B; }
 .site-footer { background: var(--footer); border-top: 1px solid var(--line-dark); color: var(--fog); }
 .site-footer__inner { padding-block: 64px 56px; display: flex; flex-wrap: wrap; gap: 40px 64px; }
 .footer-brand { flex: 2 1 300px; display: flex; flex-direction: column; gap: 14px; }
-.footer-brand .brand__text { gap: 8px; color: #fff; }
-.footer-brand .brand__sub { font-size: 12px; }
-.footer-brand .brand__name { font-size: 19px; }
+.footer-brand__logo { display: block; align-self: flex-start; height: 50px; width: auto; }
 .footer-desc { font-size: 14px; line-height: 1.7; }
 .footer-nav { flex: 1 1 160px; display: flex; flex-direction: column; align-items: flex-start; }
 .footer-nav a { padding: 4px 0; font-size: 15px; font-weight: 600; color: #fff; }
@@ -609,6 +604,7 @@ textarea.input { height: auto; padding: 16px 18px; line-height: 1.7; resize: ver
 @media (max-width: 480px) {
   /* 360px 폭 휴대폰까지 로고 | 문의하기 + 국기를 한 줄에 */
   .site-header__inner { column-gap: 10px; }
+  .brand__logo { height: 36px; }
   .site-header__right { gap: 10px; }
   .site-header__right .btn { padding: 0 14px; font-size: 13px; }
   .lang__opts { gap: 4px; }

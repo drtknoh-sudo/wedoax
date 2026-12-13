@@ -14,7 +14,7 @@
 
 **사용자(DR. TK)가 결정한 디자인 방향 — 바꾸지 말 것**
 - 레퍼런스: skax.co.kr 방향(다크 시네마틱 히어로, 굵은 Pretendard, 다크/화이트 교차, 이미지형 타일). 단 SK의 로고·색·이미지는 쓰지 않는다.
-- 로고: 3×3 마크 + 두 줄 워드마크 — 위 `AIDX Modeling Studio`(작게), 아래 `WEDOAX`(크게, 블루). 회사명 표기는 `위두에이엑스`.
+- 로고 (2026-12-13 사용자가 새로 만든 공식 로고로 교체): 3×3 둥근 사각형 심볼(채움 4칸 + 테두리 5칸, 체크무늬) + 두 줄 워드마크 `AIDX Modeling Studio` / `WEDOAX`, 서체 Helvetica Neue Medium, **흑백 단색**. 원본은 저장소 밖 `WEDOAX_website/wedoax logo.pdf`, 윤곽선 벡터 파일은 `WEDOAX_website/brand-logo/`(인쇄용 PDF_CMYK, 화면용 SVG_RGB). 사이트에서는 `assets/img/logo-white.svg`(어두운 바탕: 흰색), 흰 바탕에는 `assets/img/logo-black.svg`(검은 바탕의 흰 부분을 검정으로 반전한 버전)를 쓴다. 로고 색을 바꾸거나 글자를 HTML 텍스트로 다시 조합하지 않는다. 파비콘은 `assets/img/logo-mark.svg`(검정 바탕 흰 심볼). 회사명 표기는 `위두에이엑스`.
 - 메뉴 5개(About, Work, Insight, FAQ, Glocalisation — 2026-12-10 사용자 지시로 FAQ 오른쪽에 추가) + "프로젝트 문의하기" 버튼 + 언어 선택(국기: 태극기/성조기, 마우스를 올리면 글자로 바뀜 — 한국어 페이지는 KOR/ENG, 영어 페이지는 한국어/영어. 그 언어가 필요한 사람이 읽을 수 있게 일부러 반대로 표기, 2026-12-10 사용자 지시).
 - 헤더 오른쪽: "프로젝트 문의하기" 버튼은 오른쪽 위 안쪽, 그 바로 오른쪽에 Language 영역 — 둘은 항상 같은 줄(세로 가운데 정렬)이며 갈라지지 않는다. (2026-12-10 사용자 지시)
 
