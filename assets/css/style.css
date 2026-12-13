@@ -72,7 +72,7 @@ h1, h2, h3, p { margin: 0; }
 .brand { position: relative; display: flex; align-items: center; min-height: 44px; }
 .brand__logo { display: block; height: 38px; width: auto; }
 /* 로고 호버: WEDOAX 글자만 블루(--glow, 메뉴 현재 페이지 밑줄 색)로 바뀐다 — logo-wedoax-mask.svg는 logo-white.svg와 같은 좌표의 WEDOAX 부분 */
-.brand::after { content: ""; position: absolute; left: 0; top: 50%; height: 38px; aspect-ratio: 1141.582 / 269.292; transform: translateY(-50%); background: var(--glow); -webkit-mask: url("../img/logo-wedoax-mask.svg") center / contain no-repeat; mask: url("../img/logo-wedoax-mask.svg") center / contain no-repeat; opacity: 0; transition: opacity .15s; pointer-events: none; }
+.brand::after { content: ""; position: absolute; left: 0; top: 50%; height: 38px; aspect-ratio: 1141.582 / 269.292; transform: translateY(-50%); background: var(--glow); -webkit-mask: url("../img/logo-wedoax-mask.svg?v=20261213-5") center / contain no-repeat; mask: url("../img/logo-wedoax-mask.svg?v=20261213-5") center / contain no-repeat; opacity: 0; transition: opacity .15s; pointer-events: none; }
 .brand:hover::after, .brand:focus-visible::after { opacity: 1; }
 
 /* 프로젝트 문의하기 버튼 + 바로 오른쪽 Language — 항상 같은 줄, 세로 가운데 정렬, 오른쪽 끝 */
