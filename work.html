@@ -15,7 +15,7 @@
   <meta name="theme-color" content="#0D0E11">
   <link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css?v=20261212-2">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261213-1">
 </head>
 <body>
 <a class="skip-link" href="#main">본문 바로가기</a>
@@ -70,67 +70,78 @@
         <button class="chip" type="button" data-filter="aieo" aria-pressed="false">AI-EO</button>
         <button class="chip" type="button" data-filter="data" aria-pressed="false">데이터 구축</button>
       </div>
-
-      <!-- TODO: 실제 사례로 교체. 카드 1개 = article.card, data-cat 값으로 필터됩니다. -->
+      <aside class="sim-note" aria-label="사례를 읽는 법"><p><strong>사례를 읽는 법.</strong> 아래 사례는 서비스 진행 방식을 보여 주기 위한 가상 시나리오입니다. 고객사와 수치는 실제가 아니며, AIDX 에이전트 팀이 실제 프로젝트와 같은 절차로 분석했습니다.</p><ul class="sim-note__list"><li>고객 상황과 사람 중심 질문</li><li>AIDX 9-Cell · AI 충격 진단</li><li>AI 위임 · 증강 · 사람 고유 지도</li><li>인간 중심 8쟁점 평가</li><li>공수와 소요기간 산정</li><li>결과와 Y1 · Y3 · Y5 로드맵</li></ul></aside>
       <div class="cards cards--page" id="work-list">
         <article class="card" data-cat="ax">
-          <div class="card__media"><img class="bg-art" src="assets/img/art-scan.svg" alt="" aria-hidden="true"></div>
+          <div class="card__media"><img class="bg-art" src="assets/img/art-scan.svg" alt="" aria-hidden="true"><span class="badge-sim">가상 시나리오</span></div>
           <div class="card__body">
             <span class="card__cat">AX 진단 · 미래 전략</span>
-            <h2 class="card__title">[프로젝트 제목]</h2>
-            <p class="card__meta">[고객사 업종], [수행 기간]</p>
-            <p class="card__desc">[과제와 해결 방식을 1~2문장으로 입력하세요.]</p>
-            <p class="card__result"><strong>결과</strong><span>[핵심 성과]</span></p>
+            <p class="card__client"><span>고객사 A</span><span>제조 · 에너지</span><span>산업용 보일러·열설비 점검·유지보수 서비스</span></p>
+            <h2 class="card__title"><a href="work/case-a.html">30년 점검 노하우, 다음 기술자에게</a></h2>
+            <p class="card__meta"><span>수행 기간 <b>8주</b> · 임직원 40명대 (현장 기술자 약 25명)</span></p>
+            <p class="card__desc">숙련 기술자 머릿속에만 있던 점검 노하우와 저녁마다 붙잡던 보고서. 기록은 AI가 돕고, 판단과 승인은 기술자가 하도록 일을 다시 짰습니다.</p>
+            <p class="card__result"><strong>결과</strong><span>파일럿 기준 보고서 90분→40분, 숙련 사례 14건 기록(가상)</span></p>
+            <span class="card__more" aria-hidden="true">사례 자세히 보기<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
           </div>
         </article>
         <article class="card" data-cat="build">
-          <div class="card__media"><img class="bg-art" src="assets/img/art-blocks.svg" alt="" aria-hidden="true"></div>
+          <div class="card__media"><img class="bg-art" src="assets/img/art-blocks.svg" alt="" aria-hidden="true"><span class="badge-sim">가상 시나리오</span></div>
           <div class="card__body">
             <span class="card__cat">구축 · 외주 대행</span>
-            <h2 class="card__title">[프로젝트 제목]</h2>
-            <p class="card__meta">[고객사 업종], [수행 기간]</p>
-            <p class="card__desc">[과제와 해결 방식을 1~2문장으로 입력하세요.]</p>
-            <p class="card__result"><strong>결과</strong><span>[핵심 성과]</span></p>
+            <p class="card__client"><span>고객사 B</span><span>제조 · 피지컬 AI</span><span>협동로봇·자동화 설비용 정밀 감속기 부품 제조</span></p>
+            <h2 class="card__title"><a href="work/case-b.html">도면과 과거 견적을 근거로 쓰는 견적 초안</a></h2>
+            <p class="card__meta"><span>수행 기간 <b>11주</b> · 임직원 80명대</span></p>
+            <p class="card__desc">하루 8~10건 도면 견적 요청 중 새로 짜는 견적은 3~4건. 에이전트가 먼저 읽고 유사 견적과 초안을 올리면 담당자가 검토·승인합니다.</p>
+            <p class="card__result"><strong>결과</strong><span>견적 회신 3~5영업일 → 1~2영업일(가상)</span></p>
+            <span class="card__more" aria-hidden="true">사례 자세히 보기<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
           </div>
         </article>
         <article class="card" data-cat="aieo">
-          <div class="card__media"><img class="bg-art" src="assets/img/art-rays.svg" alt="" aria-hidden="true"></div>
+          <div class="card__media"><img class="bg-art" src="assets/img/art-rays.svg" alt="" aria-hidden="true"><span class="badge-sim">가상 시나리오</span></div>
           <div class="card__body">
             <span class="card__cat">AI-EO</span>
-            <h2 class="card__title">[프로젝트 제목]</h2>
-            <p class="card__meta">[고객사 업종], [수행 기간]</p>
-            <p class="card__desc">[과제와 해결 방식을 1~2문장으로 입력하세요.]</p>
-            <p class="card__result"><strong>결과</strong><span>[핵심 성과]</span></p>
+            <p class="card__client"><span>고객사 C</span><span>AI 산업 · B2B SaaS</span><span>중소 제조사용 비전 검사(불량 검출) AI SaaS</span></p>
+            <h2 class="card__title"><a href="work/case-c.html">AI 답변 속 낡은 요금 정보를 줄인 9주</a></h2>
+            <p class="card__meta"><span>수행 기간 <b>9주</b> · 임직원 15명, 시리즈 A 준비 중</span></p>
+            <p class="card__desc">질문 40개를 AI 답변 엔진 4종에 물어 언급 빈도와 정확도를 쟀고, 핵심 페이지 12개 정비와 전문가 실명 검수 콘텐츠로 오류를 줄였습니다.</p>
+            <p class="card__result"><strong>결과</strong><span>초기 관측: 언급률 5%→14%, 언급 중 정확도 38%→70%(가상)</span></p>
+            <span class="card__more" aria-hidden="true">사례 자세히 보기<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
           </div>
         </article>
         <article class="card" data-cat="ax">
-          <div class="card__media"><img class="bg-art" src="assets/img/art-scan.svg" alt="" aria-hidden="true"></div>
+          <div class="card__media"><img class="bg-art" src="assets/img/art-scan.svg" alt="" aria-hidden="true"><span class="badge-sim">가상 시나리오</span></div>
           <div class="card__body">
             <span class="card__cat">AX 진단 · 미래 전략</span>
-            <h2 class="card__title">[프로젝트 제목]</h2>
-            <p class="card__meta">[고객사 업종], [수행 기간]</p>
-            <p class="card__desc">[과제와 해결 방식을 1~2문장으로 입력하세요.]</p>
-            <p class="card__result"><strong>결과</strong><span>[핵심 성과]</span></p>
+            <p class="card__client"><span>고객사 D</span><span>에너지 · 해외 기업</span><span>산업용 에너지저장장치(ESS) 운영 소프트웨어</span></p>
+            <h2 class="card__title"><a href="work/case-d.html">단독이냐 공동개발이냐, 한국 진출 경로 고르기</a></h2>
+            <p class="card__meta"><span>수행 기간 <b>10주</b> · 직원 60명대(본사 기준), 한국 진출 준비 담당 1명</span></p>
+            <p class="card__desc">유럽 ESS 운영 SW 기업의 단독 진출과 국내 제조사 공동개발을 규제·운영 권한·수익으로 비교해, 고객이 경로를 고르도록 도왔습니다.</p>
+            <p class="card__result"><strong>결과</strong><span>10주 만에 공동개발 권고, 우선협상 후보 1곳 도출(가상)</span></p>
+            <span class="card__more" aria-hidden="true">사례 자세히 보기<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
           </div>
         </article>
         <article class="card" data-cat="data">
-          <div class="card__media"><img class="bg-art" src="assets/img/art-dots.svg" alt="" aria-hidden="true"></div>
+          <div class="card__media"><img class="bg-art" src="assets/img/art-dots.svg" alt="" aria-hidden="true"><span class="badge-sim">가상 시나리오</span></div>
           <div class="card__body">
             <span class="card__cat">데이터 구축</span>
-            <h2 class="card__title">[프로젝트 제목]</h2>
-            <p class="card__meta">[고객사 업종], [수행 기간]</p>
-            <p class="card__desc">[과제와 해결 방식을 1~2문장으로 입력하세요.]</p>
-            <p class="card__result"><strong>결과</strong><span>[핵심 성과]</span></p>
+            <p class="card__client"><span>고객사 E</span><span>전문서비스 · 엔지니어링</span><span>공장·건물 에너지 진단과 탄소 감축 컨설팅 기술사무소</span></p>
+            <h2 class="card__title"><a href="work/case-e.html">15년 치 진단 보고서, 신입도 근거를 찾는 도구로</a></h2>
+            <p class="card__meta"><span>수행 기간 <b>12주</b> · 임직원 25명(엔지니어 18명)</span></p>
+            <p class="card__desc">공유 폴더에 흩어진 진단 보고서 1,200건을 검토·마스킹하고, 원문 근거가 붙는 사내 검색 도구로 만들었습니다.</p>
+            <p class="card__result"><strong>결과</strong><span>유사 사례 탐색 약 4시간→1.5시간, 1,115건 색인(가상)</span></p>
+            <span class="card__more" aria-hidden="true">사례 자세히 보기<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
           </div>
         </article>
         <article class="card" data-cat="build">
-          <div class="card__media"><img class="bg-art" src="assets/img/art-blocks.svg" alt="" aria-hidden="true"></div>
+          <div class="card__media"><img class="bg-art" src="assets/img/art-blocks.svg" alt="" aria-hidden="true"><span class="badge-sim">가상 시나리오</span></div>
           <div class="card__body">
             <span class="card__cat">구축 · 외주 대행</span>
-            <h2 class="card__title">[프로젝트 제목]</h2>
-            <p class="card__meta">[고객사 업종], [수행 기간]</p>
-            <p class="card__desc">[과제와 해결 방식을 1~2문장으로 입력하세요.]</p>
-            <p class="card__result"><strong>결과</strong><span>[핵심 성과]</span></p>
+            <p class="card__client"><span>고객사 F</span><span>로컬 · F&amp;B</span><span>베이커리 카페(3개 매장 운영, 개인사업자)</span></p>
+            <h2 class="card__title"><a href="work/case-f.html">밤 9시 엑셀 대신, 아침에 받는 추천표</a></h2>
+            <p class="card__meta"><span>수행 기간 <b>7주</b> · 직원 20명 안팎(파트타이머 다수)</span></p>
+            <p class="card__desc">매장 3곳의 판매·재고로 다음날 생산·발주 추천표를 만들어 대표가 확정하고, 리뷰 답글 초안과 단체 주문 접수 흐름도 갖췄습니다.</p>
+            <p class="card__result"><strong>결과</strong><span>대표 야간 집계 하루 90분 → 약 45분(가상)</span></p>
+            <span class="card__more" aria-hidden="true">사례 자세히 보기<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
           </div>
         </article>
       </div>
@@ -172,6 +183,6 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261212-2" defer></script>
+<script src="assets/js/main.js?v=20261213-1" defer></script>
 </body>
 </html>

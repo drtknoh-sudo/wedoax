@@ -15,7 +15,7 @@
   <meta name="theme-color" content="#0D0E11">
   <link rel="icon" href="../assets/img/logo-mark.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261212-2">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261213-1">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -70,67 +70,78 @@
         <button class="chip" type="button" data-filter="aieo" aria-pressed="false">AI-EO</button>
         <button class="chip" type="button" data-filter="data" aria-pressed="false">Data Engineering</button>
       </div>
-
-      <!-- TODO: replace with real cases (mirror ../work.html). One card = article.card; data-cat drives the filter. -->
+      <aside class="sim-note" aria-label="How to read these cases"><p><strong>How to read these cases.</strong> The cases below are hypothetical scenarios that show how we work. Clients and figures are not real; the AIDX agent team analyzed each one using the same process as a live project.</p><ul class="sim-note__list"><li>Client situation and human-centered questions</li><li>AIDX 9-Cell and AI impact diagnosis</li><li>Delegate · augment · human-only map</li><li>Eight human-centered issues</li><li>Effort and duration estimate</li><li>Results and Y1 · Y3 · Y5 roadmap</li></ul></aside>
       <div class="cards cards--page" id="work-list">
         <article class="card" data-cat="ax">
-          <div class="card__media"><img class="bg-art" src="../assets/img/art-scan.svg" alt="" aria-hidden="true"></div>
+          <div class="card__media"><img class="bg-art" src="../assets/img/art-scan.svg" alt="" aria-hidden="true"><span class="badge-sim">Illustrative case</span></div>
           <div class="card__body">
             <span class="card__cat">AX Diagnosis · Future Strategy</span>
-            <h2 class="card__title">[Project title]</h2>
-            <p class="card__meta">[Client industry], [Duration]</p>
-            <p class="card__desc">[Describe the challenge and approach in 1–2 sentences.]</p>
-            <p class="card__result"><strong>Result</strong><span>[Key outcome]</span></p>
+            <p class="card__client"><span>Client A</span><span>Manufacturing · Energy</span><span>Inspection and maintenance services for industrial boilers and thermal equipment</span></p>
+            <h2 class="card__title"><a href="work/case-a.html">Thirty years of inspection know-how, passed on</a></h2>
+            <p class="card__meta"><span>Duration <b>8 weeks</b> · 40-something employees (about 25 field technicians)</span></p>
+            <p class="card__desc">Inspection know-how lived in senior technicians' heads, and reports ate their evenings. Now AI drafts records; technicians make the calls.</p>
+            <p class="card__result"><strong>Result</strong><span>Pilot: reports 90 to 40 min; 14 expert diagnoses logged (illustrative)</span></p>
+            <span class="card__more" aria-hidden="true">Read the case<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
           </div>
         </article>
         <article class="card" data-cat="build">
-          <div class="card__media"><img class="bg-art" src="../assets/img/art-blocks.svg" alt="" aria-hidden="true"></div>
+          <div class="card__media"><img class="bg-art" src="../assets/img/art-blocks.svg" alt="" aria-hidden="true"><span class="badge-sim">Illustrative case</span></div>
           <div class="card__body">
             <span class="card__cat">Build · Outsourced Delivery</span>
-            <h2 class="card__title">[Project title]</h2>
-            <p class="card__meta">[Client industry], [Duration]</p>
-            <p class="card__desc">[Describe the challenge and approach in 1–2 sentences.]</p>
-            <p class="card__result"><strong>Result</strong><span>[Key outcome]</span></p>
+            <p class="card__client"><span>Client B</span><span>Manufacturing · Physical AI</span><span>Precision reducer components for collaborative robots and automation equipment</span></p>
+            <h2 class="card__title"><a href="work/case-b.html">From drawing to a draft quote backed by past jobs</a></h2>
+            <p class="card__meta"><span>Duration <b>11 weeks</b> · 80-something employees</span></p>
+            <p class="card__desc">Of 8 to 10 daily RFQs with drawings, 3 to 4 need a new quote. An agent drafts from similar past jobs; staff review and approve.</p>
+            <p class="card__result"><strong>Result</strong><span>Quote turnaround: 3-5 to 1-2 working days (illustrative)</span></p>
+            <span class="card__more" aria-hidden="true">Read the case<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
           </div>
         </article>
         <article class="card" data-cat="aieo">
-          <div class="card__media"><img class="bg-art" src="../assets/img/art-rays.svg" alt="" aria-hidden="true"></div>
+          <div class="card__media"><img class="bg-art" src="../assets/img/art-rays.svg" alt="" aria-hidden="true"><span class="badge-sim">Illustrative case</span></div>
           <div class="card__body">
             <span class="card__cat">AI-EO</span>
-            <h2 class="card__title">[Project title]</h2>
-            <p class="card__meta">[Client industry], [Duration]</p>
-            <p class="card__desc">[Describe the challenge and approach in 1–2 sentences.]</p>
-            <p class="card__result"><strong>Result</strong><span>[Key outcome]</span></p>
+            <p class="card__client"><span>Client C</span><span>AI industry · B2B SaaS</span><span>Vision inspection (defect detection) AI SaaS for small manufacturers</span></p>
+            <h2 class="card__title"><a href="work/case-c.html">Nine weeks to fix a retired price plan in AI answers</a></h2>
+            <p class="card__meta"><span>Duration <b>9 weeks</b> · 15 employees, preparing for a Series A</span></p>
+            <p class="card__desc">We put 40 questions to four AI answer engines, scored the answers, then cut errors by fixing 12 key pages and adding expert-reviewed copy.</p>
+            <p class="card__result"><strong>Result</strong><span>Early read: mentions 5%→14%, accurate 38%→70% (illustrative)</span></p>
+            <span class="card__more" aria-hidden="true">Read the case<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
           </div>
         </article>
         <article class="card" data-cat="ax">
-          <div class="card__media"><img class="bg-art" src="../assets/img/art-scan.svg" alt="" aria-hidden="true"></div>
+          <div class="card__media"><img class="bg-art" src="../assets/img/art-scan.svg" alt="" aria-hidden="true"><span class="badge-sim">Illustrative case</span></div>
           <div class="card__body">
             <span class="card__cat">AX Diagnosis · Future Strategy</span>
-            <h2 class="card__title">[Project title]</h2>
-            <p class="card__meta">[Client industry], [Duration]</p>
-            <p class="card__desc">[Describe the challenge and approach in 1–2 sentences.]</p>
-            <p class="card__result"><strong>Result</strong><span>[Key outcome]</span></p>
+            <p class="card__client"><span>Client D</span><span>Energy · Overseas company</span><span>Operating software for industrial energy storage systems (ESS)</span></p>
+            <h2 class="card__title"><a href="work/case-d.html">Solo or co-development: choosing a route into Korea</a></h2>
+            <p class="card__meta"><span>Duration <b>10 weeks</b> · 60-odd employees (at headquarters), one person preparing the Korea entry</span></p>
+            <p class="card__desc">We helped a European ESS software firm choose between a solo Korean launch and co-development on regulation, operator control and revenue.</p>
+            <p class="card__result"><strong>Result</strong><span>Co-development advised in 10 weeks; 1 lead candidate (illustrative)</span></p>
+            <span class="card__more" aria-hidden="true">Read the case<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
           </div>
         </article>
         <article class="card" data-cat="data">
-          <div class="card__media"><img class="bg-art" src="../assets/img/art-dots.svg" alt="" aria-hidden="true"></div>
+          <div class="card__media"><img class="bg-art" src="../assets/img/art-dots.svg" alt="" aria-hidden="true"><span class="badge-sim">Illustrative case</span></div>
           <div class="card__body">
             <span class="card__cat">Data Engineering</span>
-            <h2 class="card__title">[Project title]</h2>
-            <p class="card__meta">[Client industry], [Duration]</p>
-            <p class="card__desc">[Describe the challenge and approach in 1–2 sentences.]</p>
-            <p class="card__result"><strong>Result</strong><span>[Key outcome]</span></p>
+            <p class="card__client"><span>Client E</span><span>Professional services · Engineering</span><span>Engineering firm for factory and building energy audits and carbon reduction consulting</span></p>
+            <h2 class="card__title"><a href="work/case-e.html">Fifteen years of audits, searchable for new engineers</a></h2>
+            <p class="card__meta"><span>Duration <b>12 weeks</b> · 25 staff (18 engineers)</span></p>
+            <p class="card__desc">We reviewed and masked 1,200 scattered audit reports and built an in-house search tool that cites the source text.</p>
+            <p class="card__result"><strong>Result</strong><span>Similar-case search ~4 to ~1.5 hours; 1,115 indexed (illustrative)</span></p>
+            <span class="card__more" aria-hidden="true">Read the case<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
           </div>
         </article>
         <article class="card" data-cat="build">
-          <div class="card__media"><img class="bg-art" src="../assets/img/art-blocks.svg" alt="" aria-hidden="true"></div>
+          <div class="card__media"><img class="bg-art" src="../assets/img/art-blocks.svg" alt="" aria-hidden="true"><span class="badge-sim">Illustrative case</span></div>
           <div class="card__body">
             <span class="card__cat">Build · Outsourced Delivery</span>
-            <h2 class="card__title">[Project title]</h2>
-            <p class="card__meta">[Client industry], [Duration]</p>
-            <p class="card__desc">[Describe the challenge and approach in 1–2 sentences.]</p>
-            <p class="card__result"><strong>Result</strong><span>[Key outcome]</span></p>
+            <p class="card__client"><span>Client F</span><span>Local · F&amp;B</span><span>Bakery cafe (3 stores, sole proprietorship)</span></p>
+            <h2 class="card__title"><a href="work/case-f.html">From late-night spreadsheets to a morning bake plan</a></h2>
+            <p class="card__meta"><span>Duration <b>7 weeks</b> · Around 20 staff (many part-timers)</span></p>
+            <p class="card__desc">We combined sales and stock data from three stores into a next-day bake-and-order plan for the owner to approve, plus review reply drafts.</p>
+            <p class="card__result"><strong>Result</strong><span>Owner's nightly tally: 90 to ~45 min (illustrative)</span></p>
+            <span class="card__more" aria-hidden="true">Read the case<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
           </div>
         </article>
       </div>
@@ -172,6 +183,6 @@
   </div>
 </footer>
 
-<script src="../assets/js/main.js?v=20261212-2" defer></script>
+<script src="../assets/js/main.js?v=20261213-1" defer></script>
 </body>
 </html>
