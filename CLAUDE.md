@@ -106,7 +106,7 @@
 
 ```
 index.html        홈 (히어로, Who we serve 4대상, The Problem 통계·4가지 불확실성, Why AIDX 비교표, From Society to Company 4단계, Services 7개+상담 타일, How we work 7단계, AIDX 9-Cell, Work, Insight, CTA)
-about.html        회사 소개, Our Constitution(근본 정의 5개), Why now(이노베이션 플랫폼 5기준·현황·출처), 서비스 상세 7개(#services), 9-Cell, How we work 7단계, What you get 단계별 산출물, Partners·NDA, 일하는 원칙·판단 기준 6개, 대표 소개
+about.html        회사 소개, Our Constitution(근본 정의 5개), Why now(이노베이션 플랫폼 5기준·현황·출처), 서비스 상세 7개(#services), 9-Cell, How we work 7단계, What you get 단계별 산출물, Partners·NDA, 일하는 원칙·판단 기준 6개
 work.html         프로젝트 사례 (분야 필터)
 contact.php       문의 폼 수신(PHP mail → drtk@wedoax.com). 받는 주소는 파일 상단 RECIPIENT 상수
 insight.html      인사이트 목록 (분류 탭)
@@ -153,7 +153,6 @@ CNAME             GitHub Pages 커스텀 도메인 (Hostinger에서는 미사용
 대괄호 `[ ]` 표기는 모두 실제 값으로 교체해야 한다. 찾기: `grep -rn "\[" --include=*.html .` — 영어판(`en/`)의 같은 자리도 함께 채운다.
 - 푸터(6개 파일): `[대표자명]`, `[000-00-00000]`(사업자등록번호), `[대표 이메일]`
 - contact.html: `[N영업일]`, `[보유 기간]`, `[대표 이메일]` (mailto 링크로)
-- about.html: `[약력과 주요 경력…]`, 프로필 사진 자리(`.principal__photo`)
 - work.html / index.html: 사례 카드의 `[프로젝트 제목]`, `[고객사 업종]`, `[수행 기간]`, `[핵심 성과]` 등
 - insight.html / index.html: `[YYYY.MM.DD]`, `[N분 읽기]`, 그리고 글 제목은 예시이므로 실제 글로 교체
 - faq.html: `[기본 진단 기간과 비용 기준…]`
