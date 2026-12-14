@@ -174,8 +174,17 @@ CNAME             GitHub Pages 커스텀 도메인 (Hostinger에서는 미사용
 ### 4. 개선 후보 (요청 시 진행)
 - 모바일 햄버거 메뉴 (현재는 메뉴가 줄바꿈되는 방식)
 - Insight 글 상세 페이지 (`insight/` 폴더)
-- OG 이미지(`og:image`), `sitemap.xml`, `robots.txt`
+- OG 이미지(`og:image`) — sitemap.xml·robots.txt는 완료(아래 AEO 절)
 - 방문 분석 도구 연결
+
+## AEO / AI 검색 최적화 기반 (2026-12-14)
+
+- `robots.txt`: 모든 검색엔진과 AI 검색·답변 크롤러(GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, Yeti 등) 허용, `contact.php`만 제외, Sitemap 경로 명시.
+- `sitemap.xml`: 한·영 26개 URL + hreflang 쌍. 페이지를 추가·삭제하면 `node ../case-studies-source/sitemap.js . YYYY-MM-DD`로 다시 만든다.
+- `llms.txt`: AI 엔진용 회사·서비스 요약(한국어 위주, 영어 링크 포함). 서비스·진행 방식·대상 문구를 바꾸면 이 파일도 함께 고친다. 사이트에 없는 사실은 넣지 않는다.
+- 모든 페이지 `<head>`: `rel="canonical"`(= og:url) + `hreflang="x-default"`(한국어판). 새 페이지에도 넣는다. 사례 상세는 gen.js 템플릿에 반영되어 있다.
+- JSON-LD: 홈(Organization + WebSite), FAQ(FAQPage — **FAQ 문답을 바꾸면 JSON-LD의 같은 문답도 함께 고친다**, 자리표시자 `[ ]`는 넣지 않음), About(AboutPage), Contact(ContactPage), Work·Insight(CollectionPage), Glocalisation(WebPage). 한·영 모두.
+- 푸터 자리표시자(대표자명·사업자등록번호)가 채워지면 Organization JSON-LD에 `founder`, `taxID` 등을 추가할 수 있다.
 
 ## Work 가상 사례 (2026-12-13)
 

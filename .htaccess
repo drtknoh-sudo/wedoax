@@ -11,3 +11,10 @@ RedirectMatch 404 /\.git
 
 # 폴더 목록 노출 금지
 Options -Indexes
+
+# robots.txt · llms.txt · sitemap.xml 를 UTF-8로 제공 (한글 깨짐 방지, AI 크롤러용)
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .txt .xml
+<FilesMatch "^llms\.txt$">
+  ForceType "text/plain; charset=utf-8"
+</FilesMatch>
