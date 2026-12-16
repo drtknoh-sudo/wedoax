@@ -1,9 +1,11 @@
 # WEDOAX (위두에이엑스) · AIDX Modeling Studio
 
-> WEDOAX(위두에이엑스)는 AIDX Modeling Studio라는 브랜드로 일하는 인공지능 전환(AX) 컨설팅·구축 스튜디오입니다. AI가 사회·산업·기업·일하는 사람에게 가져올 변화를 단계별로 내다보고, 인간의 존엄성을 지키는 사람 중심 미래 전략을 중소기업·스타트업·개인사업자 규모에 맞게 설계해 실행 가이드와 구축까지 이어 갑니다.
-> WEDOAX is an AI transformation (AX) consulting and build studio operating as AIDX Modeling Studio. It designs human-centered future strategies for SMEs, startups and sole proprietors, and carries them through to execution guides and the build.
+> WEDOAX(위두에이엑스)는 AIDX Modeling Studio라는 브랜드로 일하는 인공지능 전환(AX) 컨설팅·구축 스튜디오입니다. AI가 사회·산업·기업·일하는 사람에게 가져올 변화를 단계별로 내다보고, AI가 맡을 일과 사람이 책임질 일을 나눠 중소기업·스타트업·개인사업자의 일하는 방식을 다시 설계·구축합니다. 그 성과는 도입 전 기준선과 비교해 고객과 함께 검증합니다(고객 공동검증). 결과를 미리 보장하지는 않습니다.
+> WEDOAX is an AI transformation (AX) consulting and build studio operating as AIDX Modeling Studio. It splits the work AI will do from the decisions people must own, redesigns and builds how SMEs, startups and sole proprietors work, and verifies the results with clients against a pre-adoption baseline. It does not guarantee results in advance.
 
 핵심 질문: 다른 AX가 "어떤 AI를 어떻게 도입·자동화할까"를 묻는다면, AIDX Modeling은 "AI를 어디까지, 어떻게 써야 사람이 더 나아지는가"를 묻습니다. 분석은 사회 → 산업 → 기업 → 사람 순서로 좁혀 갑니다.
+
+차별점: (1) AI를 들이기 전에 없어도 될 업무부터 걷어 낸다 (2) 사람이 끝까지 쥘 결정을 먼저 정하고, AI가 하는 모든 업무에 사람 책임자를 한 명씩 둔다 (3) 효과를 체감이 아니라 측정된 재무 효과로 고객과 함께 검증한다.
 
 - 회사명: 위두에이엑스 (WEDOAX) / 브랜드: AIDX Modeling Studio
 - 웹사이트: https://wedoax.com/ (한국어 원본), https://wedoax.com/en/ (영어)
@@ -13,17 +15,25 @@
 
 ## 서비스 (Services)
 
-- [AX 진단 / AX Diagnosis](https://wedoax.com/about.html#services): 업무·데이터·시스템과 사람의 역할을 진단하고 AIDX 9-Cell로 전환 유형을 판정합니다.
+- [AX 진단 · 실행전략 / AX Diagnosis · Execution Strategy](https://wedoax.com/about.html#services): 업무·데이터·조직을 다섯 가지 질문으로 1차 판정하고 AIDX 9-Cell로 전환 유형과 실행 우선순위를 정하며, 도입 전 4주 기준선을 확정합니다. 활용 가능한 정부 지원사업 경로도 진단서에 넣습니다.
 - [미래 전략 · AX 로드맵 / Future Strategy · AX Roadmap](https://wedoax.com/about.html#services): AI가 사회와 산업에 가져올 변화를 단계별 시나리오로 정리하고, AI에 맡길 일과 사람이 지켜야 할 일, 인공지능 기본법 대응까지 로드맵으로 설계합니다.
-- [과제 기획 · 협력 연결 / Project Planning · Partner Matching](https://wedoax.com/about.html#services): 활용 가능한 정부 지원사업을 찾고 과제 기획과 컨소시엄 협력 상대 후보 정리를 돕습니다.
+- [업무 프로세스 재설계 / Process Redesign](https://wedoax.com/about.html#services): 핵심 업무 흐름 1~2개에서 없앨 일, AI에 맡길 일, 사람이 결정할 일을 확정하고 새 프로세스와 역할을 설계합니다(업무 정리 맵, AI 위임 등급표, 인간 결정권 헌장).
+- [데이터 · AI 비서 통합 구축 / Data · AI Assistant Build](https://wedoax.com/about.html#services): 사내 문서·엑셀·메일·업무 시스템 데이터를 정비해 AI 비서에 연결합니다. 실제 데이터는 데이터 처리 부속서 체결 후에만 받고 가상 자료로 먼저 시험합니다. 로봇 제어나 대규모 시스템 통합은 전문 공급기업과 함께 진행합니다.
+- [성과 측정 · 검증 · 운영관리 / Performance Measurement · Verification · Operation](https://wedoax.com/about.html#services): 도입한 AI 업무의 성과를 기준선과 비교해 측정하고, 분기마다 고객과 함께 서명하는 공동검증 보고서를 내는 정기 계약입니다.
+- [업종별 업무자동화 패키지 / Industry Automation Packages](https://wedoax.com/about.html#services): 반복되는 설계를 업종별 패키지로 묶는 서비스로, 현재 출시 준비 중입니다.
+
+함께 제공하는 서비스:
+
 - [글로컬라이제이션 · 공동 진출 / Glocalisation · Joint Expansion](https://wedoax.com/glocalisation.html): 한국 중소기업과 한국에 들어오는 해외 기업·투자자를 연결해 한국에서 함께 만들고 세계 시장에 함께 나가도록 돕습니다. 투자자 연결은 인가받은 투자 파트너와 함께 진행합니다.
-- [구축 · 외주 대행 / Build · Outsourced Delivery](https://wedoax.com/about.html#services): AI 에이전트, 업무 자동화, AI 앱·SaaS, 데이터 구축을 직접 만듭니다. 로봇 제어나 대규모 시스템 통합은 전문 공급기업과 함께 진행합니다.
-- [AX 교육 / AX Training](https://wedoax.com/about.html#services): 구성원이 AI 결과를 검토하고 새 역할로 일할 수 있도록 실행 가이드와 함께 교육합니다.
 - [AI-EO / AI Search Optimization](https://wedoax.com/about.html#services): ChatGPT·Gemini·Perplexity 같은 생성형 AI가 기업의 가치와 정보를 정확하게 답변하도록 최적화합니다.
+
+## 다섯 가지 질문 (Five Questions)
+
+Q1 무엇을 없앨까 → Q2 무엇을 AI에 맡길까 → Q3 무엇을 사람이 쥘까 → Q4 조직과 사업은 어떻게 바뀔까 → Q5 가치는 어떻게 확인할까. 업무 단위로 판단하며, 평가자 두 명이 따로 채점한 뒤 합의하고, 점수표와 규칙은 고객과 공유합니다.
 
 ## 진행 방식 (How we work)
 
-상담 → 진단 → 미래 기획 → 설계 및 제안 → 제작/실행 → 운영 및 유지보수 리테이너 → 확장의 7단계이며, 필요한 단계만 고를 수 있습니다. 모든 단계에서 "AI에게 맡기지 않을 일"(사람이 최종 판단해야 하는 일, 책임과 설명이 따르는 일)을 먼저 정한 뒤 자동화를 설계합니다.
+상담 → 진단 → 미래 기획 → 설계 및 제안 → 제작/실행 → 운영 및 유지보수 리테이너 → 확장의 7단계이며, 필요한 단계만 고를 수 있습니다. 진단에서 기준선을 확정하고, 운영 단계의 검증 결과는 다음 진단의 출발점이 됩니다. 모든 단계에서 "AI에게 맡기지 않을 일"(사람이 최종 판단해야 하는 일, 책임과 설명이 따르는 일)을 먼저 정한 뒤 자동화를 설계합니다.
 
 ## AIDX 9-Cell
 
@@ -31,9 +41,9 @@
 
 ## 주요 페이지 (Pages)
 
-- [홈](https://wedoax.com/): 고객 대상, 문제 정의, 서비스, 진행 방식, AIDX 9-Cell
-- [About](https://wedoax.com/about.html): AIDX Modeling 근본 정의 5가지, 서비스 상세, 단계별 산출물, 일하는 원칙
-- [FAQ](https://wedoax.com/faq.html): AX 컨설팅·비용·AI 기본법·기밀 관리·AI-EO 등 자주 묻는 질문
+- [홈](https://wedoax.com/): 고객 대상, 문제 정의, 다섯 가지 질문, 서비스, 진행 방식, AIDX 9-Cell
+- [About](https://wedoax.com/about.html): AIDX Modeling 근본 정의 5가지, 다섯 가지 질문, 서비스 상세, 단계별 산출물, 일하는 원칙
+- [FAQ](https://wedoax.com/faq.html): AX 컨설팅·기간·성과 검증·데이터 관리·AI 기본법·기밀 관리·AI-EO 등 자주 묻는 질문
 - [Work](https://wedoax.com/work.html): 프로젝트 사례 (현재 6건은 모두 가상 시나리오이며 실제 고객 사례가 아닙니다)
 - [Glocalisation](https://wedoax.com/glocalisation.html): 글로벌 기업·투자자와 한국 기업의 공동 개발·공동 진출 모델
 - [Contact](https://wedoax.com/contact.html): 프로젝트 문의

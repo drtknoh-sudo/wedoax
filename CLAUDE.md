@@ -53,6 +53,14 @@
 
 원본: claude.ai 문서 「AIDX Modeling 서비스 소개서」. 사이트 원고는 저장소 밖 `WEDOAX_website/wedoax_com_웹사이트_원고_v2_서비스소개서반영.docx`. 대상: 중소기업·스타트업·개인사업자(AI·에너지·피지컬 AI 기술 제조, 한국 진출 해외 기업). 상담은 화상·대면 모두 가능(이전의 "모든 과정 온라인" 문구는 쓰지 않는다). 통계·예산 수치는 출처 링크와 함께만 쓴다.
 
+### 사업계획서 v2 반영 (2026-12-16)
+
+원본: 저장소 밖 `Documents/WEDOAX/AIDX Modeling 5대 사업영역 사업계획서 v2.docx`. 사업 정의를 "AI가 맡을 일과 사람이 책임질 일을 나눠 일하는 방식을 재설계·구축하고, 도입 전 기준선 대비 성과를 고객과 함께 검증"으로 바꿨다. 사용자 결정: **대상 고객(AI·에너지·피지컬 AI·한국 진출 해외 기업)은 그대로**, **미래 전략·AX 로드맵 서비스는 유지**, **가격은 공개하지 않음**(FAQ에는 퀵 진단 1주·본 진단 4주 기간만). 재무·KPI·고객 A/B/C·크몽 규칙 같은 내부 정보는 사이트에 넣지 않는다.
+- 서비스(홈 타일 9칸 `.tiles--three`, About `#services`): AX 진단·실행전략 / 미래 전략·AX 로드맵 / 업무 프로세스 재설계 / 데이터·AI 비서 통합 구축 / 성과 측정·검증·운영관리 / 업종별 업무자동화 패키지(준비 중) + 함께 제공하는 서비스(Glocalisation, AI-EO). 과제 기획·협력 연결은 진단의 "지원사업 경로"로, AX 교육은 구축의 담당자 교육으로 흡수.
+- 다섯 가지 질문(Five Questions) 섹션: 홈(Why AIDX 다음), About(Why now 다음). Q1 없앨 일 → Q2 AI에 맡길 일 → Q3 사람이 쥘 결정 → Q4 조직·사업모델 → Q5 가치 확인.
+- 표기 규칙: 검증은 "고객 공동검증", "독립 검증"은 제3자가 원자료를 확인한 경우만. 성과를 보장하는 표현 금지.
+- 아직 안 한 일: Work 가상 사례 6건(옛 서비스명 "구축 · 외주 대행" 카테고리 포함) 재작성, T0 웹 자가진단(15문항) 페이지.
+
 ## 다국어 (한국어 원본 → 영어 번역) — 반드시 지킬 규칙
 
 - **한국어가 원본(source of truth)이다.** 루트의 `*.html`이 한국어, `en/*.html`이 영어 번역본이다. 두 언어는 파일 이름과 HTML 구조(섹션 순서, 클래스, `data-*` 속성, 이미지)가 1:1로 같아야 한다.
@@ -82,7 +90,15 @@
 | AX 진단 · 미래 전략 / AX · 미래 전략 | AX Diagnosis · Future Strategy / AX · Future Strategy |
 | 사람 중심 AX / 미래 디자인 / 미래 전략 | Human-centered AX / Future Design / Future Strategy |
 | 인간의 존엄성 / 학제적 융합 / 실행 가이드 | Human dignity / Interdisciplinary convergence / Execution guide |
-| 구축 · 외주 대행 | Build · Outsourced Delivery |
+| 구축 · 외주 대행 (구 서비스명, Work 사례에만 남음) | Build · Outsourced Delivery |
+| AX 진단 · 실행전략 | AX Diagnosis · Execution Strategy |
+| 업무 프로세스 재설계 | Process Redesign |
+| 데이터 · AI 비서 통합 구축 | Data · AI Assistant Build |
+| 성과 측정 · 검증 · 운영관리 | Performance Measurement · Verification · Operation |
+| 업종별 업무자동화 패키지 / 준비 중 | Industry Automation Packages / Coming soon |
+| 다섯 가지 질문 | Five Questions |
+| 업무 정리 맵 / AI 위임 등급표 / 인간 결정권 헌장 | Task map / AI delegation grade sheet / Human decision charter |
+| 기준선 / 고객 공동검증 / 데이터 처리 부속서 / 이견 | Baseline / Joint verification with the client / Data processing addendum / Dissent |
 | 과제 기획 · 협력 연결 | Project Planning · Partner Matching |
 | 글로컬라이제이션 · 공동 진출 | Glocalisation · Joint Expansion |
 | AX 교육 | AX Training |
@@ -105,14 +121,14 @@
 ## 파일 구조
 
 ```
-index.html        홈 (히어로, Who we serve 4대상, The Problem 통계·4가지 불확실성, Why AIDX 비교표, From Society to Company 4단계, Services 7개+상담 타일, How we work 7단계, AIDX 9-Cell, Work, Insight, CTA)
-about.html        회사 소개, Our Constitution(근본 정의 5개), Why now(이노베이션 플랫폼 5기준·현황·출처), 서비스 상세 7개(#services), 9-Cell, How we work 7단계, What you get 단계별 산출물, Partners·NDA, 일하는 원칙·판단 기준 6개
+index.html        홈 (히어로, Who we serve 4대상, The Problem 통계·4가지 불확실성, Why AIDX 비교표, Five Questions, From Society to Company 4단계, Services 8개+상담 타일, How we work 7단계, AIDX 9-Cell, Work, Insight, CTA)
+about.html        회사 소개, Our Constitution(근본 정의 5개), Why now(이노베이션 플랫폼 5기준·현황·출처), Five Questions, 서비스 상세 6개 + 함께 제공 2개(#services), 9-Cell, How we work 7단계, What you get 단계별 산출물, Partners·NDA, 일하는 원칙·판단 기준 9개
 work.html         프로젝트 사례 (분야 필터, 가상 사례 카드 6개 — 제목 클릭 시 상세로 이동, 호버 시 글로우)
 work/case-a~f.html 가상 사례 상세 6개 (영어판 en/work/). 생성기로 만든 파일이라 직접 고치지 말고 아래 "Work 가상 사례" 절차를 따른다
 contact.php       문의 폼 수신(PHP mail → drtk@wedoax.com). 받는 주소는 파일 상단 RECIPIENT 상수
 insight.html      인사이트 목록 (분류 탭)
 faq.html          자주 묻는 질문 (<details> 아코디언)
-contact.html      프로젝트 문의 폼 (문의 유형 8개: 서비스 7개 + 기타). 공개 문의 메일은 support@wedoax.com
+contact.html      프로젝트 문의 폼 (문의 유형 8개: 서비스 7개 + 기타 — 업종 패키지는 준비 중이라 제외). 공개 문의 메일은 support@wedoax.com
 glocalisation.html Glocalisation — 글로벌 기업·투자자 ↔ 한국 기업 매칭, 기술·자금 유입 → 메이드 인 코리아 → 글로벌 공동 진출 협력 모델과 컨설팅·PMO 서비스 (출처: KLP 사업계획서 대외용 V2, 가격·재무 수치는 넣지 않음)
 en/               위 7개 페이지의 영어판 (파일 이름 동일)
 assets/css/style.css
