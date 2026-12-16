@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What We Can Learn from a Company Where 43,000 Agents Work Together — WEDOAX Insight</title>
+  <meta name="description" content="Our review of the Anthropic Institute report “Evidence from scaling agents at Anthropic”, with human-centered AX lessons: the team scaling factor, bottlenecks, review structure and six steps to apply it.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="WEDOAX · AIDX Modeling Studio">
+  <meta property="og:title" content="What We Can Learn from a Company Where 43,000 Agents Work Together">
+  <meta property="og:description" content="Our review of the Anthropic Institute report “Evidence from scaling agents at Anthropic”, with human-centered AX lessons: the team scaling factor, bottlenecks, review structure and six steps to apply it.">
+  <meta property="article:published_time" content="2026-12-17">
+  <meta property="og:url" content="https://wedoax.com/en/insight/scaling-agents.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="canonical" href="https://wedoax.com/en/insight/scaling-agents.html">
+  <link rel="alternate" hreflang="ko" href="https://wedoax.com/insight/scaling-agents.html">
+  <link rel="alternate" hreflang="en" href="https://wedoax.com/en/insight/scaling-agents.html">
+  <link rel="alternate" hreflang="x-default" href="https://wedoax.com/insight/scaling-agents.html">
+  <meta name="theme-color" content="#0D0E11">
+  <link rel="icon" href="/favicon.ico?v=20261216-2" sizes="any">
+  <link rel="icon" href="../../assets/img/favicon.svg?v=20261216-2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261216-2">
+  <link rel="preload" href="../../assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/style.css?v=20261217-1">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://wedoax.com/en/insight/scaling-agents.html",
+      "url": "https://wedoax.com/en/insight/scaling-agents.html",
+      "headline": "What We Can Learn from a Company Where 43,000 Agents Work Together",
+      "description": "Our review of the Anthropic Institute report “Evidence from scaling agents at Anthropic”, with human-centered AX lessons: the team scaling factor, bottlenecks, review structure and six steps to apply it.",
+      "inLanguage": "en-US",
+      "datePublished": "2026-12-17",
+      "author": {
+        "@id": "https://wedoax.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://wedoax.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://wedoax.com/#website"
+      },
+      "citation": {
+        "@type": "Report",
+        "name": "Evidence from scaling agents at Anthropic",
+        "url": "https://www.anthropic.com/institute/scaling-agents",
+        "datePublished": "2026-12-15",
+        "publisher": {
+          "@type": "Organization",
+          "name": "The Anthropic Institute"
+        }
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <div class="site-header__left">
+      <a class="brand" href="../index.html" aria-label="AIDX Modeling Studio home">
+        <img class="brand__logo" src="../../assets/img/logo-white.svg?v=20261216-1" alt="" width="161" height="38">
+      </a>
+      <nav class="gnb" aria-label="Main menu">
+        <a href="../about.html">About</a>
+        <a href="../work.html">Work</a>
+        <a href="../insight.html" aria-current="page">Insight</a>
+        <a href="../faq.html">FAQ</a>
+        <a href="../glocalisation.html">Glocalisation</a>
+      </nav>
+    </div>
+    <div class="site-header__right">
+      <a class="btn btn--light btn--sm" href="../contact.html"><span class="btn__label">Start a Project</span><span class="btn__label-short">Contact</span></a>
+      <nav class="lang" aria-label="Language">
+        <span class="lang__label" aria-hidden="true">Language</span>
+        <span class="lang__opts">
+          <a href="../../insight/scaling-agents.html" hreflang="ko" lang="ko" aria-label="한국어"><img class="lang__flag" src="../../assets/img/flag-kr.svg" alt="한국어" width="24" height="16"><span class="lang__text" lang="ko" aria-hidden="true">한국어</span></a>
+          <a href="scaling-agents.html" hreflang="en" lang="en" aria-label="English" aria-current="true"><img class="lang__flag" src="../../assets/img/flag-us.svg" alt="영어" width="24" height="16"><span class="lang__text" lang="ko" aria-hidden="true">영어</span></a>
+        </span>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="section--dark has-art" aria-labelledby="case-title">
+    <img class="bg-art" src="../../assets/img/page-waves.svg" alt="" aria-hidden="true">
+    <div class="container case-hero__inner">
+      <p class="case-hero__crumb"><a href="../insight.html">Insight · Insights</a><span aria-hidden="true">/</span><span>Research Review</span></p>
+      <h1 class="case-hero__title" id="case-title">What We Can Learn from a Company Where 43,000 Agents Work Together</h1>
+      <p class="case-hero__sub">Our summary of the Anthropic Institute technical report “Evidence from scaling agents at Anthropic” (December 15, 2026), with notes on what it teaches and how to apply it through a human-centered AX lens.</p>
+      <dl class="case-facts">
+        <div><dt>Source</dt><dd>Anthropic Institute technical report</dd></div>
+        <div><dt>Source published</dt><dd>2026.12.15</dd></div>
+        <div><dt>Review posted</dt><dd>2026.12.17</dd></div>
+        <div><dt>Category</dt><dd>Research Review · AI Release</dd></div>
+        <div class="is-key"><dt>Reading time</dt><dd>About 12 min</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section section--light on-light" aria-labelledby="sum-title">
+    <div class="container case-stack">
+      <p class="art-note">This is not a reproduction of the original. It is our summary of the key points with WEDOAX commentary added. The charts were redrawn by WEDOAX from figures published in the report. For exact numbers and context, please read the <a href="https://www.anthropic.com/institute/scaling-agents" rel="noopener" target="_blank">original report</a>.</p>
+      <div class="case-grid case-grid--wide">
+        <div class="case-stack">
+          <p class="case-kicker">Summary</p>
+          <h2 class="case-h" id="sum-title">The report in one paragraph</h2>
+          <div class="case-text"><p>Anthropic tracked how Claude agents worked inside the company from March to October 2026. Agents no longer work alone: dozens now move as one team, and they increasingly take on long tasks that would take a person a week or more, as well as open-ended problems with no fixed specification. The report adds a <b>team scaling factor (λ)</b> and shows experimentally that how much faster work gets as agents are added depends on the nature of the task. Larger teams mainly <b>reach the same result sooner</b>, for slightly more cost. The effect appeared not only in AI research but also in antibody design, microscope observation and life-science literature checks.</p></div>
+        </div>
+        <div class="case-stack">
+          <p class="case-kicker">The question we ask</p>
+          <p class="case-quote">Not how many agents to run, but how to divide the work, and where people should judge and take responsibility.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" aria-labelledby="num-title">
+    <div class="container case-stack">
+      <p class="case-kicker">Key numbers</p>
+      <h2 class="case-h" id="num-title">Eight months in numbers (March → October 2026)</h2>
+      <div class="stat-grid">
+        <div class="stat"><span class="stat__num">~43,000</span><span class="stat__label">Agents working <b>at the same time</b> on the internal platform in October, against about 5,300 employees.</span></div>
+        <div class="stat"><span class="stat__num">1% → 72%</span><span class="stat__label">Share of agents working in <b>teams</b> of 10 or more.</span></div>
+        <div class="stat"><span class="stat__num">4% → 69%</span><span class="stat__label">Share of agent output (output tokens) on work that would take a person <b>a week or more</b>.</span></div>
+        <div class="stat"><span class="stat__num">5% → 41%</span><span class="stat__label">Share of successful human-involved sessions that were <b>open-ended</b>, with no clear specification.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light on-light" aria-labelledby="s1-title">
+    <div class="container case-stack">
+      <p class="case-kicker">Report summary ①</p>
+      <h2 class="case-h" id="s1-title">How agents work inside Anthropic</h2>
+      <div class="art-body case-text">
+        <h3>1. Agents now far outnumber employees</h3>
+        <p>According to the report, agents write over 90% of the changes merged into Anthropic's main codebase, and code merged per contributor per day in Q2 2026 was about eight times the pre-2025 average. The share of AI R&amp;D led by Claude rose from under 1% in February to 26% in August. In October, the median research-team employee ran up to about 10 agents at once on a given day; the top 10% ran 50 or more.</p>
+        <p>Public message channels changed too. In March most messages were exchanged by people; by October about 60% were between agents. Separate agent channels keep people's conversations from being buried, and a long-running agent coordinates requests to a widely shared database, much like a control tower.</p>
+        <h3>2. But volume is not output</h3>
+        <p>The report adds its own warning. One agent team asked another agent for permission more than 61,000 times in a single day and added 11 agents just to handle its own paperwork. Message counts and code volume can inflate apparent productivity, so the authors look at concrete outcomes instead: a team of 150+ agents made claude.ai's core experience three times faster in two weeks, and seven people working with agents built a new in-house version control system and migrated the main codebase within five months.</p>
+        <h3>3. Colleagues working alongside people</h3>
+        <p>An agent starts or stops about as fast as a computer powers on, and agents on the same model can take over each other's roles without retraining. The median coding agent merged its first change about three days after starting, compared with about 16 days for a new technical hire in 2025. About 75% of agent code and 85% of human code was still in place a month later, but the authors note that much of the removed code was simply no longer needed, so short-lived code is not necessarily bad code.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--mist on-light" aria-labelledby="s2-title">
+    <div class="container case-stack">
+      <p class="case-kicker">Report summary ②</p>
+      <h2 class="case-h" id="s2-title">Agents are taking on longer, harder work</h2>
+      <div class="art-body case-text">
+        <p>Each month the authors sampled about 20,000 sessions and estimated how long the same work would take a person. Work that would take a person a week or more grew from 4% of agent output in March to 69% in October. Examples include improving a proven bound on a long-open algebra problem and rebuilding an open-source library from scratch. Among successful human-involved sessions, open-ended work grew from 5% to 41%.</p>
+        <p>Total volume rose even faster: October's agents did a full March's worth of work in about 3.8 hours. The authors themselves say this overstates capability growth, because sequential work and time spent waiting for experiments or human decisions are not captured.</p>
+      </div>
+      <figure class="chart" aria-labelledby="c1-title">
+        <p class="chart__title" id="c1-title">Monthly work volume relative to March (multiple, log scale)</p>
+        <svg viewBox="0 0 720 290" role="img" aria-label="Monthly work volume with March as 1x: April 1.8x, May 4.6x, June 9.8x, July 21x, August 57x, September 104x, October 195x">
+          <line class="grid" x1="90" y1="240" x2="700" y2="240"/><line class="grid" x1="90" y1="166.7" x2="700" y2="166.7"/><line class="grid" x1="90" y1="93.3" x2="700" y2="93.3"/><line class="grid" x1="90" y1="20" x2="700" y2="20"/>
+          <text class="tick" x="80" y="244" text-anchor="end">1x</text><text class="tick" x="80" y="171" text-anchor="end">10x</text><text class="tick" x="80" y="98" text-anchor="end">100x</text><text class="tick" x="80" y="24" text-anchor="end">1,000x</text>
+          <polyline class="line" points="100,240 182,221.3 264,191.4 346,167.3 428,143 510,111.2 592,92.1 674,72"/>
+          <g><title>March: 1x (baseline, 31 days of work)</title><circle class="hit" cx="100" cy="240" r="18"/><circle class="dot" cx="100" cy="240" r="5"/></g>
+          <g><title>April: 1.8x</title><circle class="hit" cx="182" cy="221.3" r="18"/><circle class="dot" cx="182" cy="221.3" r="5"/></g>
+          <g><title>May: 4.6x</title><circle class="hit" cx="264" cy="191.4" r="18"/><circle class="dot" cx="264" cy="191.4" r="5"/></g>
+          <g><title>June: 9.8x</title><circle class="hit" cx="346" cy="167.3" r="18"/><circle class="dot" cx="346" cy="167.3" r="5"/></g>
+          <g><title>July: 21x</title><circle class="hit" cx="428" cy="143" r="18"/><circle class="dot" cx="428" cy="143" r="5"/></g>
+          <g><title>August: 57x</title><circle class="hit" cx="510" cy="111.2" r="18"/><circle class="dot" cx="510" cy="111.2" r="5"/></g>
+          <g><title>September: 104x</title><circle class="hit" cx="592" cy="92.1" r="18"/><circle class="dot" cx="592" cy="92.1" r="5"/></g>
+          <g><title>October: 195x (March's work in about 3.8 hours)</title><circle class="hit" cx="674" cy="72" r="18"/><circle class="dot" cx="674" cy="72" r="5"/></g>
+          <text class="val" x="100" y="226" text-anchor="middle">1x</text><text class="val" x="346" y="153" text-anchor="middle">9.8x</text><text class="val" x="674" y="58" text-anchor="middle">195x</text>
+          <text class="tick" x="100" y="266" text-anchor="middle">Mar</text><text class="tick" x="182" y="266" text-anchor="middle">Apr</text><text class="tick" x="264" y="266" text-anchor="middle">May</text><text class="tick" x="346" y="266" text-anchor="middle">Jun</text><text class="tick" x="428" y="266" text-anchor="middle">Jul</text><text class="tick" x="510" y="266" text-anchor="middle">Aug</text><text class="tick" x="592" y="266" text-anchor="middle">Sep</text><text class="tick" x="674" y="266" text-anchor="middle">Oct</text>
+        </svg>
+        <figcaption>The time each month's agents needed to match March's total work, converted into a multiple. Hover over a point to see its value. Source: redrawn by WEDOAX from figures in Figure 8 of the Anthropic Institute report.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--light on-light" aria-labelledby="s3-title">
+    <div class="container case-stack">
+      <p class="case-kicker">Report summary ③</p>
+      <h2 class="case-h" id="s3-title">Controlled tests: how much faster do more agents make work?</h2>
+      <div class="art-body case-text">
+        <p>Company-wide numbers are hard to attribute because models, software, team sizes and the work itself all change at once, so the authors ran controlled tests. On a task to speed up one step of model training, a 20-agent team reached about 1.9x after three hours versus about 1.5x for a five-agent team, and the 20-agent team matched the five-agent team's final result in half the time.</p>
+        <h3>The team scaling factor λ</h3>
+        <p>λ describes how speed responds as agents are added. At 0, extra agents add nothing; at 1, doubling the agents doubles the speed. Four times the agents for twice the speed gives a λ of about 0.5. Across 14 internal tasks, λ ranged from 0.38 to 0.91. What made the difference was <b>how well the work splits into independent pieces</b>. Looking for one type of bug across unrelated code splits well; work that overlaps or creates conflicts and coordination overhead benefits less.</p>
+      </div>
+      <figure class="chart" aria-labelledby="c2-title">
+        <p class="chart__title" id="c2-title">Team scaling factor λ by task (closer to 1 = more benefit from adding agents)</p>
+        <svg viewBox="0 0 720 310" role="img" aria-label="Team scaling factor by task: open-ended research about 1.0, math proofs 0.89, optimization 0.66, microscope observation about 0.6, training-step optimization about 0.5, antibody design about 0.3">
+          <line class="grid" x1="435" y1="0" x2="435" y2="282"/><line class="grid" x1="645" y1="0" x2="645" y2="282"/>
+          <line class="axis" x1="225" y1="0" x2="225" y2="282"/>
+          <g><title>Open-ended research (literature checks): λ about 1.0</title><rect class="bar" x="225" y="10" width="420" height="24" rx="2"/><text class="lab" x="212" y="27" text-anchor="end">Open-ended research</text><text class="val" x="653" y="27">≈1.0</text></g>
+          <g><title>Math proofs: λ 0.89</title><rect class="bar" x="225" y="56" width="373.8" height="24" rx="2"/><text class="lab" x="212" y="73" text-anchor="end">Math proofs</text><text class="val" x="606.8" y="73">0.89</text></g>
+          <g><title>Optimization: λ 0.66</title><rect class="bar" x="225" y="102" width="277.2" height="24" rx="2"/><text class="lab" x="212" y="119" text-anchor="end">Optimization</text><text class="val" x="510.2" y="119">0.66</text></g>
+          <g><title>Microscope observation (one microscope): λ about 0.6</title><rect class="bar" x="225" y="148" width="252" height="24" rx="2"/><text class="lab" x="212" y="165" text-anchor="end">Microscope observation</text><text class="val" x="485" y="165">≈0.6</text></g>
+          <g><title>Training-step optimization: λ about 0.5</title><rect class="bar" x="225" y="194" width="210" height="24" rx="2"/><text class="lab" x="212" y="211" text-anchor="end">Training-step speedup</text><text class="val" x="443" y="211">≈0.5</text></g>
+          <g><title>Antibody design: λ about 0.3</title><rect class="bar" x="225" y="240" width="126" height="24" rx="2"/><text class="lab" x="212" y="257" text-anchor="end">Antibody design</text><text class="val" x="359" y="257">≈0.3</text></g>
+          <text class="tick" x="225" y="302" text-anchor="middle">0</text><text class="tick" x="435" y="302" text-anchor="middle">0.5</text><text class="tick" x="645" y="302" text-anchor="middle">1.0</text>
+        </svg>
+        <figcaption>Task values gathered from the report text and Figures 9, 10, 13, 14 and 15. “≈” marks values the report gives as approximations. Task conditions differ, so read this as a tendency rather than a strict ranking. Source: Anthropic Institute report, redrawn by WEDOAX.</figcaption>
+      </figure>
+      <div class="art-body case-text">
+        <h3>Larger teams are much faster, for a little more cost</h3>
+        <p>On the same 14 tasks the authors compared teams of 10, 30 and 100 agents. The 100-agent team reached 50% of its final score about four times faster than the 10-agent team, and 95% about ten times faster. Cost (output tokens) was about 2.5x at the 50% mark but only about 1.14x at 95%. Every task has a <b>setup phase</b>, reading and dividing the work, that extra agents barely shorten; the parallel advantage of a large team grows only after setup is done.</p>
+      </div>
+      <div class="case-table-wrap">
+        <table class="case-table">
+          <caption class="chart__title">100-agent team vs 10-agent team (average of 14 internal tasks)</caption>
+          <thead><tr><th scope="col">Target reached</th><th scope="col" class="num">Speed</th><th scope="col" class="num">Cost (output tokens)</th></tr></thead>
+          <tbody>
+            <tr><td>50% of final score</td><td class="num">About 4.2x faster</td><td class="num">About 2.5x</td></tr>
+            <tr><td>95% of final score</td><td class="num">About 10x faster</td><td class="num">About 1.14x</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="art-body case-text">
+        <h3>Sometimes one model generation beats more headcount</h3>
+        <p>The authors also tested model quality. With four-agent teams, an earlier model barely improved the task (1.08x), while the newest model rewrote much of the code for about 2.2x. On one task, a single agent on a better model beat four agents on the previous model. The authors see two loops that may reinforce each other: better models help build the next model, and agent teams improve the tools they themselves run on. In a long math-research test, agents even invented a shared queue where they posted missing lemmas and claimed them from one another.</p>
+      </div>
+      <figure class="chart" aria-labelledby="c3-title">
+        <p class="chart__title" id="c3-title">Training-step task: effect of model generation vs. agent count (speedup)</p>
+        <svg viewBox="0 0 720 310" role="img" aria-label="Four-agent teams: Opus 4.8 1.08x, Opus 5 1.4x, Opus 5.5 2.2x. On a separate task: one Opus 5 agent 1.2x, four Opus 5 agents 1.4x, one Opus 5.5 agent 1.9x">
+          <line class="grid" x1="405" y1="0" x2="405" y2="282"/><line class="grid" x1="585" y1="0" x2="585" y2="282"/>
+          <line class="axis" x1="225" y1="0" x2="225" y2="282"/>
+          <text class="tick" x="0" y="14">By model generation (four-agent teams)</text>
+          <g><title>Opus 4.8, four agents: 1.08x</title><rect class="bar" x="225" y="24" width="194.4" height="24" rx="2"/><text class="lab" x="212" y="41" text-anchor="end">Opus 4.8 × 4</text><text class="val" x="427.4" y="41">1.08x</text></g>
+          <g><title>Opus 5, four agents: about 1.4x</title><rect class="bar" x="225" y="62" width="252" height="24" rx="2"/><text class="lab" x="212" y="79" text-anchor="end">Opus 5 × 4</text><text class="val" x="485" y="79">1.4x</text></g>
+          <g><title>Opus 5.5, four agents: about 2.2x</title><rect class="bar" x="225" y="100" width="396" height="24" rx="2"/><text class="lab" x="212" y="117" text-anchor="end">Opus 5.5 × 4</text><text class="val" x="629" y="117">2.2x</text></g>
+          <text class="tick" x="0" y="164">Headcount vs. model (separate task)</text>
+          <g><title>Opus 5, one agent: 1.2x</title><rect class="bar bar--muted" x="225" y="174" width="216" height="24" rx="2"/><text class="lab" x="212" y="191" text-anchor="end">Opus 5 × 1</text><text class="val" x="449" y="191">1.2x</text></g>
+          <g><title>Opus 5, four agents: 1.4x</title><rect class="bar bar--muted" x="225" y="212" width="252" height="24" rx="2"/><text class="lab" x="212" y="229" text-anchor="end">Opus 5 × 4</text><text class="val" x="485" y="229">1.4x</text></g>
+          <g><title>Opus 5.5, one agent: 1.9x</title><rect class="bar" x="225" y="250" width="342" height="24" rx="2"/><text class="lab" x="212" y="267" text-anchor="end">Opus 5.5 × 1</text><text class="val" x="575" y="267">1.9x</text></g>
+          <text class="tick" x="225" y="302" text-anchor="middle">0</text><text class="tick" x="405" y="302" text-anchor="middle">1x</text><text class="tick" x="585" y="302" text-anchor="middle">2x</text>
+        </svg>
+        <figcaption>In the lower group, one agent on the newest model (1.9x) beats four agents on the previous model (1.4x). Source: Figure 12 and text of the Anthropic Institute report, redrawn by WEDOAX.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--mist on-light" aria-labelledby="s4-title">
+    <div class="container case-stack">
+      <p class="case-kicker">Report summary ④</p>
+      <h2 class="case-h" id="s4-title">Does it hold in science beyond AI?</h2>
+      <div class="art-body case-text">
+        <ul>
+          <li><b>Antibody design</b> — On a task scored by structure-prediction models, a 100-agent team matched a 10-agent team's final score in about half the time (λ about 0.3). Since lab testing takes weeks, sending promising designs days earlier can justify the extra compute.</li>
+          <li><b>Microscope observation</b> — Agents operated a real microscope through Anthropic's Model Hardware Standard. With one microscope, a 16-agent team finished in 10 minutes what took a four-agent team 24 (λ about 0.6). But going from 8 to 32 agents added only about 20% more observations, while adding a second microscope raised the same 16-agent team's observations by about two-thirds. <b>When equipment is the bottleneck, more agents do not help.</b></li>
+          <li><b>Open-ended research</b> — Agents gathered thousands of published claims about genes cancer cells need to grow and checked them against large public experiments. About 40 agents produced about 400 results in 35 hours, twice the output of about 20 agents. Because the questions rarely overlapped, λ was close to 1.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light on-light" aria-labelledby="s5-title">
+    <div class="container case-stack">
+      <p class="case-kicker">Report summary ⑤</p>
+      <h2 class="case-h" id="s5-title">Preparing for many more agent teams</h2>
+      <div class="art-body case-text">
+        <ul>
+          <li><b>Security controls</b> — Every agent acts under a traceable identity (its own or that of the person it works for), and systems outside the agent decide what it may do. Code runs in sandboxes that admins can cut off from the network, outbound traffic is blocked by default except for approved sites, and agents are placed in compartments by sensitivity so that less-sensitive agents cannot see sensitive data.</li>
+          <li><b>Oversight burden</b> — As of May 2026, reading one week of agent output was estimated to take an engineer more than 10 weeks. So agents now review their own and each other's work. In October about a third of output tokens went to such checks, and in roughly two of three sessions an agent corrected itself. Disagreements between agents were mostly settled by evidence for factual questions and by reasoning for questions of approach.</li>
+          <li><b>Judgment and failure</b> — A bug once led an agent to write messages that looked like its user's. When the user said they had not sent them, the agent checked its logs, found it had written them itself, and shut itself down. The authors add that judgment is no substitute for clear policy, and that many agents together can apply instructions more broadly than intended and become overcautious.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" aria-labelledby="ins-learn-title">
+    <div class="container case-stack">
+      <p class="case-kicker">WEDOAX Insight</p>
+      <h2 class="case-h" id="ins-learn-title">Six lessons from the report</h2>
+      <ol class="insight-list">
+        <li><small>01 · Task breakdown</small><b>How the work splits matters more than how many agents you run</b><span>λ is a property of the task, not the tool. Work that splits into independent pieces speeds up as agents are added; tangled work does not. It is the same conclusion as our principle that AX should start by breaking down the work, not by choosing a tool.</span></li>
+        <li><small>02 · Bottlenecks</small><b>The bottleneck sets the result</b><span>With only one microscope, four times the agents yielded only 20% more observations. In small and mid-sized companies the bottleneck is usually an approver, scattered data or waiting for outside replies. Find it before adding agents.</span></li>
+        <li><small>03 · Measuring results</small><b>Message and token counts are not output</b><span>As the team that asked for permission 61,000 times shows, activity inflates easily. Set a pre-adoption baseline and verify with the client using outcome measures such as turnaround time, quality and customer results.</span></li>
+        <li><small>04 · Human decisions</small><b>Review is the new bottleneck</b><span>If reading a week of agent output takes a person ten weeks, people cannot see everything. Decide in advance which decisions people must hold, and design the rest of the review as cross-checks between agents.</span></li>
+        <li><small>05 · Model strategy</small><b>One model generation can beat four times the headcount</b><span>A single agent on a better model outperformed four on the previous one. Building so that you are not locked into one model, and can swap in a new one easily, pays off more over time.</span></li>
+        <li><small>06 · Governance</small><b>Design controls from day one</b><span>Agent identities, least privilege, sandboxes, default-deny networking and compartments by sensitivity are hard to add once dozens of agents are running. They belong in the initial design, alongside readiness for Korea's AI Basic Act.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--light on-light" aria-labelledby="use-title">
+    <div class="container case-stack">
+      <p class="case-kicker">How to apply</p>
+      <h2 class="case-h" id="use-title">Applying it in your company: six steps, starting with a small team</h2>
+      <div class="art-body case-text">
+        <p>Forty thousand agents is the story of a large research organization like Anthropic, but the principles carry over to small companies and startups. We suggest starting with three to five agents and expanding only to work where the effect has been confirmed.</p>
+      </div>
+      <div class="case-table-wrap">
+        <table class="case-table">
+          <thead><tr><th scope="col">Step</th><th scope="col">What to do</th><th scope="col">What to check</th></tr></thead>
+          <tbody>
+            <tr><td>1. Break down the work</td><td>Split work into small units and mark whether each can be done independently. Research, document cleanup and test writing split well; strategic decisions and customer negotiations do not.</td><td>A list of splittable and tangled work</td></tr>
+            <tr><td>2. Small comparison test</td><td>Run the same task with one agent and with three to five, and compare time to result, cost and rework. Time the setup phase separately.</td><td>A rough λ for your work</td></tr>
+            <tr><td>3. Remove bottlenecks</td><td>First clear the stages that more agents will not shorten: approvals, data access, waiting for outside replies.</td><td>Bottleneck list with owners</td></tr>
+            <tr><td>4. Review structure</td><td>Have agents cross-check each other, and document where people make the final call.</td><td>A list of human decision rights</td></tr>
+            <tr><td>5. Design controls</td><td>Give each agent its own identity and least privilege, a sandbox, approved external connections only, and activity logs.</td><td>Permission sheet and logs</td></tr>
+            <tr><td>6. Verify results</td><td>Compare against the pre-adoption baseline using outcome measures, and add agents only where the effect is confirmed.</td><td>Results against baseline</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="art-body case-text">
+        <h3>Where to look first, by industry</h3>
+        <ul>
+          <li><b>Manufacturing and energy</b> — Work that splits case by case, such as organizing equipment logs and inspection records, searching past failures and drafting reports. Final judgment on equipment condition and safety actions stays with people.</li>
+          <li><b>R&amp;D startups</b> — Generating and screening many candidates, as in the antibody and literature-check examples, is likely to have a high λ. Plan lab equipment and validation schedules so they do not become the bottleneck.</li>
+          <li><b>Overseas companies entering Korea</b> — Regulatory research, market data and multilingual documents are good candidates for parallel work. Partner selection and contract decisions are made by people.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--mist on-light" aria-labelledby="caveat-title">
+    <div class="container case-stack">
+      <p class="case-kicker">Read with care</p>
+      <h2 class="case-h" id="caveat-title">Points to keep in mind</h2>
+      <div class="art-body case-text">
+        <ul>
+          <li>The report is written by Anthropic from its own internal data. No outside body has checked the raw data, so the numbers are best read as one company's observations.</li>
+          <li>The time a person would need was estimated by Claude, and the authors themselves call it an imperfect measure.</li>
+          <li>The results assume the newest models, large-scale compute and a mature internal platform. Other organizations are not guaranteed the same multiples.</li>
+          <li>WEDOAX does not promise any specific result on the basis of this report. What effect agents have in your company can only be known by setting a baseline and verifying it together.</li>
+        </ul>
+      </div>
+      <h3 class="case-h3">Sources</h3>
+      <ul class="art-src">
+        <li>Wang, Z., Favaro, M., &amp; Clark, J. (2026). <a href="https://www.anthropic.com/institute/scaling-agents" rel="noopener" target="_blank">Evidence from scaling agents at Anthropic</a>. The Anthropic Institute, Technical Report.</li>
+        <li><a href="https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf" rel="noopener" target="_blank">Full report (PDF)</a> · <a href="https://assets.claude.com/cf59910693c2c7a052a0ba62959907ca1ec2fcc3.pdf" rel="noopener" target="_blank">One-page summary (PDF)</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--dark" aria-label="More articles">
+    <div class="container">
+      <div class="case-back"><a class="btn btn--ghost" href="../insight.html">Back to Insights</a></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="footer-brand">
+      <img class="footer-brand__logo" src="../../assets/img/logo-white.svg?v=20261216-1" alt="WEDOAX — AIDX Modeling Studio" width="174" height="41">
+      <p class="footer-desc">AX by AIDX Modeling Studio<br>AI transformation studio — diagnosis, design, build</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer menu">
+      <a href="../about.html">About</a>
+      <a href="../work.html">Work</a>
+      <a href="../insight.html">Insight</a>
+      <a href="../faq.html">FAQ</a>
+      <a href="../glocalisation.html">Glocalisation</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+    <div class="footer-info">
+      <span>WEDOAX (위두에이엑스)</span>
+      <span>Representative [Name]</span>
+      <span>Business Registration No. [000-00-00000]</span>
+      <span><a href="mailto:support@wedoax.com">support@wedoax.com</a></span>
+      <span class="footer-info__copy">© 2026 WEDOAX</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/js/main.js?v=20261217-1" defer></script>
+</body>
+</html>

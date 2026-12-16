@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Insight — WEDOAX · AIDX Modeling Studio</title>
-  <meta name="description" content="사람 중심 AX와 미래 전략, AI 검색 최적화에 관한 관점, 그리고 현장에서 쌓은 실무 노트.">
+  <meta name="description" content="인공지능 관련 뉴스와 발표 자료, 리서치 리포트를 읽고 사람 중심 AX 관점에서 리뷰합니다. 무엇을 배우고 어떻게 활용할지까지 함께 정리하며, 가장 최근 글이 맨 위에 옵니다.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="WEDOAX · AIDX Modeling Studio">
   <meta property="og:title" content="Insight — AIDX Modeling Studio">
@@ -15,9 +15,11 @@
   <link rel="alternate" hreflang="en" href="https://wedoax.com/en/insight.html">
   <link rel="alternate" hreflang="x-default" href="https://wedoax.com/insight.html">
   <meta name="theme-color" content="#0D0E11">
-  <link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico?v=20261216-2" sizes="any">
+  <link rel="icon" href="assets/img/favicon.svg?v=20261216-2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261216-2">
   <link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css?v=20261216-1">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261217-1">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -27,7 +29,7 @@
       "@id": "https://wedoax.com/insight.html",
       "url": "https://wedoax.com/insight.html",
       "name": "Insight — WEDOAX · AIDX Modeling Studio",
-      "description": "사람 중심 AX와 미래 전략, AI 검색 최적화에 관한 관점, 그리고 현장에서 쌓은 실무 노트.",
+      "description": "인공지능 관련 뉴스와 발표 자료, 리서치 리포트를 읽고 사람 중심 AX 관점에서 리뷰합니다. 무엇을 배우고 어떻게 활용할지까지 함께 정리하며, 가장 최근 글이 맨 위에 옵니다.",
       "inLanguage": "ko-KR",
       "isPartOf": {
         "@id": "https://wedoax.com/#website"
@@ -79,7 +81,7 @@
         <p class="eyebrow">Insight</p>
         <h1 class="page-title" id="ins-title">인사이트</h1>
       </div>
-      <p class="page-lead">사람 중심 AX와 미래 전략, AI 검색 최적화에 관한 관점, 그리고 현장에서 쌓은 실무 노트.</p>
+      <p class="page-lead">인공지능 관련 뉴스와 발표 자료, 리서치 리포트를 읽고 사람 중심 AX 관점에서 리뷰합니다. 무엇을 배우고 어떻게 활용할지까지 함께 정리하며, 가장 최근 글이 맨 위에 옵니다.</p>
     </div>
   </section>
 
@@ -87,67 +89,27 @@
     <div class="container">
       <div class="tabs" role="group" aria-label="분류별 보기" data-filter-group="post-list">
         <button class="tab" type="button" data-filter="all" aria-pressed="true">전체</button>
+        <button class="tab" type="button" data-filter="news" aria-pressed="false">AI 뉴스 · 발표</button>
+        <button class="tab" type="button" data-filter="research" aria-pressed="false">리서치 리뷰</button>
         <button class="tab" type="button" data-filter="ax" aria-pressed="false">AX · 미래 전략</button>
         <button class="tab" type="button" data-filter="aieo" aria-pressed="false">AI-EO</button>
         <button class="tab" type="button" data-filter="reg" aria-pressed="false">규제 · 거버넌스</button>
         <button class="tab" type="button" data-filter="build" aria-pressed="false">구축 노트</button>
       </div>
 
-      <!-- TODO: 글 상세 페이지가 생기면 각 article을 <a href="insight/글주소.html">로 감싸세요. -->
+      <!-- 새 글 추가: insight/글주소.html(영어 en/insight/)을 만들고, 지금의 feature를 .posts 맨 위 post로 옮긴 뒤 새 글을 feature 자리에 넣는다. 모든 글에 data-date="YYYY-MM-DD"를 달면 main.js가 .posts를 최신순으로 정렬한다. -->
       <div id="post-list">
-        <article class="feature" data-cat="reg">
-          <div class="feature__media"><img class="bg-art" src="assets/img/art-shield.svg" alt="" aria-hidden="true"></div>
+        <article class="feature" data-cat="research news" data-date="2026-12-17">
+          <a class="feature__media" href="insight/scaling-agents.html" tabindex="-1" aria-hidden="true"><img class="bg-art" src="assets/img/art-dots.svg" alt=""></a>
           <div class="feature__body">
-            <span class="cat">Featured · 규제 · 거버넌스</span>
-            <h2 class="feature__title">AI 기본법 시행 이후, AX 프로젝트 계약에서 확인할 것</h2>
-            <p class="feature__excerpt">AI를 도입하는 기업도, 구축하는 쪽도 계약 단계에서 함께 점검해야 할 항목이 생겼습니다. 프로젝트 계약서에 반영할 조항을 정리합니다.</p>
-            <p class="meta"><span>[YYYY.MM.DD]</span><span>[N분 읽기]</span></p>
+            <span class="cat">Featured · 리서치 리뷰</span>
+            <h2 class="feature__title"><a href="insight/scaling-agents.html">에이전트 4만 3천 개가 함께 일하는 회사에서 배울 것</a></h2>
+            <p class="feature__excerpt">Anthropic Institute의 에이전트 팀 확장 보고서를 한국어로 정리했습니다. 에이전트를 늘리면 일이 얼마나 빨라지는지(팀 확장 계수 λ), 병목과 검토 구조, 그리고 우리 회사에 적용하는 6단계까지.</p>
+            <p class="meta"><span>2026.12.17</span><span>약 15분 읽기</span><span>원문: Anthropic Institute</span></p>
           </div>
         </article>
 
-        <div class="posts">
-          <article class="post" data-cat="ax">
-            <div class="post__media"><img class="bg-art" src="assets/img/art-roadmap.svg" alt="" aria-hidden="true"></div>
-            <span class="cat">AX · 미래 전략</span>
-            <h3 class="post__title">AI를 어디까지, 어떻게 쓸 것인가: 사람 중심 AX의 첫 질문</h3>
-            <p class="post__excerpt">자동화할 수 있는 일과 자동화해도 되는 일은 다릅니다. 인간의 존엄성과 구성원의 역할을 기준으로 AI의 범위를 정하는 방법.</p>
-            <p class="meta"><span>[YYYY.MM.DD]</span><span>[N분 읽기]</span></p>
-          </article>
-          <article class="post" data-cat="aieo">
-            <div class="post__media"><img class="bg-art" src="assets/img/art-rays.svg" alt="" aria-hidden="true"></div>
-            <span class="cat">AI-EO</span>
-            <h3 class="post__title">검색 다음은 ‘답변’이다: AI-EO가 SEO와 다른 점</h3>
-            <p class="post__excerpt">순위 경쟁에서 인용 경쟁으로. 생성형 AI가 답변을 만드는 방식과 기업이 준비할 것.</p>
-            <p class="meta"><span>[YYYY.MM.DD]</span><span>[N분 읽기]</span></p>
-          </article>
-          <article class="post" data-cat="ax">
-            <div class="post__media"><img class="bg-art" src="assets/img/art-scan.svg" alt="" aria-hidden="true"></div>
-            <span class="cat">AX · 미래 전략</span>
-            <h3 class="post__title">AX 진단은 왜 기술이 아니라 업무에서 시작해야 하는가</h3>
-            <p class="post__excerpt">도구를 먼저 고르면 과제가 도구에 맞춰집니다. 업무 단위로 쪼개 보는 진단의 순서.</p>
-            <p class="meta"><span>[YYYY.MM.DD]</span><span>[N분 읽기]</span></p>
-          </article>
-          <article class="post" data-cat="build">
-            <div class="post__media"><img class="bg-art" src="assets/img/art-blocks.svg" alt="" aria-hidden="true"></div>
-            <span class="cat">구축 노트</span>
-            <h3 class="post__title">업무 자동화 에이전트, 작게 시작해 넓히는 법</h3>
-            <p class="post__excerpt">반복 업무 하나에서 시작해 검증하고, 범위를 넓혀 가는 구축 방식.</p>
-            <p class="meta"><span>[YYYY.MM.DD]</span><span>[N분 읽기]</span></p>
-          </article>
-          <article class="post" data-cat="ax">
-            <div class="post__media"><img class="bg-art" src="assets/img/art-scan.svg" alt="" aria-hidden="true"></div>
-            <span class="cat">AX · 미래 전략</span>
-            <h3 class="post__title">9-Cell로 보는 우리 회사의 AX 유형</h3>
-            <p class="post__excerpt">관점과 전환 축을 교차해 보면, 같은 AI 도입도 전혀 다른 과제가 됩니다.</p>
-            <p class="meta"><span>[YYYY.MM.DD]</span><span>[N분 읽기]</span></p>
-          </article>
-          <article class="post" data-cat="aieo">
-            <div class="post__media"><img class="bg-art" src="assets/img/art-rays.svg" alt="" aria-hidden="true"></div>
-            <span class="cat">AI-EO</span>
-            <h3 class="post__title">생성형 AI는 우리 브랜드를 어떻게 설명하고 있을까</h3>
-            <p class="post__excerpt">주요 AI 서비스에서 브랜드 노출과 설명의 정확도를 점검하는 방법.</p>
-            <p class="meta"><span>[YYYY.MM.DD]</span><span>[N분 읽기]</span></p>
-          </article>
+        <div class="posts" data-sort="date">
         </div>
       </div>
     </div>
@@ -187,6 +149,6 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261216-1" defer></script>
+<script src="assets/js/main.js?v=20261217-1" defer></script>
 </body>
 </html>

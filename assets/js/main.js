@@ -39,6 +39,18 @@
     if (initial) select(initial);
   });
 
+  /* 2a. Newest first: sort children of [data-sort="date"] by data-date (YYYY-MM-DD).
+         Items without a date keep their order after the dated ones. --------- */
+  document.querySelectorAll('[data-sort="date"]').forEach(function (list) {
+    var items = Array.prototype.slice.call(list.children);
+    items.map(function (el, i) { return { el: el, d: el.getAttribute('data-date') || '', i: i }; })
+      .sort(function (a, b) {
+        if (a.d !== b.d) return a.d < b.d ? 1 : -1;
+        return a.i - b.i;
+      })
+      .forEach(function (x) { list.appendChild(x.el); });
+  });
+
   /* 2. Filter groups (Work chips, Insight tabs) --------------------------- */
   document.querySelectorAll('[data-filter-group]').forEach(function (group) {
     var target = document.getElementById(group.getAttribute('data-filter-group'));

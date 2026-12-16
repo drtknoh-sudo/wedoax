@@ -14,7 +14,7 @@
 
 **사용자(DR. TK)가 결정한 디자인 방향 — 바꾸지 말 것**
 - 레퍼런스: skax.co.kr 방향(다크 시네마틱 히어로, 굵은 Pretendard, 다크/화이트 교차, 이미지형 타일). 단 SK의 로고·색·이미지는 쓰지 않는다.
-- 로고 (2026-12-13 사용자가 새로 만든 공식 로고로 교체): 3×3 둥근 사각형 심볼(채움 4칸 + 테두리 5칸, 체크무늬) + 두 줄 워드마크 `AIDX Modeling Studio` / `WEDOAX`, 서체 Helvetica Neue Medium, **흑백 단색**. 원본은 저장소 밖 `WEDOAX_website/wedoax logo.pdf`, 윤곽선 벡터 파일은 `WEDOAX_website/brand-logo/`(인쇄용 PDF_CMYK, 화면용 SVG_RGB). 사이트에서는 `assets/img/logo-white.svg`(어두운 바탕: 흰색), 흰 바탕에는 `assets/img/logo-black.svg`(검은 바탕의 흰 부분을 검정으로 반전한 버전)를 쓴다. 로고 색을 바꾸거나 글자를 HTML 텍스트로 다시 조합하지 않는다. 파비콘은 `assets/img/logo-mark.svg`(검정 바탕 흰 심볼). 회사명 표기는 `위두에이엑스`.
+- 로고 (2026-12-13 사용자가 새로 만든 공식 로고로 교체): 3×3 둥근 사각형 심볼(채움 4칸 + 테두리 5칸, 체크무늬) + 두 줄 워드마크 `AIDX Modeling Studio` / `WEDOAX`, 서체 Helvetica Neue Medium, **흑백 단색**. 원본은 저장소 밖 `WEDOAX_website/wedoax logo.pdf`, 윤곽선 벡터 파일은 `WEDOAX_website/brand-logo/`(인쇄용 PDF_CMYK, 화면용 SVG_RGB). 사이트에서는 `assets/img/logo-white.svg`(어두운 바탕: 흰색), 흰 바탕에는 `assets/img/logo-black.svg`(검은 바탕의 흰 부분을 검정으로 반전한 버전)를 쓴다. 로고 색을 바꾸거나 글자를 HTML 텍스트로 다시 조합하지 않는다. 파비콘(2026-12-16 교체): `brand-logo/SVG_RGB/wedoax-symbol_white.svg` 심볼을 검정 둥근 사각형에 얹은 `assets/img/favicon.svg` + 루트 `favicon.ico`(16/32/48) + 루트 `apple-touch-icon.png`(180), 26개 HTML에서 `?v=` 버전을 붙여 부른다. 옛 파란색 아이콘이 브라우저 캐시에 남아 있던 문제 때문이므로, 파비콘을 바꾸면 이 `?v=` 값을 꼭 올린다. `logo-mark.svg`는 JSON-LD `logo`용으로만 남아 있다. 회사명 표기는 `위두에이엑스`.
 - 메뉴 5개(About, Work, Insight, FAQ, Glocalisation — 2026-12-10 사용자 지시로 FAQ 오른쪽에 추가) + "프로젝트 문의하기" 버튼 + 언어 선택(국기: 태극기/성조기, 마우스를 올리면 글자로 바뀜 — 한국어 페이지는 KOR/ENG, 영어 페이지는 한국어/영어. 그 언어가 필요한 사람이 읽을 수 있게 일부러 반대로 표기, 2026-12-10 사용자 지시).
 - 헤더 오른쪽: "프로젝트 문의하기" 버튼은 오른쪽 위 안쪽, 그 바로 오른쪽에 Language 영역 — 둘은 항상 같은 줄(세로 가운데 정렬)이며 갈라지지 않는다. (2026-12-10 사용자 지시)
 
@@ -126,7 +126,8 @@ about.html        회사 소개, Our Constitution(근본 정의 5개), Why now(�
 work.html         프로젝트 사례 (분야 필터, 가상 사례 카드 6개 — 제목 클릭 시 상세로 이동, 호버 시 글로우)
 work/case-a~f.html 가상 사례 상세 6개 (영어판 en/work/). 생성기로 만든 파일이라 직접 고치지 말고 아래 "Work 가상 사례" 절차를 따른다
 contact.php       문의 폼 수신(PHP mail → drtk@wedoax.com). 받는 주소는 파일 상단 RECIPIENT 상수
-insight.html      인사이트 목록 (분류 탭)
+insight.html      인사이트 목록 (분류 탭) — AI 뉴스·발표 자료·리서치 리포트를 사람 중심 AX 관점으로 리뷰하는 공간(2026-12-17 사용자 지시). 최신 글이 맨 위: 새 글을 feature 자리에, 이전 feature는 .posts 맨 위로 옮기고 모든 글에 data-date를 단다(main.js가 .posts를 날짜 내림차순 정렬)
+insight/*.html    인사이트 글 상세 (영어판 en/insight/). 원문은 전문 번역하지 않고 요약·리뷰 + 출처 링크, 그래프는 원문 수치로 직접 그린 인라인 SVG(.chart). 새 글을 추가하면 sitemap.js를 다시 돌린다(insight/ 자동 포함)
 faq.html          자주 묻는 질문 (<details> 아코디언)
 contact.html      프로젝트 문의 폼 (문의 유형 8개: 서비스 7개 + 기타 — 업종 패키지는 준비 중이라 제외). 공개 문의 메일은 support@wedoax.com
 glocalisation.html Glocalisation — 글로벌 기업·투자자 ↔ 한국 기업 매칭, 기술·자금 유입 → 메이드 인 코리아 → 글로벌 공동 진출 협력 모델과 컨설팅·PMO 서비스 (출처: KLP 사업계획서 대외용 V2, 가격·재무 수치는 넣지 않음)

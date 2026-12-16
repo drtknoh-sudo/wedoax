@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Insight — WEDOAX · AIDX Modeling Studio</title>
-  <meta name="description" content="Perspectives on human-centered AX, future strategy and AI search optimization, plus practical notes from the field.">
+  <meta name="description" content="We read AI news, announcements and research reports and review them through a human-centered AX lens, covering what to learn and how to apply it. The newest posts appear at the top.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="WEDOAX · AIDX Modeling Studio">
   <meta property="og:title" content="Insight — AIDX Modeling Studio">
@@ -15,9 +15,11 @@
   <link rel="alternate" hreflang="en" href="https://wedoax.com/en/insight.html">
   <link rel="alternate" hreflang="x-default" href="https://wedoax.com/insight.html">
   <meta name="theme-color" content="#0D0E11">
-  <link rel="icon" href="../assets/img/logo-mark.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico?v=20261216-2" sizes="any">
+  <link rel="icon" href="../assets/img/favicon.svg?v=20261216-2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261216-2">
   <link rel="preload" href="../assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-1">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261217-1">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -27,7 +29,7 @@
       "@id": "https://wedoax.com/en/insight.html",
       "url": "https://wedoax.com/en/insight.html",
       "name": "Insight — WEDOAX · AIDX Modeling Studio",
-      "description": "Perspectives on human-centered AX, future strategy and AI search optimization, plus practical notes from the field.",
+      "description": "We read AI news, announcements and research reports and review them through a human-centered AX lens, covering what to learn and how to apply it. The newest posts appear at the top.",
       "inLanguage": "en-US",
       "isPartOf": {
         "@id": "https://wedoax.com/#website"
@@ -79,7 +81,7 @@
         <p class="eyebrow">Insight</p>
         <h1 class="page-title" id="ins-title">Insights</h1>
       </div>
-      <p class="page-lead">Perspectives on human-centered AX, future strategy and AI search optimization, plus practical notes from the field.</p>
+      <p class="page-lead">We read AI news, announcements and research reports and review them through a human-centered AX lens, covering what to learn and how to apply it. The newest posts appear at the top.</p>
     </div>
   </section>
 
@@ -87,67 +89,27 @@
     <div class="container">
       <div class="tabs" role="group" aria-label="Filter by topic" data-filter-group="post-list">
         <button class="tab" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="tab" type="button" data-filter="news" aria-pressed="false">AI News · Releases</button>
+        <button class="tab" type="button" data-filter="research" aria-pressed="false">Research Reviews</button>
         <button class="tab" type="button" data-filter="ax" aria-pressed="false">AX · Future Strategy</button>
         <button class="tab" type="button" data-filter="aieo" aria-pressed="false">AI-EO</button>
         <button class="tab" type="button" data-filter="reg" aria-pressed="false">Regulation · Governance</button>
         <button class="tab" type="button" data-filter="build" aria-pressed="false">Build Notes</button>
       </div>
 
-      <!-- TODO: when article pages exist, wrap each article in <a href="insight/slug.html"> (mirror ../insight.html). -->
+      <!-- New post: create en/insight/slug.html (Korean in ../insight/), move the current feature to the top of .posts, and put the new post in the feature slot. Give every post data-date="YYYY-MM-DD"; main.js sorts .posts newest first. -->
       <div id="post-list">
-        <article class="feature" data-cat="reg">
-          <div class="feature__media"><img class="bg-art" src="../assets/img/art-shield.svg" alt="" aria-hidden="true"></div>
+        <article class="feature" data-cat="research news" data-date="2026-12-17">
+          <a class="feature__media" href="insight/scaling-agents.html" tabindex="-1" aria-hidden="true"><img class="bg-art" src="../assets/img/art-dots.svg" alt=""></a>
           <div class="feature__body">
-            <span class="cat">Featured · Regulation · Governance</span>
-            <h2 class="feature__title">After Korea's AI Basic Act: What to Check in AX Project Contracts</h2>
-            <p class="feature__excerpt">Companies adopting AI and the teams building it now both have items to review at the contract stage. We outline the clauses to include in project contracts.</p>
-            <p class="meta"><span>[YYYY.MM.DD]</span><span>[N min read]</span></p>
+            <span class="cat">Featured · Research Review</span>
+            <h2 class="feature__title"><a href="insight/scaling-agents.html">What We Can Learn from a Company Where 43,000 Agents Work Together</a></h2>
+            <p class="feature__excerpt">Our review of the Anthropic Institute report on scaling agent teams: how much faster work gets as agents are added (the team scaling factor λ), bottlenecks and review structure, and six steps to apply it in your company.</p>
+            <p class="meta"><span>2026.12.17</span><span>About 12 min read</span><span>Source: Anthropic Institute</span></p>
           </div>
         </article>
 
-        <div class="posts">
-          <article class="post" data-cat="ax">
-            <div class="post__media"><img class="bg-art" src="../assets/img/art-roadmap.svg" alt="" aria-hidden="true"></div>
-            <span class="cat">AX · Future Strategy</span>
-            <h3 class="post__title">How Far, and How, Should We Use AI? The First Question of Human-Centered AX</h3>
-            <p class="post__excerpt">What can be automated and what should be automated are not the same. How to set the scope of AI using human dignity and the roles of your people as the yardstick.</p>
-            <p class="meta"><span>[YYYY.MM.DD]</span><span>[N min read]</span></p>
-          </article>
-          <article class="post" data-cat="aieo">
-            <div class="post__media"><img class="bg-art" src="../assets/img/art-rays.svg" alt="" aria-hidden="true"></div>
-            <span class="cat">AI-EO</span>
-            <h3 class="post__title">After Search Comes the Answer: How AI-EO Differs from SEO</h3>
-            <p class="post__excerpt">From competing for rank to competing for citation. How generative AI builds its answers, and what companies should prepare.</p>
-            <p class="meta"><span>[YYYY.MM.DD]</span><span>[N min read]</span></p>
-          </article>
-          <article class="post" data-cat="ax">
-            <div class="post__media"><img class="bg-art" src="../assets/img/art-scan.svg" alt="" aria-hidden="true"></div>
-            <span class="cat">AX · Future Strategy</span>
-            <h3 class="post__title">Why AX Diagnosis Should Start with the Work, Not the Technology</h3>
-            <p class="post__excerpt">Choose the tool first and the problem bends to fit it. A diagnostic sequence that breaks things down task by task.</p>
-            <p class="meta"><span>[YYYY.MM.DD]</span><span>[N min read]</span></p>
-          </article>
-          <article class="post" data-cat="build">
-            <div class="post__media"><img class="bg-art" src="../assets/img/art-blocks.svg" alt="" aria-hidden="true"></div>
-            <span class="cat">Build Notes</span>
-            <h3 class="post__title">Workflow Automation Agents: Start Small, Then Scale</h3>
-            <p class="post__excerpt">A build approach that starts with one repetitive task, validates it, and then widens the scope.</p>
-            <p class="meta"><span>[YYYY.MM.DD]</span><span>[N min read]</span></p>
-          </article>
-          <article class="post" data-cat="ax">
-            <div class="post__media"><img class="bg-art" src="../assets/img/art-scan.svg" alt="" aria-hidden="true"></div>
-            <span class="cat">AX · Future Strategy</span>
-            <h3 class="post__title">Your Company's AX Type, Seen Through the 9-Cell</h3>
-            <p class="post__excerpt">Cross the perspective with the transformation axis, and the same “AI adoption” becomes a very different initiative.</p>
-            <p class="meta"><span>[YYYY.MM.DD]</span><span>[N min read]</span></p>
-          </article>
-          <article class="post" data-cat="aieo">
-            <div class="post__media"><img class="bg-art" src="../assets/img/art-rays.svg" alt="" aria-hidden="true"></div>
-            <span class="cat">AI-EO</span>
-            <h3 class="post__title">How Is Generative AI Describing Your Brand?</h3>
-            <p class="post__excerpt">How to check your brand's visibility, and the accuracy of how it's described, across the major AI services.</p>
-            <p class="meta"><span>[YYYY.MM.DD]</span><span>[N min read]</span></p>
-          </article>
+        <div class="posts" data-sort="date">
         </div>
       </div>
     </div>
@@ -187,6 +149,6 @@
   </div>
 </footer>
 
-<script src="../assets/js/main.js?v=20261216-1" defer></script>
+<script src="../assets/js/main.js?v=20261217-1" defer></script>
 </body>
 </html>
