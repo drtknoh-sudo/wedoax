@@ -99,6 +99,31 @@
         c.fillStyle = `rgba(43,89,230,${0.1 + k * 0.08})`; c.fill();
       }
     },
+    poster(c, w, h, r) {
+      const cols = [['#ff5a36', '#fff1e8'], ['#1d3bff', '#e9f0ff'], ['#0f1a14', '#c8ff5a'], ['#f4e04d', '#141414'], ['#e8e2d6', '#1b1b1b']];
+      const [bg, fg] = cols[(r() * cols.length) | 0];
+      c.fillStyle = bg; c.fillRect(0, 0, w, h);
+      c.fillStyle = fg; c.globalAlpha = 0.12;
+      for (let y = h * 0.55; y < h; y += h * 0.06) c.fillRect(0, y, w, h * 0.012);
+      c.globalAlpha = 1;
+      const words = ['ANSWER', 'CLEAR', 'LAUNCH', 'ASK', 'BUILD', 'READ'];
+      c.font = `800 ${Math.round(h * 0.3)}px Space Grotesk, sans-serif`; c.textBaseline = 'alphabetic';
+      c.fillText(words[(r() * words.length) | 0], w * 0.05, h * 0.46);
+      c.font = `500 ${Math.round(h * 0.05)}px Space Grotesk, sans-serif`;
+      c.fillText('— a WEDOAX concept', w * 0.06, h * 0.58);
+      c.beginPath(); c.arc(w * 0.82, h * 0.78, h * 0.13, 0, 7); c.fill();
+    },
+    mesh(c, w, h, r) {
+      c.fillStyle = '#f4f1ec'; c.fillRect(0, 0, w, h);
+      const hues = ['#ff7a59', '#7af0c4', '#5be3ff', '#7b61ff', '#ffd25a'];
+      for (let i = 0; i < 5; i++) {
+        const x = r() * w, y = r() * h, rr = w * (0.25 + r() * 0.35);
+        const g = c.createRadialGradient(x, y, 0, x, y, rr); g.addColorStop(0, hues[i] + 'cc'); g.addColorStop(1, hues[i] + '00');
+        c.fillStyle = g; c.fillRect(0, 0, w, h);
+      }
+      c.fillStyle = '#0e1117'; c.font = `600 ${Math.round(h * 0.075)}px Space Grotesk, sans-serif`;
+      c.fillText('Questions in, answers out.', w * 0.07, h * 0.86);
+    },
     type(c, w, h, r) {
       c.fillStyle = PAL.paper; c.fillRect(0, 0, w, h);
       c.fillStyle = PAL.ink; c.font = `700 ${Math.round(h * 0.42)}px Space Grotesk, sans-serif`; c.textBaseline = 'middle';
@@ -109,17 +134,18 @@
   };
   function roundRect(c, x, y, w, h, r) { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); }
 
-  function paint(el, i) {
+  function paint(el, i, cap) {
     const type = el.dataset.art; if (!ART[type]) return;
     let cv = el.querySelector('canvas');
     if (!cv) { cv = document.createElement('canvas'); el.prepend(cv); }
-    const r = el.getBoundingClientRect(); if (r.width < 2) return;
-    const d = Math.min(window.devicePixelRatio || 1, 2);
-    cv.width = Math.round(r.width * d); cv.height = Math.round(r.height * d);
+    // layout size (not transformed bounds) so 3D-placed tiles paint at their real size
+    const rw = el.offsetWidth, rh = el.offsetHeight; if (rw < 2) return;
+    const d = Math.min(window.devicePixelRatio || 1, typeof cap === "number" ? cap : 2);
+    cv.width = Math.round(rw * d); cv.height = Math.round(rh * d);
     const c = cv.getContext('2d');
     ART[type](c, cv.width, cv.height, rng(i * 97 + type.length * 13));
   }
-  function paintAll() { document.querySelectorAll('.art[data-art]').forEach(paint); }
+  function paintAll() { Array.from(document.querySelectorAll('.art[data-art]')).filter((el) => !el.closest(".rc")).forEach((el, i) => paint(el, i)); }
   window.WDXVisuals = {
     init() {
       paintAll();
@@ -127,6 +153,7 @@
       addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => { if (Math.abs(innerWidth - lw) > 30) { lw = innerWidth; paintAll(); } }, 200); });
       if (document.fonts) document.fonts.ready.then(paintAll);
     },
-    paintAll
+    paintAll,
+    paint
   };
 })();

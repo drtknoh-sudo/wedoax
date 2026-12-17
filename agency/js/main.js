@@ -148,22 +148,39 @@
     fwDist = Math.max(0, rail.scrollWidth - (innerWidth - rail.offsetLeft));
     fw.style.height = (innerHeight + fwDist) + 'px';
   }
+  const fwCards = $$('.card', rail), fwGlow = $('#fwGlow');
+  const GLOW = { contours: '#5be3ff', answers: '#2b59e6', grid: '#3ccf9a', bars: '#7b61ff', burst: '#ff7a59' };
   function updateWork() {
     if (!fwDist) return;
+    const r0 = fw.getBoundingClientRect();
+    if (r0.bottom < 0 || r0.top > innerHeight) return;
     const p = clamp((scrollY - fw.offsetTop) / fwDist, 0, 1);
     rail.style.setProperty('--x', (-p * fwDist).toFixed(1) + 'px');
     fwBar.style.setProperty('--fp', p.toFixed(3));
+    // the card nearest the focus line grows and lights the glow behind it
+    const fx = innerWidth * 0.64;
+    let best = -1, bestF = -1;
+    fwCards.forEach((card, i) => {
+      const r = card.getBoundingClientRect();
+      const f = 1 - smooth(0, 1, Math.abs(r.left + r.width / 2 - fx) / (innerWidth * 0.55));
+      card.style.setProperty('--fs', (0.88 + 0.12 * f).toFixed(3));
+      card.style.setProperty('--fo', (0.4 + 0.6 * f).toFixed(3));
+      if (f > bestF) { bestF = f; best = i; }
+    });
+    const art = fwCards[best] && $('.art', fwCards[best]).dataset.art;
+    fwGlow.style.color = GLOW[art] || '#2b59e6';
+    fwGlow.style.setProperty('--gx', (Math.sin(p * 5) * 6).toFixed(2) + 'vw');
+  }
+  const stDiagram = $('.st-diagram');
+  function updateStrengths() {
+    const r = stDiagram.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > innerHeight || RM.matches) return;
+    const k = clamp((innerHeight - r.top) / (innerHeight + r.height), 0, 1);
+    stDiagram.style.setProperty('--ds', (0.86 + 0.14 * smooth(0, 0.45, k)).toFixed(3));
+    stDiagram.style.setProperty('--dr', ((k - 0.5) * 70).toFixed(1) + 'deg');
   }
 
-  // ── statement: parallax + scramble ──────────────────
-  const statement = $('.statement'), floats = $$('.float', statement);
-  function updateStatement() {
-    const r = statement.getBoundingClientRect();
-    if (r.bottom < 0 || r.top > innerHeight) return;
-    const p = (innerHeight - r.top) / (innerHeight + r.height); // 0..1
-    if (RM.matches) return;
-    floats.forEach((f, i) => f.style.setProperty('--py', ((0.5 - p) * (120 + i * 70)).toFixed(1) + 'px'));
-  }
+  // ── statement: kinetic scramble (3D ring lives in ring.js) ──
   function splitKin(el) {
     const txt = el.textContent; el.dataset.text = txt;
     // words stay unbreakable; spaces remain normal break points
@@ -259,7 +276,7 @@
 
   // ── scroll loop ──────────────────────────────────────
   let ticking = false;
-  function onScroll() { updateChrome(); updateScene(); updateWork(); updateStatement(); }
+  function onScroll() { updateChrome(); updateScene(); updateWork(); updateStrengths(); }
   addEventListener('scroll', () => { if (ticking) return; ticking = true; requestAnimationFrame(() => { onScroll(); ticking = false; }); }, { passive: true });
   let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { layoutWork(); onScroll(); }, 150); });
 

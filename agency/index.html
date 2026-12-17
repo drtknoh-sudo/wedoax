@@ -17,7 +17,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="icon" href="https://wedoax.com/favicon.ico">
 <link rel="apple-touch-icon" href="https://wedoax.com/apple-touch-icon.png">
-<link rel="stylesheet" href="css/style.css?v=20261217-1">
+<link rel="stylesheet" href="css/style.css?v=20261217-2">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -160,6 +160,7 @@
   <!-- ───── Featured Work (가로 스크롤) ───── -->
   <section class="fw" id="work" data-theme="dark">
     <div class="fw-pin">
+      <div class="fw-glow" id="fwGlow" aria-hidden="true"></div>
       <div class="fw-head">
         <h2 class="fw-title">
           <span data-l="en" lang="en">Featured Work<br>Built Around<br><u>Real Questions</u></span>
@@ -255,15 +256,19 @@
 
   <!-- ───── 키네틱 문구 ───── -->
   <section class="statement" id="statement" data-theme="light" aria-label="Design for answers, build to last">
-    <div class="st-float" aria-hidden="true">
-      <div class="float f1"><div class="art" data-art="answers"></div></div>
-      <div class="float f2"><div class="art" data-art="burst"></div></div>
-      <div class="float f3"><div class="art" data-art="grid"></div></div>
-      <div class="float f4"><div class="art" data-art="contours"></div></div>
+    <div class="ring-stage" id="ringStage">
+      <div class="ring-glows" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i></div>
+      <div class="ring-cam" id="ringCam" aria-hidden="true">
+        <div class="ring-world" id="ringWorld">
+          <div class="ring-copy" id="ringCopy">
+            <p class="kin" data-scramble aria-hidden="true">Design For Answers</p>
+            <p class="kin kin-2" data-scramble aria-hidden="true">Build To Last</p>
+          </div>
+        </div>
+      </div>
+      <p class="sr-only">Design For Answers. Build To Last.</p>
+      <div class="curtain" id="ringCurtain" aria-hidden="true"></div>
     </div>
-    <p class="sr-only">Design For Answers. Build To Last.</p>
-    <p class="kin" data-scramble aria-hidden="true">Design For Answers</p>
-    <p class="kin kin-2" data-scramble aria-hidden="true">Build To Last</p>
   </section>
 
   <!-- ───── All Work ───── -->
@@ -331,8 +336,9 @@
   </div>
 </footer>
 
-<script src="js/visuals.js?v=20261217-1" defer></script>
-<script src="js/sphere.js?v=20261217-1" defer></script>
-<script src="js/main.js?v=20261217-1" defer></script>
+<script src="js/visuals.js?v=20261217-2" defer></script>
+<script src="js/sphere.js?v=20261217-2" defer></script>
+<script src="js/ring.js?v=20261217-2" defer></script>
+<script src="js/main.js?v=20261217-2" defer></script>
 </body>
 </html>
