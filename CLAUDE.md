@@ -224,3 +224,4 @@ python3 -m http.server 8000   # 저장소 루트에서 실행 후 http://localho
 - **main 브랜치에 push하면 호스팅(Hostinger, wedoax.com)에 자동 반영된다.** 즉 push = 바로 공개. push 전에 로컬 서버로 한국어·영어 페이지를 모두 확인한다.
 - 빌드 단계가 없으므로 저장소 루트가 그대로 사이트 루트(`public_html`)가 된다.
 - `CNAME`, `.nojekyll`은 GitHub Pages용 파일로 Hostinger에서는 쓰이지 않는다(있어도 무해).
+- `agency/` 폴더 = 서브도메인 **agency.wedoax.com**(문서 루트 `public_html/agency`). 메인 사이트와 별개인 정적 서비스 소개 사이트(포트폴리오 샘플)로, 원본은 `WEDOAX/Web Agency Team/projects/261217-WEDOAX-portfolio-II/05_build`. 메인 사이트의 헤더·푸터 14개 파일 규칙과 `?v=` 캐시 버전은 이 폴더와 따로 관리한다(agency의 CSS·JS를 바꾸면 `agency/index.html`의 `?v=`만 올린다).
