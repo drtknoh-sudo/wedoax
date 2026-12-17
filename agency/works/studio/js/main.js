@@ -16,10 +16,12 @@
     try { localStorage.setItem('wdx-lang', l); } catch (e) {}
     $$('[data-set-lang]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setLang === l)));
     document.title = l === 'ko' ? 'WEDOAX Studio | 기획부터 운영까지, 한 팀이 만드는 웹사이트' : 'WEDOAX Studio | Websites built by one team, from planning to maintenance';
+    const md = $('meta[name="description"]');
+    if (md) md.content = l === 'ko' ? 'WEDOAX Studio는 질문 지도, 원고, 디자인, 모션, 개발, 검수를 13개 역할이 나눠 맡는 WEDOAX의 웹 제작 방식입니다. WEDOAX가 자체 제작한 포트폴리오 페이지입니다.' : 'WEDOAX Studio is how WEDOAX builds websites, with 13 roles covering question mapping, copy, design, motion, development and review. A portfolio page built in-house by WEDOAX.';
     requestAnimationFrame(() => { splitFill(); measure(); });
   }
   $$('[data-set-lang]').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.setLang)));
-  $$('[data-set-lang]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setLang === (html.getAttribute('data-lang') || 'ko'))));
+  setLang(html.getAttribute('data-lang') === 'en' ? 'en' : 'ko');
 
   // ── art ──────────────────────────────────────────
   const Art = window.WDXArt;
@@ -158,12 +160,12 @@
   orig.forEach((li) => wkTrack.appendChild(mkClone(li)));
   const wkCards = $$('.wk', wkTrack);
   let wkOff = 0, wkSet = 1, drag = null, wkVel = 0;
-  function measureWorks() { wkSet = wkTrack.scrollWidth / 3; }
+  function measureWorks() { wkSet = (orig[0].offsetLeft - wkCards[0].offsetLeft) || wkTrack.scrollWidth / 3; }
   wkView.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, o: wkOff, moved: 0, id: e.pointerId, cap: false }; });
   wkView.addEventListener('pointermove', (e) => { if (!drag) return; const dx = e.clientX - drag.x; drag.moved = Math.max(drag.moved, Math.abs(dx)); if (drag.moved > 6 && !drag.cap) { drag.cap = true; wkView.classList.add('is-drag'); try { wkView.setPointerCapture(drag.id); } catch (er) {} } if (drag.cap) wkOff = drag.o - dx; });
   const endDrag = () => { wkView.dataset.dragged = drag && drag.moved > 6 ? '1' : '0'; drag = null; wkView.classList.remove('is-drag'); };
   wkView.addEventListener('pointerup', endDrag); wkView.addEventListener('pointercancel', endDrag);
-  wkView.addEventListener('click', (e) => { if (drag === null && wkView.dataset.dragged === '1') e.preventDefault(); }, true);
+  wkView.addEventListener('click', (e) => { if (drag === null && wkView.dataset.dragged === '1' && e.detail !== 0) e.preventDefault(); wkView.dataset.dragged = '0'; }, true);
   let wkFocus = false, wkFocusX = 0;
   wkTrack.addEventListener('focusin', (e) => { const c = e.target.closest('.wk'); if (!c) return; wkFocus = true; wkView.scrollLeft = 0; wkFocusX = -c.offsetLeft + (VW - c.offsetWidth) / 2; });
   wkTrack.addEventListener('focusout', () => { wkFocus = false; wkOff = -wkFocusX - wkSet; });

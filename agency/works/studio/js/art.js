@@ -119,7 +119,7 @@
     }
   };
   const SITES = [
-    { pal: ['#2b59e6', '#ffffff', '#8ff0c8', '#16307c'], logo: 'NORTHLINE', head: 'Clear|answers', img: true, right: true },
+    { pal: ['#2b59e6', '#ffffff', '#8ff0c8', '#16307c'], logo: 'BLUE MEMO', head: 'Clear|answers', img: true, right: true },
     { pal: ['#f4efe6', '#1d1a16', '#c9a77c', '#5a4632'], logo: 'MORI CAFÉ', head: 'Slow|coffee', img: true },
     { pal: ['#101114', '#f1f3f6', '#ff5b2e', '#3b1306'], logo: 'KOVA NOTE', head: 'Built to|be read' },
     { pal: ['#e9f7f1', '#0f3d2e', '#46c89a', '#0f3d2e'], logo: 'GREEN DESK', head: 'Ask|anything', img: true, right: true },
