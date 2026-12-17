@@ -99,6 +99,14 @@
         c.fillStyle = `rgba(43,89,230,${0.1 + k * 0.08})`; c.fill();
       }
     },
+    studio(c, w, h, r) {
+      c.fillStyle = '#f4f3ef'; c.fillRect(0, 0, w, h);
+      const cs = h / 6;
+      for (let y = 0; y < 6; y++) for (let x = 0; x < Math.ceil(w / cs); x++) if ((x * 7 + y * 3) % 5 === 0) { c.fillStyle = ['#dfe5f7', '#d4efe4', '#ece6ff'][(x + y) % 3]; c.fillRect(x * cs, y * cs, cs, cs); }
+      c.fillStyle = '#101114'; c.font = `600 ${Math.round(h * 0.17)}px Space Grotesk, sans-serif`; c.textBaseline = 'alphabetic'; c.fillText('WEDOAX STUDIO', w * 0.04, h * 0.22);
+      const blocks = [[0.08, 0.42, 0.24, '#ff5b2e', '#c9cfe8'], [0.36, 0.34, 0.34, '#2b59e6', '#cfc8f0'], [0.74, 0.46, 0.2, '#8ff0c8', '#bfe3d4']];
+      blocks.forEach(([x, y, bw, col, side]) => { const bx = x * w, by = y * h, ww = bw * w, hh = ww * 0.62, d = ww * 0.1; c.fillStyle = side; c.beginPath(); c.moveTo(bx, by); c.lineTo(bx - d, by + d * 0.6); c.lineTo(bx - d, by + hh + d * 0.6); c.lineTo(bx + ww - d, by + hh + d * 0.6); c.lineTo(bx + ww, by + hh); c.lineTo(bx, by + hh); c.closePath(); c.fill(); c.fillStyle = col; c.fillRect(bx, by, ww, hh); c.fillStyle = 'rgba(255,255,255,.85)'; c.fillRect(bx + ww * 0.08, by + hh * 0.3, ww * 0.5, hh * 0.12); c.fillRect(bx + ww * 0.08, by + hh * 0.5, ww * 0.35, hh * 0.12); });
+    },
     poster(c, w, h, r) {
       const cols = [['#ff5a36', '#fff1e8'], ['#1d3bff', '#e9f0ff'], ['#0f1a14', '#c8ff5a'], ['#f4e04d', '#141414'], ['#e8e2d6', '#1b1b1b']];
       const [bg, fg] = cols[(r() * cols.length) | 0];
