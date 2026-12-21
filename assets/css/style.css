@@ -610,7 +610,7 @@ textarea.input { height: auto; padding: 16px 18px; line-height: 1.7; resize: ver
 .case-back { margin-top: 32px; text-align: center; }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 1080px) { /* 메뉴 5개(Glocalisation 추가)가 한 줄에 들어가는 최소 폭 */
+@media (max-width: 1180px) { /* 메뉴 6개(Glocalisation, Agency 추가)가 한 줄에 들어가는 최소 폭 */
   .site-header__inner { flex-wrap: wrap; gap: 4px 16px; }
   .site-header__left { display: contents; }
   .site-header__right { order: 2; }
