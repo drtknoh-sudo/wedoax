@@ -4,9 +4,44 @@
    2. Filter groups        [data-filter-group] → [data-filter-target]
    3. FAQ single-open      details[name="faq"] fallback
    4. Contact form         #contact-form
+   5. Video sound toggle   video[data-sound]
    ========================================================================== */
 (function () {
   'use strict';
+
+  /* 5. Video sound toggle ------------------------------------------------- */
+  // 영상은 브라우저 정책상 소리 없이 자동 재생된다. 버튼으로 소리를 켜고 끈다.
+  // 한 영상의 소리를 켜면 다른 영상은 소리가 꺼진다.
+  var soundVideos = document.querySelectorAll('video[data-sound]');
+  var isEn = (document.documentElement.lang || '').indexOf('en') === 0;
+  var soundText = isEn ? { on: 'Sound on', off: 'Sound off' } : { on: '소리 켜기', off: '소리 끄기' };
+  var soundButtons = [];
+
+  function syncSoundButton(btn, video) {
+    var playing = !video.muted;
+    btn.setAttribute('aria-pressed', playing ? 'true' : 'false');
+    btn.querySelector('.sound-toggle__text').textContent = playing ? soundText.off : soundText.on;
+  }
+
+  soundVideos.forEach(function (video) {
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'sound-toggle';
+    btn.innerHTML = '<span class="sound-toggle__icon" aria-hidden="true"></span><span class="sound-toggle__text"></span>';
+    video.parentNode.appendChild(btn);
+    soundButtons.push({ btn: btn, video: video });
+    syncSoundButton(btn, video);
+
+    btn.addEventListener('click', function () {
+      var turnOn = video.muted;
+      soundButtons.forEach(function (item) {
+        if (item.video !== video && turnOn) item.video.muted = true;
+      });
+      video.muted = !turnOn;
+      if (turnOn && video.paused) video.play();
+      soundButtons.forEach(function (item) { syncSoundButton(item.btn, item.video); });
+    });
+  });
 
   /* 1. AIDX 9-Cell matrix ------------------------------------------------- */
   document.querySelectorAll('[data-matrix]').forEach(function (matrix) {
