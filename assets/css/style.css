@@ -734,3 +734,9 @@ textarea.input { height: auto; padding: 16px 18px; line-height: 1.7; resize: ver
 .art-pair figcaption { font-size: 14px; font-weight: 700; color: var(--ink); }
 .art-cap { margin-top: -4px; font-size: 14px; line-height: 1.7; color: var(--slate); }
 @media (max-width: 560px) { .art-pair { grid-template-columns: 1fr; } }
+
+/* Insight list — every post as a horizontal card (image left, text right), newest first (2026-12-22) */
+.features { display: flex; flex-direction: column; gap: 32px; }
+.features .feature { margin-bottom: 0; }
+.features .feature__media { min-height: 320px; }
+@media (max-width: 640px) { .features .feature__media { min-height: 220px; } }
