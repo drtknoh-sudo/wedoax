@@ -129,6 +129,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wedoax.com/insight/claude-opus-5-6-sonnet-5-6.html"/>
   </url>
   <url>
+    <loc>https://wedoax.com/insight/openai-skydive.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wedoax.com/insight/openai-skydive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wedoax.com/en/insight/openai-skydive.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wedoax.com/insight/openai-skydive.html"/>
+  </url>
+  <url>
+    <loc>https://wedoax.com/en/insight/openai-skydive.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wedoax.com/insight/openai-skydive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wedoax.com/en/insight/openai-skydive.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wedoax.com/insight/openai-skydive.html"/>
+  </url>
+  <url>
     <loc>https://wedoax.com/insight/scaling-agents.html</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.6</priority>
