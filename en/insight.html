@@ -19,7 +19,7 @@
   <link rel="icon" href="../assets/img/favicon.svg?v=20261216-2" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261216-2">
   <link rel="preload" href="../assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261222-2">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261222-3">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -100,17 +100,24 @@
 
       <!-- New post: create en/insight/slug.html (Korean in ../insight/), move the current feature to the top of .posts, and put the new post in the feature slot. Give every post data-date="YYYY-MM-DD"; main.js sorts .posts newest first. -->
       <div id="post-list">
-        <article class="feature" data-cat="research news" data-date="2026-12-17">
-          <a class="feature__media" href="insight/scaling-agents.html" tabindex="-1" aria-hidden="true"><img class="bg-art" src="../assets/img/art-dots.svg" alt=""></a>
+        <article class="feature" data-cat="news" data-date="2026-12-22">
+          <a class="feature__media" href="insight/claude-opus-5-6-sonnet-5-6.html" tabindex="-1" aria-hidden="true"><img class="bg-art" src="../assets/img/insight/opus-5-6/bridge-opus-5-6.webp" alt=""></a>
           <div class="feature__body">
-            <span class="cat">Featured · Research Review</span>
-            <h2 class="feature__title"><a href="insight/scaling-agents.html">What We Can Learn from a Company Where 43,000 Agents Work Together</a></h2>
-            <p class="feature__excerpt">Our review of the Anthropic Institute report on scaling agent teams: how much faster work gets as agents are added (the team scaling factor λ), bottlenecks and review structure, and six steps to apply it in your company.</p>
-            <p class="meta"><span>2026.12.17</span><span>About 12 min read</span><span>Source: Anthropic Institute</span></p>
+            <span class="cat">Featured · AI News · Releases</span>
+            <h2 class="feature__title"><a href="insight/claude-opus-5-6-sonnet-5-6.html">A Smarter Claude with Tighter Safeguards: Reviewing the Opus 5.6 and Sonnet 5.6 Launch</a></h2>
+            <p class="feature__excerpt">Our review of Anthropic's new model launch: what improved at the same price, real task comparisons from circuit design and jigsaw puzzles to document audits, the new safeguards and honesty results, and six steps for adopting a new model.</p>
+            <p class="meta"><span>2026.12.22</span><span>About 10 min read</span><span>Source: Anthropic</span></p>
           </div>
         </article>
 
         <div class="posts" data-sort="date">
+          <article class="post" data-cat="research news" data-date="2026-12-17">
+            <a class="post__media post__media-link" href="insight/scaling-agents.html" tabindex="-1" aria-hidden="true"><img class="bg-art" src="../assets/img/art-dots.svg" alt=""></a>
+            <span class="cat">Research Review</span>
+            <h3 class="post__title"><a href="insight/scaling-agents.html">What We Can Learn from a Company Where 43,000 Agents Work Together</a></h3>
+            <p class="post__excerpt">Our review of the Anthropic Institute report on scaling agent teams: how much faster work gets as agents are added (the team scaling factor λ), bottlenecks and review structure, and six steps to apply it in your company.</p>
+            <p class="meta"><span>2026.12.17</span><span>About 12 min read</span><span>Source: Anthropic Institute</span></p>
+          </article>
         </div>
       </div>
     </div>
@@ -150,6 +157,6 @@
   </div>
 </footer>
 
-<script src="../assets/js/main.js?v=20261222-2" defer></script>
+<script src="../assets/js/main.js?v=20261222-3" defer></script>
 </body>
 </html>

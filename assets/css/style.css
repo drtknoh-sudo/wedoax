@@ -722,3 +722,15 @@ textarea.input { height: auto; padding: 16px 18px; line-height: 1.7; resize: ver
 .insight-list span { font-size: 15px; line-height: 1.8; color: var(--fog); }
 
 .art-src { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.7; color: var(--slate); }
+
+/* Insight article — photos and side-by-side comparisons (2026-12-22) */
+.art-fig { margin: 8px 0 0; display: flex; flex-direction: column; gap: 12px; }
+.art-fig--narrow { max-width: 820px; }
+.art-fig img, .art-pair img { width: 100%; height: auto; display: block; border: 1px solid var(--line); background: var(--mist); }
+.art-fig figcaption { font-size: 14px; line-height: 1.7; color: var(--slate); }
+.art-fig figcaption a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+.art-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.art-pair figure { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.art-pair figcaption { font-size: 14px; font-weight: 700; color: var(--ink); }
+.art-cap { margin-top: -4px; font-size: 14px; line-height: 1.7; color: var(--slate); }
+@media (max-width: 560px) { .art-pair { grid-template-columns: 1fr; } }

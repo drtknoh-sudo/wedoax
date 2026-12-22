@@ -19,7 +19,7 @@
   <link rel="icon" href="assets/img/favicon.svg?v=20261216-2" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261216-2">
   <link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css?v=20261222-2">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261222-3">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -100,17 +100,24 @@
 
       <!-- 새 글 추가: insight/글주소.html(영어 en/insight/)을 만들고, 지금의 feature를 .posts 맨 위 post로 옮긴 뒤 새 글을 feature 자리에 넣는다. 모든 글에 data-date="YYYY-MM-DD"를 달면 main.js가 .posts를 최신순으로 정렬한다. -->
       <div id="post-list">
-        <article class="feature" data-cat="research news" data-date="2026-12-17">
-          <a class="feature__media" href="insight/scaling-agents.html" tabindex="-1" aria-hidden="true"><img class="bg-art" src="assets/img/art-dots.svg" alt=""></a>
+        <article class="feature" data-cat="news" data-date="2026-12-22">
+          <a class="feature__media" href="insight/claude-opus-5-6-sonnet-5-6.html" tabindex="-1" aria-hidden="true"><img class="bg-art" src="assets/img/insight/opus-5-6/bridge-opus-5-6.webp" alt=""></a>
           <div class="feature__body">
-            <span class="cat">Featured · 리서치 리뷰</span>
-            <h2 class="feature__title"><a href="insight/scaling-agents.html">에이전트 4만 3천 개가 함께 일하는 회사에서 배울 것</a></h2>
-            <p class="feature__excerpt">Anthropic Institute의 에이전트 팀 확장 보고서를 한국어로 정리했습니다. 에이전트를 늘리면 일이 얼마나 빨라지는지(팀 확장 계수 λ), 병목과 검토 구조, 그리고 우리 회사에 적용하는 6단계까지.</p>
-            <p class="meta"><span>2026.12.17</span><span>약 15분 읽기</span><span>원문: Anthropic Institute</span></p>
+            <span class="cat">Featured · AI 뉴스 · 발표</span>
+            <h2 class="feature__title"><a href="insight/claude-opus-5-6-sonnet-5-6.html">더 똑똑해진 Claude, 더 촘촘해진 안전장치: Opus 5.6 · Sonnet 5.6 발표 리뷰</a></h2>
+            <p class="feature__excerpt">Anthropic의 새 모델 발표를 한국어로 정리했습니다. 같은 가격에 무엇이 좋아졌는지, 회로 설계·퍼즐·문서 감사 같은 실제 작업 비교, 새 안전장치와 정직성 평가, 그리고 새 모델을 들이는 6단계까지.</p>
+            <p class="meta"><span>2026.12.22</span><span>약 12분 읽기</span><span>원문: Anthropic</span></p>
           </div>
         </article>
 
         <div class="posts" data-sort="date">
+          <article class="post" data-cat="research news" data-date="2026-12-17">
+            <a class="post__media post__media-link" href="insight/scaling-agents.html" tabindex="-1" aria-hidden="true"><img class="bg-art" src="assets/img/art-dots.svg" alt=""></a>
+            <span class="cat">리서치 리뷰</span>
+            <h3 class="post__title"><a href="insight/scaling-agents.html">에이전트 4만 3천 개가 함께 일하는 회사에서 배울 것</a></h3>
+            <p class="post__excerpt">Anthropic Institute의 에이전트 팀 확장 보고서를 한국어로 정리했습니다. 에이전트를 늘리면 일이 얼마나 빨라지는지(팀 확장 계수 λ), 병목과 검토 구조, 그리고 우리 회사에 적용하는 6단계까지.</p>
+            <p class="meta"><span>2026.12.17</span><span>약 15분 읽기</span><span>원문: Anthropic Institute</span></p>
+          </article>
         </div>
       </div>
     </div>
@@ -150,6 +157,6 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=20261222-2" defer></script>
+<script src="assets/js/main.js?v=20261222-3" defer></script>
 </body>
 </html>

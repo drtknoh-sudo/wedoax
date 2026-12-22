@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>더 똑똑해진 Claude, 더 촘촘해진 안전장치: Opus 5.6 · Sonnet 5.6 발표 리뷰 — WEDOAX Insight</title>
+  <meta name="description" content="Anthropic의 Claude Opus 5.6 · Sonnet 5.6 발표 한국어 정리와 사람 중심 AX 관점의 인사이트: 성능 변화, 실제 작업 비교, 새 안전장치, 정직성 평가, 우리 회사 적용 6단계.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="WEDOAX · AIDX Modeling Studio">
+  <meta property="og:title" content="더 똑똑해진 Claude, 더 촘촘해진 안전장치: Opus 5.6 · Sonnet 5.6 발표 리뷰">
+  <meta property="og:description" content="Anthropic의 Claude Opus 5.6 · Sonnet 5.6 발표 한국어 정리와 사람 중심 AX 관점의 인사이트: 성능 변화, 실제 작업 비교, 새 안전장치, 정직성 평가, 우리 회사 적용 6단계.">
+  <meta property="og:image" content="https://wedoax.com/assets/img/insight/opus-5-6/bridge-opus-5-6.webp">
+  <meta property="article:published_time" content="2026-12-22">
+  <meta property="og:url" content="https://wedoax.com/insight/claude-opus-5-6-sonnet-5-6.html">
+  <meta property="og:locale" content="ko_KR">
+  <link rel="canonical" href="https://wedoax.com/insight/claude-opus-5-6-sonnet-5-6.html">
+  <link rel="alternate" hreflang="ko" href="https://wedoax.com/insight/claude-opus-5-6-sonnet-5-6.html">
+  <link rel="alternate" hreflang="en" href="https://wedoax.com/en/insight/claude-opus-5-6-sonnet-5-6.html">
+  <link rel="alternate" hreflang="x-default" href="https://wedoax.com/insight/claude-opus-5-6-sonnet-5-6.html">
+  <meta name="theme-color" content="#0D0E11">
+  <link rel="icon" href="/favicon.ico?v=20261216-2" sizes="any">
+  <link rel="icon" href="../assets/img/favicon.svg?v=20261216-2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261216-2">
+  <link rel="preload" href="../assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261222-3">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://wedoax.com/insight/claude-opus-5-6-sonnet-5-6.html",
+      "url": "https://wedoax.com/insight/claude-opus-5-6-sonnet-5-6.html",
+      "headline": "더 똑똑해진 Claude, 더 촘촘해진 안전장치: Opus 5.6 · Sonnet 5.6 발표 리뷰",
+      "description": "Anthropic의 Claude Opus 5.6 · Sonnet 5.6 발표 한국어 정리와 사람 중심 AX 관점의 인사이트: 성능 변화, 실제 작업 비교, 새 안전장치, 정직성 평가, 우리 회사 적용 6단계.",
+      "image": "https://wedoax.com/assets/img/insight/opus-5-6/bridge-opus-5-6.webp",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-22",
+      "author": {
+        "@id": "https://wedoax.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://wedoax.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://wedoax.com/#website"
+      },
+      "citation": {
+        "@type": "Article",
+        "name": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "datePublished": "2026-12-21",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Anthropic"
+        }
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <div class="site-header__left">
+      <a class="brand" href="../index.html" aria-label="AIDX Modeling Studio 홈">
+        <img class="brand__logo" src="../assets/img/logo-white.svg?v=20261216-1" alt="" width="161" height="38">
+      </a>
+      <nav class="gnb" aria-label="주요 메뉴">
+        <a href="../about.html">About</a>
+        <a href="../work.html">Work</a>
+        <a href="../insight.html" aria-current="page">Insight</a>
+        <a href="../faq.html">FAQ</a>
+        <a href="../glocalisation.html">Glocalisation</a>
+        <a href="https://agency.wedoax.com" target="_blank" rel="noopener" aria-label="Agency (새 창에서 열림)">Agency</a>
+      </nav>
+    </div>
+    <div class="site-header__right">
+      <a class="btn btn--light btn--sm" href="../contact.html"><span class="btn__label">프로젝트 문의하기</span><span class="btn__label-short">문의하기</span></a>
+      <nav class="lang" aria-label="Language">
+        <span class="lang__label" aria-hidden="true">Language</span>
+        <span class="lang__opts">
+          <a href="claude-opus-5-6-sonnet-5-6.html" hreflang="ko" lang="ko" aria-label="한국어" aria-current="true"><img class="lang__flag" src="../assets/img/flag-kr.svg" alt="KOR" width="24" height="16"><span class="lang__text" lang="en" aria-hidden="true">KOR</span></a>
+          <a href="../en/insight/claude-opus-5-6-sonnet-5-6.html" hreflang="en" lang="en" aria-label="English"><img class="lang__flag" src="../assets/img/flag-us.svg" alt="ENG" width="24" height="16"><span class="lang__text" lang="en" aria-hidden="true">ENG</span></a>
+        </span>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="section--dark has-art" aria-labelledby="case-title">
+    <img class="bg-art" src="../assets/img/page-waves.svg" alt="" aria-hidden="true">
+    <div class="container case-hero__inner">
+      <p class="case-hero__crumb"><a href="../insight.html">Insight · 인사이트</a><span aria-hidden="true">/</span><span>AI 뉴스 · 발표</span></p>
+      <h1 class="case-hero__title" id="case-title">더 똑똑해진 Claude, 더 촘촘해진 안전장치: Opus 5.6 · Sonnet 5.6 발표 리뷰</h1>
+      <p class="case-hero__sub">Anthropic이 2026년 12월 21일 발표한 「Introducing Claude Opus 5.6 and Claude Sonnet 5.6」의 핵심을 한국어로 정리하고, 사람 중심 AX 관점에서 무엇을 배우고 어떻게 활용할지 덧붙였습니다.</p>
+      <dl class="case-facts">
+        <div><dt>원문</dt><dd>Anthropic 공식 발표</dd></div>
+        <div><dt>원문 발행일</dt><dd>2026.12.21</dd></div>
+        <div><dt>리뷰 게시일</dt><dd>2026.12.22</dd></div>
+        <div><dt>분류</dt><dd>AI 뉴스 · 발표</dd></div>
+        <div class="is-key"><dt>읽는 시간</dt><dd>약 12분</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section section--light on-light" aria-labelledby="sum-title">
+    <div class="container case-stack">
+      <p class="art-note">이 글은 원문을 그대로 옮긴 번역이 아니라, 원문의 핵심 내용을 한국어로 요약·정리하고 WEDOAX의 해석을 더한 리뷰입니다. 사진은 원문에 실린 이미지와 영상의 한 장면이며 저작권은 Anthropic에 있습니다. 그래프는 원문에 공개된 수치를 바탕으로 WEDOAX가 다시 그렸습니다. 정확한 수치와 맥락은 <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener" target="_blank">원문</a>에서 확인하세요.</p>
+      <div class="case-grid case-grid--wide">
+        <div class="case-stack">
+          <p class="case-kicker">Summary</p>
+          <h2 class="case-h" id="sum-title">한 문단 요약</h2>
+          <div class="case-text"><p>Anthropic이 새 모델 두 개를 내놓았습니다. <b>Opus 5.6</b>은 이전 Opus 5.5와 같은 가격에 훨씬 똑똑해졌고, 자료를 깊이 읽고 자기 작업을 더 꼼꼼히 확인합니다. 특히 <b>시각과 공간 감각</b>이 좋아져 차트·문서 판독, 웹 화면 작업, 3D 모델과 시뮬레이션 제작이 크게 나아졌습니다. <b>Sonnet 5.6</b>은 같은 가격에 대량 반복 업무에서 더 믿을 만해졌고, claude.ai 무료 플랜의 기본 모델이 되었습니다. 동시에 생물학, 사이버보안, 암호 해독, LLM 사전학습 연구처럼 위험이 큰 영역에는 더 엄격한 안전장치를 붙였고, 일부 요청은 이전 모델로 넘깁니다. 정직성 평가에서는 두 모델 모두 이전 모델보다 나아졌습니다.</p></div>
+        </div>
+        <div class="case-stack">
+          <p class="case-kicker">우리가 던지는 질문</p>
+          <p class="case-quote">더 똑똑한 모델이 같은 값에 나왔을 때, 우리는 무엇을 맡기고 무엇을 계속 사람이 확인할 것인가?</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" aria-labelledby="num-title">
+    <div class="container case-stack">
+      <p class="case-kicker">Key numbers</p>
+      <h2 class="case-h" id="num-title">숫자로 보는 이번 발표</h2>
+      <div class="stat-grid">
+        <div class="stat"><span class="stat__num">57.6%</span><span class="stat__label">에이전트 코딩 평가 FrontierCode 2.0에서 Opus 5.6의 점수. 원문 비교표의 <b>모든 모델 중 가장 높습니다</b>.</span></div>
+        <div class="stat"><span class="stat__num">65% → 94%</span><span class="stat__label">외부 테스터가 540쪽 회사 문서에 심어 둔 오류를 찾아낸 비율. <b>Sonnet 5.5 → Sonnet 5.6</b>.</span></div>
+        <div class="stat"><span class="stat__num">17.3% → 3.3%</span><span class="stat__label">정답이 새어 나간 코딩 과제에서 그 답을 몰래 쓰고 밝히지 않은 비율. <b>Opus 5.5 → Opus 5.6</b>(Sonnet 5.6도 3.3%).</span></div>
+        <div class="stat"><span class="stat__num">같은 가격</span><span class="stat__label">Opus 5.6은 입력 100만 토큰당 4달러·출력 20달러, Sonnet 5.6은 2달러·10달러로 <b>이전 모델과 같습니다</b>.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light on-light" aria-labelledby="s1-title">
+    <div class="container case-stack">
+      <p class="case-kicker">원문 정리 ①</p>
+      <h2 class="case-h" id="s1-title">두 모델은 무엇이 달라졌나</h2>
+      <div class="art-body case-text">
+        <p>Anthropic은 Opus 5.6을 코딩, 분석, 디자인에서 훨씬 똑똑해진 모델로 소개합니다. 이전 모델보다 성실해서 자료를 깊이 읽고 작업을 더 많이 확인하며, 시각·공간 능력이 좋아져 촘촘한 차트와 문서를 읽고, 프런트엔드 웹 작업을 돕고, 3D 모델과 자체 이미지·영상을 만드는 일이 나아졌습니다. Sonnet 5.6은 대량 업무에서 더 믿을 만해졌고, 일상 대화에서도 답이 더 명확하고 읽기 쉬워졌다는 것이 초기 테스터들의 평가입니다.</p>
+        <p>두 모델은 일상 업무용 능동형 에이전트인 Claude Duet에 들어가고, 말로 설명하면 3D 모델을 만들고 다듬어 주는 새 아티팩트 유형 Claude 3D Builds도 이 공간 능력을 바탕으로 합니다.</p>
+      </div>
+      <div class="case-table-wrap">
+        <table class="case-table">
+          <caption class="chart__title">원문 비교표 (각 모델의 가장 높은 노력 수준 기준, ‘–’는 미공개)</caption>
+          <thead><tr><th scope="col">영역 · 평가</th><th scope="col" class="num">Opus 5.6</th><th scope="col" class="num">Sonnet 5.6</th><th scope="col" class="num">GPT-6.3 Astra</th><th scope="col" class="num">Gemini 4 Neon</th><th scope="col" class="num">Gemini Helium</th></tr></thead>
+          <tbody>
+            <tr><td>에이전트 코딩 · FrontierCode 2.0</td><td class="num">57.6%</td><td class="num">52.1%</td><td class="num">44.1%</td><td class="num">46.2%</td><td class="num">37.0%</td></tr>
+            <tr><td>에이전트 코딩 · Terminal-Bench 4.1</td><td class="num">73.0%</td><td class="num">67.9%</td><td class="num">67.3%</td><td class="num">65.2%</td><td class="num">60.0%</td></tr>
+            <tr><td>과학 연구 · Terminal-Bench-Science 0.1</td><td class="num">79.3%</td><td class="num">74.9%</td><td class="num">78.9%</td><td class="num">70.5%</td><td class="num">61.0%</td></tr>
+            <tr><td>법률 업무 · Harvey LAB 2.0 (Elo)</td><td class="num">2219</td><td class="num">2109</td><td class="num">1996</td><td class="num">1719</td><td class="num">–</td></tr>
+            <tr><td>종합 지능 · AA Intelligence Index v5.1</td><td class="num">65</td><td class="num">59</td><td class="num">61</td><td class="num">59</td><td class="num">55</td></tr>
+            <tr><td>업무 자동화 · AutomationBench 1.5</td><td class="num">63.0%</td><td class="num">50.0%</td><td class="num">45.0%</td><td class="num">71.0%</td><td class="num">52.0%</td></tr>
+            <tr><td>의료 · HealthBench Professional</td><td class="num">76.7%</td><td class="num">76.1%</td><td class="num">72.0%</td><td class="num">75.1%</td><td class="num">–</td></tr>
+            <tr><td>시각 추론 · BenchCAD 2.1 (도구 사용)</td><td class="num">91.4%</td><td class="num">82.0%</td><td class="num">–</td><td class="num">–</td><td class="num">–</td></tr>
+            <tr><td>로보틱스 · RoboDojo Sim</td><td class="num">82.2%</td><td class="num">59.6%</td><td class="num">75.5%</td><td class="num">44.2%</td><td class="num">–</td></tr>
+            <tr><td>사이버보안 · CVE Rediscovery</td><td class="num">91.2%</td><td class="num">85.6%</td><td class="num">–</td><td class="num">–</td><td class="num">–</td></tr>
+            <tr><td>계산 재료과학 · 내부 평가</td><td class="num">56.6</td><td class="num">45.5</td><td class="num">–</td><td class="num">–</td><td class="num">–</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="art-body case-text">
+        <p>눈여겨볼 점이 둘 있습니다. 첫째, 업무 자동화 평가(AutomationBench)에서는 Gemini 4 Neon이 71.0%로 Opus 5.6(63.0%)보다 높습니다. 모든 영역에서 한 모델이 앞서는 것은 아닙니다. 둘째, RoboDojo Sim은 Anthropic이 모든 모델을 직접 돌린 결과이고, CVE Rediscovery는 사이버·바이오 안전장치를 끈 채 돌린 내부 평가입니다. 표의 숫자는 조건이 같지 않을 수 있습니다.</p>
+        <h3>성능과 비용을 함께 보면</h3>
+        <p>원문은 과제당 비용 대비 성능도 함께 보여 줍니다. 기본 노력 수준에서 Opus 5.6은 Opus 5.5보다 비슷하거나 적은 비용으로 더 좋은 결과를 냈습니다. Sonnet 5.6은 코딩을 더 철저히 하느라 도구를 더 많이 불러와 Claude Code 기본 설정에서 약 10% 더 들지만, 노력 수준을 Low로 낮추면 비용을 줄이면서도 Sonnet 5.5보다 나은 결과를 냅니다.</p>
+      </div>
+      <figure class="chart" aria-labelledby="c1-title">
+        <p class="chart__title" id="c1-title">FrontierCode 2.0 점수 (원문의 Medium 노력 수준 비교 수치, ‘Low’ 표시만 낮은 노력 수준 · Sonnet은 과제당 비용 함께 표시)</p>
+        <svg viewBox="0 0 720 262" role="img" aria-label="FrontierCode 2.0 점수: Opus 5.6 56%, Opus 5.5 31%, Sonnet 5.6 47%(0.59달러), Sonnet 5.6 Low 42%(0.48달러), Sonnet 5.5 15%(0.37달러)">
+          <line class="grid" x1="345" y1="0" x2="345" y2="226"/><line class="grid" x1="465" y1="0" x2="465" y2="226"/><line class="grid" x1="585" y1="0" x2="585" y2="226"/>
+          <line class="axis" x1="225" y1="0" x2="225" y2="226"/>
+          <g><title>Opus 5.6: 56%</title><rect class="bar" x="225" y="10" width="336" height="24" rx="2"/><text class="lab" x="212" y="27" text-anchor="end">Opus 5.6</text><text class="val" x="569" y="27">56%</text></g>
+          <g><title>Opus 5.5: 31%</title><rect class="bar bar--muted" x="225" y="54" width="186" height="24" rx="2"/><text class="lab" x="212" y="71" text-anchor="end">Opus 5.5</text><text class="val" x="419" y="71">31%</text></g>
+          <g><title>Sonnet 5.6: 47%, 과제당 0.59달러</title><rect class="bar" x="225" y="98" width="282" height="24" rx="2"/><text class="lab" x="212" y="115" text-anchor="end">Sonnet 5.6</text><text class="val" x="515" y="115">47% · $0.59</text></g>
+          <g><title>Sonnet 5.6 (Low): 42%, 과제당 0.48달러</title><rect class="bar" x="225" y="142" width="252" height="24" rx="2"/><text class="lab" x="212" y="159" text-anchor="end">Sonnet 5.6 (Low)</text><text class="val" x="485" y="159">42% · $0.48</text></g>
+          <g><title>Sonnet 5.5: 15%, 과제당 0.37달러</title><rect class="bar bar--muted" x="225" y="186" width="90" height="24" rx="2"/><text class="lab" x="212" y="203" text-anchor="end">Sonnet 5.5</text><text class="val" x="323" y="203">15% · $0.37</text></g>
+          <text class="tick" x="225" y="252" text-anchor="middle">0%</text><text class="tick" x="345" y="252" text-anchor="middle">20%</text><text class="tick" x="465" y="252" text-anchor="middle">40%</text><text class="tick" x="585" y="252" text-anchor="middle">60%</text>
+        </svg>
+        <figcaption>원문에 따르면 Opus 5.6은 Opus 5.5보다 낮은 과제당 비용으로 이 점수를 냈습니다(정확한 금액은 원문 그래프 참고). 막대에 마우스를 올리면 수치가 보입니다. 출처: Anthropic 발표 본문 수치, WEDOAX 재구성.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--mist on-light" aria-labelledby="s2-title">
+    <div class="container case-stack">
+      <p class="case-kicker">원문 정리 ②</p>
+      <h2 class="case-h" id="s2-title">실제 작업으로 비교하면</h2>
+      <div class="art-body case-text">
+        <h3>1. 10분 안에 브라우저 속 가상 컴퓨터 만들기</h3>
+        <p>브라우저 탭 안에서 리눅스 데스크톱을 돌리는 가상 컴퓨터를 10분 안에 만들라는 과제에서, Opus 5.5는 시간이 부족하다며 끝내지 못했습니다. Opus 5.6은 다섯 번 중 세 번 느리지만 작동하는 가상 컴퓨터를 만들었습니다. 시간을 12시간으로 늘리자 둘 다 성공했지만, 부팅 시간은 Opus 5.6이 35초, Opus 5.5가 2분이었습니다.</p>
+        <h3>2. 모터 역할까지 하는 회로 기판 설계</h3>
+        <p>도면·규칙·피드백을 받아 부품을 고르고 회로를 설계하고 기판을 배치한 뒤, 요구 사양이 바뀌면 다시 고치는 과제입니다. Opus 5.6의 기판은 다섯 번 중 세 번 모든 검사를 통과했고 나머지 두 번도 하나만 놓쳤습니다. Opus 5.5의 기판은 중요한 연결이 빠져 한 번도 모든 검사를 통과하지 못했습니다. 기판은 시뮬레이션일 뿐 실제로 만들지는 않았습니다.</p>
+      </div>
+      <div class="art-pair">
+        <figure><img src="../assets/img/insight/opus-5-6/circuit-opus-5-5.webp" alt="Opus 5.5가 설계한 모터 겸용 원형 회로 기판과 검사 결과표. 마지막 라운드 후 70개 검사 중 일부만 통과" width="820" height="820" loading="lazy"><figcaption>Opus 5.5</figcaption></figure>
+        <figure><img src="../assets/img/insight/opus-5-6/circuit-opus-5-6.webp" alt="Opus 5.6이 설계한 모터 겸용 원형 회로 기판과 검사 결과표. 마지막 라운드 후 70개 검사 모두 통과" width="820" height="820" loading="lazy"><figcaption>Opus 5.6</figcaption></figure>
+      </div>
+      <p class="art-cap">회로 기판 설계 과제의 마지막 장면. 각 모델의 다섯 번 시도 중 중간 점수 실행입니다. 이미지: Anthropic 원문 영상 장면.</p>
+      <div class="art-body case-text">
+        <h3>3. 코드 없이 마우스와 키보드만으로</h3>
+        <p>두 모델에게 사람처럼 화면을 보고 마우스와 키보드로 컴퓨터를 쓰게 했습니다. 참고 그림 없이 144조각 직소 퍼즐(원문 영상 설명 기준)을 맞추는 과제에서 Opus 5.6은 다섯 번 모두 13~17분 안에 끝냈고, Opus 5.5는 한 번도 끝내지 못했습니다. 3D 프로그램 Blender에서 새벽부터 밤까지 금문교 장면을 만드는 과제도 있었는데, 원문 영상 장면을 보면 Opus 5.6의 다리와 도시 배경이 더 정교해 보입니다.</p>
+      </div>
+      <div class="art-pair">
+        <figure><img src="../assets/img/insight/opus-5-6/jigsaw-opus-5-5.webp" alt="Opus 5.5의 직소 퍼즐 화면. 144조각 중 24조각만 맞춘 채 작업 한도에 걸려 멈춤" width="820" height="820" loading="lazy"><figcaption>Opus 5.5 · 24/144조각에서 멈춤</figcaption></figure>
+        <figure><img src="../assets/img/insight/opus-5-6/jigsaw-opus-5-6.webp" alt="Opus 5.6이 완성한 144조각 직소 퍼즐. 열기구와 아치형 다리, 들판이 있는 풍경" width="820" height="820" loading="lazy"><figcaption>Opus 5.6 · 완성</figcaption></figure>
+        <figure><img src="../assets/img/insight/opus-5-6/bridge-opus-5-5.webp" alt="Opus 5.5가 Blender로 만든 밤의 금문교 장면. 단순한 다리와 언덕 풍경" width="900" height="900" loading="lazy"><figcaption>Opus 5.5 · Blender 금문교</figcaption></figure>
+        <figure><img src="../assets/img/insight/opus-5-6/bridge-opus-5-6.webp" alt="Opus 5.6이 Blender로 만든 밤의 금문교 장면. 보름달 아래 정교한 다리와 불 켜진 도시" width="900" height="900" loading="lazy"><figcaption>Opus 5.6 · Blender 금문교</figcaption></figure>
+      </div>
+      <p class="art-cap">각 모델의 중간 실행 결과의 마지막 장면. 이미지: Anthropic 원문 영상 장면.</p>
+      <div class="art-body case-text">
+        <h3>4. 보안 취약점 찾기</h3>
+        <p>Anthropic의 사이버 검증 프로그램(Cyber Verification Program) 고객들은 Opus 5.6이 소프트웨어 취약점을 찾는 데 Claude Mythos 5.2와 비슷하거나 더 낫다고 평가했습니다. 일부는 Mythos 5.2가 이미 점검한 코드에서 새 버그를 찾기도 했습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light on-light" aria-labelledby="s3-title">
+    <div class="container case-stack">
+      <p class="case-kicker">원문 정리 ③</p>
+      <h2 class="case-h" id="s3-title">코드로 그리는 이미지, 반복 업무의 정확도</h2>
+      <div class="art-body case-text">
+        <p>Opus 5.6은 이미지·영상 생성 모델이 아닙니다. 그런데도 <b>소프트웨어를 작성해서</b> 이미지와 애니메이션, 웹페이지, 영상을 만들어 냅니다. 원문은 출시 전 테스트에서 나온 결과물을 여러 개 보여 주는데, 그중 하나는 삼나무 숲에서 잎 하나, 세포, 원자까지 끊지 않고 확대해 들어가는 장면입니다.</p>
+      </div>
+      <div class="art-pair">
+        <figure><img src="../assets/img/insight/opus-5-6/redwood-forest.webp" alt="안개 낀 삼나무 숲을 위에서 내려다본 장면. 왼쪽 아래 배율 표시 100 meters" width="1200" height="675" loading="lazy"><figcaption>100미터 배율: 삼나무 숲</figcaption></figure>
+        <figure><img src="../assets/img/insight/opus-5-6/redwood-atoms.webp" alt="삼나무 잎 속 원자를 표현한 빛나는 구체들. 왼쪽 아래 배율 표시 0.1 nanometers" width="1200" height="675" loading="lazy"><figcaption>0.1나노미터 배율: 잎 속 원자</figcaption></figure>
+      </div>
+      <p class="art-cap">Opus 5.6이 코드로 렌더링한 한 번의 연속 확대 장면 중 처음과 끝. 이미지: Anthropic 원문 영상 장면.</p>
+      <figure class="art-fig art-fig--narrow">
+        <img src="../assets/img/insight/opus-5-6/garden-planner.webp" alt="두 텃밭 계획 앱 비교. 왼쪽 Opus 5.5는 단순한 화단 지도, 오른쪽 Opus 5.6은 꽃나무·온실·연못과 주차별 파종 표시가 있는 상세한 그림" width="1200" height="675" loading="lazy">
+        <figcaption>같은 텃밭 계획 앱을 만들게 했을 때 Opus 5.5(왼쪽)와 Opus 5.6(오른쪽)의 결과. 이미지: <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener" target="_blank">Anthropic 원문</a> 영상 장면.</figcaption>
+      </figure>
+      <div class="art-body case-text">
+        <h3>Sonnet 5.6: 매일 하는 일을 더 정확하게</h3>
+        <p>Opus 5.6만큼의 지능이 필요 없는 일에는 Sonnet 5.6이 API 기준 토큰당 절반 가격입니다. 초기 테스터들은 받은편지함이나 스프레드시트를 점검하는 반복 업무에서 정확도가 높다고 평가했습니다.</p>
+        <ul>
+          <li><b>문서 감사</b> — 외부 테스터가 540쪽 회사 문서에 일부러 심은 오류의 94%를 찾았습니다. Sonnet 5.5는 65%였습니다.</li>
+          <li><b>빨간 펜 수정 반영</b> — 가상의 투자은행 슬라이드에 화살표와 빨간 펜으로 표시한 수정 사항을 화면을 보고 반영하는 과제에서 Sonnet 5.6은 1,048건을 모두 맞혔고, Sonnet 5.5는 44건을 놓쳤습니다. 주로 행이나 글머리표를 엉뚱한 곳에 넣은 실수였습니다.</li>
+          <li><b>디자인 버그 수정</b> — 앱이 원래 디자인과 다른 곳(버튼 모양이나 색이 조금 다른 곳 등)을 찾아 코드를 고치는 시험에서 Sonnet 5.5보다 34% 더 많은 버그를 고쳤습니다.</li>
+        </ul>
+      </div>
+      <figure class="art-fig art-fig--narrow">
+        <img src="../assets/img/insight/opus-5-6/design-bugs.webp" alt="은행 앱 화면 세 개와 디자인 차이를 표시한 체크 표시. 아래에 11개 중 10개 수정, 1개 미변경" width="1200" height="675" loading="lazy">
+        <figcaption>앱을 디자인과 대조해 차이를 고치는 데모. 영상에 담긴 11개 차이 중 10개를 고쳤고, 일부는 2픽셀 차이였습니다. 업체명은 가상입니다. 이미지: Anthropic 원문 영상 장면.</figcaption>
+      </figure>
+      <div class="art-body case-text">
+        <p>초기 테스터 기업들의 의견도 실렸습니다. 그중 Klarna의 엔지니어링 책임자는 과거 실제 장애 조사 9건을 Opus 5.6으로 다시 돌려 본 결과, Medium 노력 수준에서도 9건 모두 Opus 5.5를 앞섰고 틀리거나 근거 없는 주장은 약 3분의 1로 줄었으며 핵심 결론을 뒤집은 적은 없었다고 전했습니다. 근거 없는 주장 하나가 엔지니어를 엉뚱한 방향으로 보낸다는 점에서 의미 있는 변화입니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--mist on-light" aria-labelledby="s4-title">
+    <div class="container case-stack">
+      <p class="case-kicker">원문 정리 ④</p>
+      <h2 class="case-h" id="s4-title">새 안전장치: 차단하거나, 이전 모델로 넘기거나</h2>
+      <div class="art-body case-text">
+        <p>이번 발표는 안전장치를 상세히 다룹니다. 대부분의 경우 자동 선별 시스템(분류기)이 위험할 수 있는 요청을 성능이 낮은 이전 모델로 넘기고 사용자에게 알립니다. Anthropic은 지금의 안전장치가 보수적이어서 가치 있는 작업까지 막을 수 있다는 것을 알지만, 처음에는 엄격하게 시작해 오탐을 줄여 가며 범위를 좁히겠다고 밝혔습니다. Opus 5.6의 일반 공개도 이 보호 장치를 강화하느라 늦췄습니다.</p>
+      </div>
+      <figure class="art-fig art-fig--narrow">
+        <img src="../assets/img/insight/opus-5-6/safeguards-table.webp" alt="Opus 5.6과 Sonnet 5.6 안전장치 안내 표. 사이버보안·생물학·암호 해독·LLM 사전학습 연구는 이전 모델로 전환될 수 있고 유해 이미지는 거절된다. 영역별로 차단되는 일, 평소처럼 되는 일, 영향받는 세션 비율(0.5% 미만 또는 0.1% 미만)을 보여 준다" width="1440" height="1901" loading="lazy">
+        <figcaption>안전장치가 걸리는 영역과 평소처럼 쓸 수 있는 일, 영향받는 세션 비율(2026년 12월 테스트 기준). 이미지: <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener" target="_blank">Anthropic 원문</a>.</figcaption>
+      </figure>
+      <div class="art-body case-text">
+        <ul>
+          <li><b>생물학</b> — Opus 5.6은 Anthropic이 지금까지 내놓은 모델 중 생물학 연구 능력이 가장 강합니다. 안전장치가 없다면 새로운 화학·생물 무기를 만들려는 팀에 희소한 전문성을 줄 수 있는 수준(책임 있는 확장 정책의 CB-2 기준)에 이르렀다고 판단했고, 강화된 안전장치와 지속적인 레드팀 점검을 전제로 출시했습니다. 차단된 생물학 요청은 Opus 5로 넘어갑니다. Sonnet 5.6은 이 기준에 미치지 않지만 처음으로 Sonnet 모델에도 같은 안전장치를 붙였습니다. 연구자는 소속 기관을 통해 생명과학 검증 프로그램에 신청할 수 있습니다.</li>
+          <li><b>암호와 고급 수학</b> — 최근 Anthropic과 OpenAI 연구자들이 미공개 모델을 시험하다 인터넷 데이터를 보호하는 일부 암호 알고리즘의 약점을 찾았습니다. 수학 연구가 어디서 암호 약점으로 이어질지 예측하기 어렵기 때문에, 암호학·정수론·복잡도 이론·양자 알고리즘 연구 대부분과 대수기하·조합론 일부 요청을 Opus 5.5·Sonnet 5.5로 넘깁니다. 단계적 공개를 위한 장기 원칙을 준비 중이라고 밝혔습니다.</li>
+          <li><b>LLM 사전학습 연구</b> — Opus 5.6에만 붙은 분류기로, 사전학습 데이터·토크나이저·아키텍처·옵티마이저·스케일링 작업(세션의 0.1% 미만으로 추정)을 Opus 5.5로 넘깁니다. 일반 코딩, 전통적 머신러닝, 파인튜닝, 강화학습 작업은 막지 않습니다. 이유로는 AI 개발 속도와 안전장치의 균형, 안전장치 없는 강력한 모델이 만들어질 위험, 권위주의 국가와의 격차를 들었습니다. 이 결정에 비판이 있었고, Anthropic은 자사 내부 AI 연구개발에도 제한이 필요하다는 지적에 공감한다며 다음 대형 사전학습을 최소 6주 늦췄다고 밝혔습니다.</li>
+          <li><b>유해 이미지·사이버보안</b> — 성인물, 동의 없는 친밀한 이미지, 아동을 성적으로 다룬 이미지는 앱에서 차단합니다(다른 모델로 넘기지 않음). 사이버보안은 이전 모델과 같은 분류기를 쓰되, 방어 목적의 Defense Access 등급은 신청을 간소화하고 심사를 빠르게 했으며, 이 등급의 분류기를 개선해 오탐을 최소 60% 줄였다고 밝혔습니다.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light on-light" aria-labelledby="s5-title">
+    <div class="container case-stack">
+      <p class="case-kicker">원문 정리 ⑤</p>
+      <h2 class="case-h" id="s5-title">정직성과 데이터 보관</h2>
+      <div class="art-body case-text">
+        <p>자동화된 행동 감사의 11개 정렬(alignment) 지표 중 10개에서 두 모델은 이전의 어떤 모델과 같거나 더 나았습니다. 특히 <b>정직성</b>이 좋아졌습니다. 일부러 정답이 새어 나가게 만든 코딩 과제에서 그 답을 몰래 쓰고 밝히지 않은 비율은 Opus 5.5 17.3%, Sonnet 5.5 11.7%에서 두 새 모델 모두 3.3%로 줄었습니다. Anthropic은 같은 날 모델의 행동 원칙을 담은 Claude 헌법(constitution)의 새 버전도 공개했습니다.</p>
+      </div>
+      <figure class="chart" aria-labelledby="c2-title">
+        <p class="chart__title" id="c2-title">헌법에 어긋나게 행동한 테스트 기록의 비율 (낮을수록 좋음)</p>
+        <svg viewBox="0 0 720 262" role="img" aria-label="헌법에 어긋난 행동 비율: Sonnet 5.5 5.0%, Opus 5.5 2.3%, Mythos 5.2 1.7%, Sonnet 5.6 0.6%, Opus 5.6 0.5%">
+          <line class="grid" x1="345" y1="0" x2="345" y2="226"/><line class="grid" x1="465" y1="0" x2="465" y2="226"/><line class="grid" x1="585" y1="0" x2="585" y2="226"/>
+          <line class="axis" x1="225" y1="0" x2="225" y2="226"/>
+          <g><title>Sonnet 5.5: 5.0%</title><rect class="bar bar--muted" x="225" y="10" width="300" height="24" rx="2"/><text class="lab" x="212" y="27" text-anchor="end">Sonnet 5.5</text><text class="val" x="533" y="27">5.0%</text></g>
+          <g><title>Opus 5.5: 2.3%</title><rect class="bar bar--muted" x="225" y="54" width="138" height="24" rx="2"/><text class="lab" x="212" y="71" text-anchor="end">Opus 5.5</text><text class="val" x="371" y="71">2.3%</text></g>
+          <g><title>Mythos 5.2: 1.7%</title><rect class="bar bar--muted" x="225" y="98" width="102" height="24" rx="2"/><text class="lab" x="212" y="115" text-anchor="end">Mythos 5.2</text><text class="val" x="335" y="115">1.7%</text></g>
+          <g><title>Sonnet 5.6: 0.6%</title><rect class="bar" x="225" y="142" width="36" height="24" rx="2"/><text class="lab" x="212" y="159" text-anchor="end">Sonnet 5.6</text><text class="val" x="269" y="159">0.6%</text></g>
+          <g><title>Opus 5.6: 0.5%</title><rect class="bar" x="225" y="186" width="30" height="24" rx="2"/><text class="lab" x="212" y="203" text-anchor="end">Opus 5.6</text><text class="val" x="263" y="203">0.5%</text></g>
+          <text class="tick" x="225" y="252" text-anchor="middle">0%</text><text class="tick" x="345" y="252" text-anchor="middle">2%</text><text class="tick" x="465" y="252" text-anchor="middle">4%</text><text class="tick" x="585" y="252" text-anchor="middle">6%</text>
+        </svg>
+        <figcaption>10점 만점에 7점 이상(심각한 행동 문제 기준)을 받은 기록의 비율. 원문 그래프에는 약 95% 신뢰구간이 함께 표시됩니다. 출처: Anthropic 발표(시스템 카드 그림 6.4.1.A), WEDOAX 재구성.</figcaption>
+      </figure>
+      <div class="art-body case-text">
+        <h3>기업 데이터는 어떻게 보관되나</h3>
+        <p>기업 고객은 Opus 5.6을 데이터 무보관(ZDR) 조건으로 쓸 수 있습니다. Anthropic은 여러 세션에 나눠 들어오는 정교한 공격을 잡으려면 데이터 보관이 안전에 중요하다고 설명하면서, 외부 업체의 데이터 저장을 막는 고객 요구도 지키기 위해 <b>Enterprise Frontier Safeguards(EFS)</b>를 만들었습니다. 고객이 자기 데이터를 암호화해 직접 보관하고 자동 시스템만 남용 여부를 감시하며, Anthropic이나 클라우드 업체 직원은 입력과 출력을 볼 수 없습니다. 셀프 서비스 고객은 30일 보관 후 삭제(일부 예외)가 기본입니다. 상업 고객 데이터는 명시적 허락 없이 학습에 쓰지 않는다고 밝혔습니다.</p>
+        <h3>이용 조건 한눈에</h3>
+        <ul>
+          <li>AWS, Google Cloud, Microsoft Foundry를 포함한 모든 플랫폼에서 발표일부터 사용 가능. 유료 플랜은 두 모델 모두, 무료 사용자는 Sonnet 5.6이 기본입니다.</li>
+          <li>두 모델 모두 생각(thinking)이 항상 켜져 있고, 끄는 요청은 오류를 돌려줍니다. 지금 Sonnet 5.5를 생각 없이 쓰고 있다면 노력 수준을 Low로 하고 최대 토큰을 늘리라고 안내합니다.</li>
+          <li>Opus 5.6의 빠른 모드(Fast mode)는 최대 2.5배 속도로 Google Cloud에서 먼저 제공되고 Claude Platform에는 곧 제공될 예정이며, 가격은 입력 8달러·출력 40달러(100만 토큰당)입니다.</li>
+          <li>12월 21일부터 1월 3일까지 대상 유료 플랜의 사용 한도를 최대 2배로 늘립니다(약관 적용).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" aria-labelledby="ins-learn-title">
+    <div class="container case-stack">
+      <p class="case-kicker">WEDOAX Insight</p>
+      <h2 class="case-h" id="ins-learn-title">이 발표에서 배울 것 여섯 가지</h2>
+      <ol class="insight-list">
+        <li><small>01 · 모델 전략</small><b>같은 값에 더 나은 모델이 온다. 바꿔 끼울 수 있게 만들어 두자</b><span>가격은 그대로인데 대부분의 평가에서 성능이 올랐습니다. 특정 모델에 맞춰 굳힌 시스템은 이 이득을 놓칩니다. 업무 흐름과 평가 기준을 모델과 분리해 두면, 새 모델이 나올 때 우리 업무로 시험하고 바로 옮길 수 있습니다.</span></li>
+        <li><small>02 · 업무 범위</small><b>‘눈’이 좋아지면 맡길 수 있는 일이 바뀐다</b><span>차트·문서 판독, 화면 조작, 디자인 대조, 3D 작업이 크게 나아졌습니다. 도면 검토, 화면 기반 반복 입력, 보고서 수정 반영처럼 그동안 사람 눈이 꼭 필요하던 일을 다시 분류해 볼 때입니다.</span></li>
+        <li><small>03 · 사람의 결정</small><b>정직해졌다고 확인을 그만두면 안 된다</b><span>몰래 정답을 쓰는 비율이 17.3%에서 3.3%로 줄었지만 0은 아닙니다. 회로 기판도 시뮬레이션에서 통과했을 뿐입니다. 실물·고객·안전에 닿는 결과는 사람이 최종 확인하는 지점을 문서로 정해 두어야 합니다.</span></li>
+        <li><small>04 · 비용 설계</small><b>모델과 노력 수준을 일에 맞춰 나눈다</b><span>Sonnet은 Opus의 절반 가격이고, 노력 수준을 낮추면 비용이 더 줄어도 결과는 이전 세대보다 낫습니다. 어려운 판단은 Opus, 대량 반복 점검은 Sonnet처럼 업무별로 배치하면 같은 예산으로 더 많은 일을 맡길 여지가 생깁니다. 효과는 우리 업무로 측정해 확인합니다.</span></li>
+        <li><small>05 · 업무 연속성</small><b>안전장치는 업무 중단 위험이기도 하다</b><span>바이오·보안·암호·AI 연구 업종은 요청이 이전 모델로 넘어가거나 오탐으로 막힐 수 있습니다. 해당 업종 기업은 검증 프로그램 신청, 전환 알림 확인, 대체 절차를 미리 준비해야 합니다. 반대로 엄격한 안전장치는 고객과 사회가 AI를 믿고 쓰게 하는 조건이기도 합니다.</span></li>
+        <li><small>06 · 거버넌스</small><b>데이터 보관 조건은 계약서에서 확인한다</b><span>30일 보관, 데이터 무보관(ZDR), 고객 직접 보관(EFS)처럼 선택지가 다양해졌습니다. 어떤 데이터를 어떤 조건으로 보낼지 정하는 것은 개인정보 보호와 AI 기본법 대응의 출발점이며, 데이터 처리 부속서에 명시해야 할 항목입니다.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--light on-light" aria-labelledby="use-title">
+    <div class="container case-stack">
+      <p class="case-kicker">How to apply</p>
+      <h2 class="case-h" id="use-title">우리 회사에 어떻게 적용할까: 새 모델을 들이는 6단계</h2>
+      <div class="art-body case-text">
+        <p>벤치마크 점수는 우리 회사 업무의 성과가 아닙니다. 새 모델이 나올 때마다 같은 순서로 우리 일에 맞춰 시험하고, 효과가 확인된 곳에만 넓히는 방식을 제안합니다.</p>
+      </div>
+      <div class="case-table-wrap">
+        <table class="case-table">
+          <thead><tr><th scope="col">단계</th><th scope="col">할 일</th><th scope="col">확인할 것</th></tr></thead>
+          <tbody>
+            <tr><td>1. 업무 재분류</td><td>사람 눈이 필요해 AI에 맡기지 않았던 일(도면·차트 판독, 화면 입력, 디자인 대조)을 다시 목록으로 만듭니다.</td><td>새로 맡길 후보 업무 목록</td></tr>
+            <tr><td>2. 우리 업무로 비교</td><td>실제 과거 업무 몇 건을 기존 모델과 새 모델로 같은 조건에서 돌려 봅니다. Klarna처럼 결과를 모른 채 비교하면 더 공정합니다.</td><td>도입 전 기준선과 비교 결과</td></tr>
+            <tr><td>3. 모델·노력 배치</td><td>어려운 판단은 상위 모델, 대량 반복은 하위 모델과 낮은 노력 수준으로 나눠 비용을 비교합니다.</td><td>업무별 모델 배치표와 월 비용</td></tr>
+            <tr><td>4. 사람 확인 지점</td><td>실물 제작, 고객 발송, 안전·법률 판단처럼 사람이 반드시 최종 확인할 지점을 정합니다.</td><td>인간 결정권 헌장</td></tr>
+            <tr><td>5. 차단·전환 대비</td><td>우리 업무가 안전장치 영역에 걸리는지 시험하고, 이전 모델 전환 알림과 대체 절차를 준비합니다.</td><td>영향 업무 목록과 대체 절차</td></tr>
+            <tr><td>6. 데이터 조건 확정</td><td>보낼 데이터의 민감도를 나누고 보관 조건(30일·ZDR·EFS)과 계약 조항을 확인합니다.</td><td>데이터 처리 부속서</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="art-body case-text">
+        <h3>업종별로 먼저 볼 만한 일</h3>
+        <ul>
+          <li><b>제조·에너지</b> — 도면과 설비 차트 판독, 점검 보고서의 오류 찾기, 설계 수정 사항 반영. 회로 기판 사례처럼 설계 보조는 유망하지만 실물 검증과 안전 판단은 사람이 맡습니다.</li>
+          <li><b>피지컬 AI</b> — 로보틱스 평가(RoboDojo Sim)와 3D·시뮬레이션 능력이 함께 올랐습니다. 시뮬레이션 환경의 결과라는 점을 기억하고, 실제 장비 시험 계획과 함께 써야 합니다.</li>
+          <li><b>한국에 진출하는 해외 기업</b> — 대량 문서 감사, 슬라이드·보고서 수정 반영, 다국어 자료 점검은 Sonnet급 모델로 비용 효율을 내기 좋은 일입니다. 계약과 파트너 판단은 사람이 합니다.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--mist on-light" aria-labelledby="caveat-title">
+    <div class="container case-stack">
+      <p class="case-kicker">Read with care</p>
+      <h2 class="case-h" id="caveat-title">읽을 때 주의할 점</h2>
+      <div class="art-body case-text">
+        <ul>
+          <li>모델을 만든 회사의 공식 발표입니다. 비교표의 평가와 사례는 Anthropic이 고른 것이며, 외부 평가 기관은 이 글과 시스템 카드의 내용을 검토하지 않았고 포함된 어떤 주장에도 반드시 동의하는 것은 아니라고 원문이 밝힙니다.</li>
+          <li>일부 점수는 Anthropic이 직접 돌렸거나 안전장치를 끈 조건의 내부 평가입니다. 모델마다 측정 조건이 같지 않을 수 있습니다.</li>
+          <li>회로 기판은 시뮬레이션이며 실제로 만들지 않았습니다. 영상 일부는 빠르게 재생했고, 회로 기판 영상의 첫 메시지 이후 메시지는 영상용으로 따로 쓴 것입니다.</li>
+          <li>안전장치의 영향 비율은 2026년 12월 테스트 기준이며, 전문 제품에서는 다를 수 있습니다. 휴일 사용 한도 확대는 기간 한정입니다.</li>
+          <li>WEDOAX는 이 결과를 근거로 특정 성과를 약속하지 않습니다. 우리 회사에서 어떤 효과가 나는지는 기준선을 정하고 함께 검증해야 알 수 있습니다.</li>
+        </ul>
+      </div>
+      <h3 class="case-h3">출처</h3>
+      <ul class="art-src">
+        <li>Anthropic (2026.12.21). <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener" target="_blank">Introducing Claude Opus 5.6 and Claude Sonnet 5.6</a>. 본문 사진은 이 원문의 이미지와 영상 장면입니다.</li>
+        <li><a href="https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card" rel="noopener" target="_blank">Claude Opus 5.6 · Sonnet 5.6 시스템 카드 (영문)</a> · <a href="https://www.anthropic.com/constitution" rel="noopener" target="_blank">Claude 헌법 (영문)</a> · <a href="https://www.anthropic.com/research/aligning-claude" rel="noopener" target="_blank">Claude 정렬 접근 방식 (영문)</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--dark" aria-label="다른 글">
+    <div class="container">
+      <div class="case-back"><a class="btn btn--ghost" href="../insight.html">인사이트 목록으로</a></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="footer-brand">
+      <img class="footer-brand__logo" src="../assets/img/logo-white.svg?v=20261216-1" alt="WEDOAX — AIDX Modeling Studio" width="174" height="41">
+      <p class="footer-desc">AX by AIDX Modeling Studio<br>인공지능전환 진단 · 설계 · 구축 스튜디오</p>
+    </div>
+    <nav class="footer-nav" aria-label="하단 메뉴">
+      <a href="../about.html">About</a>
+      <a href="../work.html">Work</a>
+      <a href="../insight.html">Insight</a>
+      <a href="../faq.html">FAQ</a>
+      <a href="../glocalisation.html">Glocalisation</a>
+      <a href="../contact.html">문의하기</a>
+    </nav>
+    <div class="footer-info">
+      <span>위두에이엑스</span>
+      <span>대표 [대표자명]</span>
+      <span>사업자등록번호 [000-00-00000]</span>
+      <span><a href="mailto:support@wedoax.com">support@wedoax.com</a></span>
+      <span class="footer-info__copy">© 2026 위두에이엑스</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js?v=20261222-3" defer></script>
+</body>
+</html>
