@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, follow">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>스튜디오 무렵 — 청담 웨딩 촬영 | 하루 두 팀만 찍습니다</title>
+<meta name="description" content="서울 청담동 웨딩스튜디오 무렵. 하루 두 팀, 촬영 3시간, 원본 전량 제공. 상품 구성과 가격, 예약 가능 일정을 한 페이지에 적어 두었습니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;900&family=Noto+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"LocalBusiness","name":"스튜디오 무렵","description":"하루 두 팀만 촬영하는 청담동 웨딩스튜디오. 원본 전량 제공, 추가금 없는 구성표 공개.","telephone":"+82-2-000-0000","address":{"@type":"PostalAddress","streetAddress":"도산대로 000, 지하 1층","addressLocality":"강남구 청담동","addressRegion":"서울","addressCountry":"KR"},"openingHours":"Mo-Su 10:00-19:00","priceRange":"₩890,000–₩2,400,000"},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"원본 사진을 전부 받을 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 촬영한 원본 전체를 촬영 다음 날 다운로드 링크로 드립니다. 원본 추가금은 없습니다."}},
+{"@type":"Question","name":"촬영은 몇 시간 걸리나요?","acceptedAnswer":{"@type":"Answer","text":"기본 상품 기준 메이크업 시작부터 촬영 종료까지 약 5시간, 실제 촬영은 3시간입니다."}},
+{"@type":"Question","name":"드레스와 턱시도는 포함인가요?","acceptedAnswer":{"@type":"Answer","text":"기본 상품에 드레스 3벌과 턱시도 2벌이 포함됩니다. 피팅은 촬영 1주일 전에 합니다."}},
+{"@type":"Question","name":"예약은 언제까지 해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"하루 두 팀만 촬영해 주말은 보통 2~3개월 전에 마감됩니다. 예식일 기준 3개월 전 촬영을 권합니다."}},
+{"@type":"Question","name":"앨범은 언제 받나요?","acceptedAnswer":{"@type":"Answer","text":"보정본 확정 후 제작에 4주가 걸립니다. 예식 6주 전까지 셀렉을 마쳐 주세요."}},
+{"@type":"Question","name":"야외 촬영도 가능한가요?","acceptedAnswer":{"@type":"Answer","text":"스튜디오에서 차로 20분 이내 장소 한 곳까지 추가금 없이 이동합니다. 그 외 지역은 거리 기준으로 안내합니다."}},
+{"@type":"Question","name":"날짜 변경이 가능한가요?","acceptedAnswer":{"@type":"Answer","text":"촬영 14일 전까지 1회 무료로 변경할 수 있습니다. 그 이후에는 예약금으로 일정 변경 수수료를 대신합니다."}}
+]}]}
+</script>
+<style>
+:root{
+  --ink:#171512; --paper:#f5f2ec; --paper2:#ece7dd; --line:#171512;
+  --red:#c0392b; --grey:#6d675d; --film:#111110; --yellow:#e8b93c;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans KR",sans-serif;line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,select,summary,input{font:inherit;min-height:2.4rem}
+a{color:inherit}
+.mono{font-family:"IBM Plex Mono",monospace}
+.serif{font-family:"Noto Serif KR",serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* top strip */
+.topbar{border-bottom:2px solid var(--ink);display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 20px;max-width:1180px;margin:0 auto;flex-wrap:wrap}
+.brand{font-family:"Noto Serif KR",serif;font-weight:900;font-size:1.35rem;letter-spacing:.02em}
+.brand small{font-family:"IBM Plex Mono",monospace;font-weight:400;font-size:.68rem;color:var(--grey);display:block;letter-spacing:.14em}
+.topbar nav{display:flex;gap:18px;font-size:.92rem;font-weight:500;flex-wrap:wrap}
+.topbar nav a{text-decoration:none;padding:8px 2px}
+.topbar nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.demo-note{background:var(--ink);color:#d8d2c4;font-size:.78rem;text-align:center;padding:6px 14px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:0;border-bottom:2px solid var(--ink)}
+.hero-text{padding:56px 44px 48px 20px;max-width:560px;justify-self:end;width:100%}
+.hero-text .when{font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.12em;color:var(--red);font-weight:600}
+.hero-text h1{font-family:"Noto Serif KR",serif;font-weight:900;font-size:clamp(2rem,4.4vw,3.3rem);line-height:1.28;margin:16px 0 20px;word-break:keep-all}
+.hero-text p{margin:0 0 14px;color:#33302a;word-break:keep-all}
+.hero-facts{border-top:1px solid var(--ink);margin-top:26px}
+.hero-facts div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dotted #a89f8f;font-size:.94rem}
+.hero-facts b{font-family:"IBM Plex Mono",monospace;font-weight:600;white-space:nowrap}
+.hero-cta{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;padding:12px 22px;border:2px solid var(--ink);text-decoration:none;font-weight:700;background:var(--ink);color:var(--paper);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+.hero-photo{background:var(--film);padding:34px 34px 18px;position:relative}
+.hero-photo::before,.hero-photo::after{content:"";position:absolute;left:0;right:0;height:16px;background-image:radial-gradient(circle,#f5f2ec 4.5px,transparent 5px);background-size:26px 16px;background-repeat:repeat-x;background-position:center}
+.hero-photo::before{top:7px}.hero-photo::after{bottom:7px}
+.hero-photo figure{margin:0;position:relative;height:100%;display:flex;flex-direction:column}
+.hero-photo img{width:100%;flex:1;min-height:420px;object-fit:cover;display:block}
+.frame-no{position:absolute;top:10px;left:12px;color:#fff;font-family:"IBM Plex Mono",monospace;font-size:.8rem;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.grease{position:absolute;right:7%;bottom:12%;width:120px;height:64px;border:3px solid var(--red);border-radius:50%;transform:rotate(-9deg);opacity:.9;pointer-events:none}
+.grease::after{content:"이 컷 ✓";position:absolute;right:-6px;top:-30px;color:var(--red);font-weight:700;font-size:.95rem;transform:rotate(6deg);text-shadow:0 1px 0 rgba(255,255,255,.6)}
+.hero-photo figcaption{color:#b9b2a4;font-family:"IBM Plex Mono",monospace;font-size:.75rem;padding:12px 2px 16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* sections */
+section{padding:64px 0}
+.sec-head{display:flex;align-items:baseline;gap:18px;border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:30px;flex-wrap:wrap}
+.sec-head h2{font-family:"Noto Serif KR",serif;font-weight:900;font-size:clamp(1.5rem,3vw,2.1rem);margin:0}
+.sec-head p{margin:0;color:var(--grey);font-size:.95rem}
+.sec-head .no{font-family:"IBM Plex Mono",monospace;color:var(--red);font-weight:600}
+
+/* contact sheet */
+.sheet-sec{background:var(--film);color:#e9e4d8}
+.sheet-sec .sec-head{border-color:#e9e4d8}
+.sheet-sec .sec-head p{color:#a49c8c}
+.sheet{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.frame{margin:0;cursor:zoom-in;background:#1c1c1a;padding:8px 8px 0}
+.frame img{width:100%;display:block;object-fit:cover}
+.frame figcaption{font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:#a49c8c;padding:8px 2px 10px;display:flex;justify-content:space-between;gap:8px}
+.frame figcaption .pick{color:var(--yellow);font-weight:600}
+.f-a{grid-column:span 7}.f-a img{aspect-ratio:3/2}
+.f-b{grid-column:span 5}.f-b img{aspect-ratio:3/2.35}
+.f-c{grid-column:span 4}.f-c img{aspect-ratio:3/3.4}
+.f-d{grid-column:span 4}.f-d img{aspect-ratio:3/3.4}
+.f-e{grid-column:span 4}.f-e img{aspect-ratio:3/3.4}
+.f-f{grid-column:span 12}.f-f img{aspect-ratio:21/8;object-position:center 32%}
+.sheet-note{font-size:.9rem;color:#a49c8c;margin:22px 0 0;word-break:keep-all}
+.sheet-note b{color:#e9e4d8}
+
+/* price table */
+.table-scroll{overflow-x:auto}
+table.spec{width:100%;border-collapse:collapse;min-width:640px;font-size:.96rem}
+table.spec th,table.spec td{border-bottom:1px solid #c9c2b2;padding:13px 14px;text-align:left;vertical-align:top}
+table.spec thead th{border-bottom:2px solid var(--ink);font-family:"Noto Serif KR",serif;font-size:1.08rem}
+table.spec thead th small{display:block;font-family:"Noto Sans KR",sans-serif;font-weight:400;font-size:.8rem;color:var(--grey)}
+table.spec tbody th{font-weight:500;color:var(--grey);white-space:nowrap;width:150px}
+table.spec td.hl{background:#fbf7ea}
+table.spec tr.price td{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:1.12rem;border-bottom:2px solid var(--ink)}
+table.spec tr.price td small{display:block;font-family:"Noto Sans KR",sans-serif;font-weight:400;font-size:.78rem;color:var(--grey)}
+.pick-col{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px;align-items:center}
+.pick-col span{font-size:.9rem;color:var(--grey);margin-right:4px}
+.pick-col button{border:1.5px solid var(--ink);background:transparent;padding:8px 16px;cursor:pointer;font-weight:500}
+.pick-col button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.spec-notes{margin:20px 0 0;padding:0;list-style:none;font-size:.92rem;color:#3a372f}
+.spec-notes li{padding:5px 0 5px 20px;position:relative;word-break:keep-all}
+.spec-notes li::before{content:"—";position:absolute;left:0;color:var(--red);font-weight:700}
+
+/* call sheet + calendar */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.call{width:100%;border-collapse:collapse;font-size:.95rem}
+.call td{border-bottom:1px dotted #a89f8f;padding:11px 6px;vertical-align:top}
+.call td.t{font-family:"IBM Plex Mono",monospace;font-weight:600;white-space:nowrap;width:86px;color:var(--red)}
+.call td small{display:block;color:var(--grey)}
+.cal-head{display:flex;gap:8px;margin-bottom:16px}
+.cal-head button{border:1.5px solid var(--ink);background:transparent;padding:8px 16px;cursor:pointer;font-weight:500}
+.cal-head button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.cal{width:100%;border-collapse:collapse;font-family:"IBM Plex Mono",monospace;font-size:.92rem}
+.cal th{font-size:.75rem;color:var(--grey);padding:6px 0;font-weight:400}
+.cal td{text-align:center;padding:9px 0;border:1px solid #ddd5c4;position:relative}
+.cal td.dim{color:#c4bca9;background:transparent}
+.cal td.full{color:#b3ab99;text-decoration:line-through}
+.cal td.open{background:#fff;font-weight:600}
+.cal td.open::after{content:"";display:block;width:6px;height:6px;border-radius:50%;background:var(--red);margin:3px auto 0}
+.cal td.talk{background:#f3ead2}
+.legend{display:flex;gap:18px;font-size:.85rem;color:var(--grey);margin-top:12px;flex-wrap:wrap}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+
+/* photographer */
+.photog{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:start}
+.photog figure{margin:0;background:#fff;padding:12px 12px 0;border:1px solid #d8d1c0;transform:rotate(-1.4deg)}
+.photog img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover}
+.photog figcaption{font-family:"IBM Plex Mono",monospace;font-size:.75rem;color:var(--grey);padding:10px 2px 12px}
+.photog .letter{font-family:"Noto Serif KR",serif;font-size:1.12rem;line-height:1.95;word-break:keep-all}
+.photog .letter p{margin:0 0 18px}
+.photog .sign{text-align:right;font-size:1.05rem}
+.career{border-top:1px solid var(--ink);margin-top:8px;font-size:.94rem}
+.career div{display:flex;gap:20px;padding:9px 0;border-bottom:1px dotted #a89f8f}
+.career b{font-family:"IBM Plex Mono",monospace;font-weight:600;white-space:nowrap}
+
+/* faq */
+.faq{border-top:2px solid var(--ink)}
+.faq details{border-bottom:1px solid #c9c2b2}
+.faq summary{cursor:pointer;padding:18px 4px;font-weight:700;font-size:1.02rem;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:"IBM Plex Mono",monospace;color:var(--red);font-size:1.3rem;flex:none}
+.faq details[open] summary::after{content:"−"}
+.faq .a{padding:0 4px 20px;color:#3a372f;max-width:760px;word-break:keep-all}
+
+/* booking */
+.book{background:var(--paper2);border-top:2px solid var(--ink)}
+.book-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px}
+.book-info p{word-break:keep-all;color:#33302a}
+.book-info .addr{border-top:1px solid var(--ink);margin-top:22px}
+.book-info .addr div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dotted #a89f8f;font-size:.94rem}
+.book-info .addr b{white-space:nowrap}
+form.sheet-form{background:#fff;border:1.5px solid var(--ink);padding:28px}
+form.sheet-form h3{font-family:"Noto Serif KR",serif;margin:0 0 4px;font-size:1.25rem}
+form.sheet-form .sub{font-size:.87rem;color:var(--grey);margin:0 0 20px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.88rem;font-weight:700;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;border:1px solid #b9b1a0;background:#fdfcf9;padding:11px 12px;font:inherit}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-out{display:none;margin-top:18px;border:1px dashed var(--red);padding:16px;font-size:.92rem;background:#fdf6f2;white-space:pre-line;word-break:keep-all}
+.form-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+
+footer{background:var(--film);color:#a49c8c;padding:40px 0 48px;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer .brand{color:#e9e4d8}
+
+/* lightbox */
+.lightbox{position:fixed;inset:0;background:rgba(10,10,9,.94);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+.lightbox.on{display:flex}
+.lightbox figure{margin:0;max-width:960px;width:100%}
+.lightbox img{width:100%;max-height:82vh;object-fit:contain;display:block}
+.lightbox figcaption{color:#b9b2a4;font-family:"IBM Plex Mono",monospace;font-size:.8rem;padding-top:12px;display:flex;justify-content:space-between;gap:12px}
+.lightbox button{position:absolute;top:16px;right:16px;background:transparent;border:1.5px solid #e9e4d8;color:#e9e4d8;padding:8px 18px;cursor:pointer}
+
+/* real-studio hero gallery */
+.kakao-btn{display:inline-flex;align-items:center;gap:7px;background:#fee500;color:#191919;border:2px solid #191919;padding:11px 20px;font-weight:700;text-decoration:none;cursor:pointer}
+.kakao-btn:hover{background:#f5dc00}
+.kakao-btn::before{content:"";width:16px;height:13px;background:#191919;border-radius:50% 50% 50% 2px;flex:none}
+.top-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.top-actions .tel{font-family:"IBM Plex Mono",monospace;font-weight:600;text-decoration:none}
+.top-actions .kakao-btn{padding:8px 16px}
+.hero-gallery{position:relative;border-bottom:2px solid var(--ink);background:var(--film)}
+.hg-grid{display:grid;grid-template-columns:2.1fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:3px;height:min(78vh,720px);min-height:520px}
+.hg-grid figure{margin:0;position:relative;overflow:hidden}
+.hg-grid img{width:100%;height:100%;object-fit:cover;display:block}
+.hg-main{grid-row:span 2}.hg-main img{object-position:68% center}.hg-main figcaption{bottom:auto;top:10px}
+.hg-wide{grid-column:span 2}
+.hg-grid figcaption{position:absolute;left:10px;bottom:10px;background:rgba(17,17,16,.72);color:#f5f2ec;font-size:.75rem;padding:4px 10px;font-family:"IBM Plex Mono",monospace}
+.hg-bw img{filter:grayscale(1) contrast(1.05)}
+.hg-panel{position:absolute;left:20px;bottom:20px;max-width:460px;background:rgba(245,242,236,.96);border:2px solid var(--ink);padding:26px 28px}
+.hg-panel .when{font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.1em;color:var(--red);font-weight:600;margin:0}
+.hg-panel h1{font-family:"Noto Serif KR",serif;font-weight:900;font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;margin:10px 0 12px;word-break:keep-all}
+.hg-panel p{margin:0 0 16px;color:#33302a;word-break:keep-all;font-size:.96rem}
+.hg-cta{display:flex;gap:9px;flex-wrap:wrap}
+.quick-strip{border-bottom:2px solid var(--ink);background:#fff}
+.quick-strip .wrap{display:flex;flex-wrap:wrap;gap:0}
+.quick-strip div{flex:1 1 160px;padding:16px 18px;border-right:1px solid #ddd5c4}
+.quick-strip div:last-child{border-right:0}
+.quick-strip small{display:block;color:var(--grey);font-size:.78rem}
+.quick-strip b{font-size:1.02rem}
+.studio-tour{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.studio-tour figure{margin:0}
+.studio-tour img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.studio-tour figcaption{padding:10px 2px 0;font-size:.92rem}
+.studio-tour figcaption b{display:block;font-family:"Noto Serif KR",serif;font-size:1.02rem}
+.studio-tour figcaption span{color:var(--grey);font-size:.88rem;word-break:keep-all}
+table.options{width:100%;border-collapse:collapse;margin-top:34px;font-size:.95rem}
+table.options caption{text-align:left;font-family:"Noto Serif KR",serif;font-weight:900;font-size:1.2rem;padding-bottom:12px}
+table.options th,table.options td{border-bottom:1px solid #c9c2b2;padding:11px 14px;text-align:left;vertical-align:top}
+table.options thead th{border-bottom:2px solid var(--ink);font-size:.85rem;color:var(--grey);font-weight:500}
+table.options td.price-cell{font-family:"IBM Plex Mono",monospace;font-weight:600;white-space:nowrap;text-align:right}
+table.options td:last-child{color:var(--grey);font-size:.9rem}
+.cal-cta{margin-top:18px;border:1.5px solid var(--ink);background:#fff;padding:18px}
+.cal-cta p{margin:0 0 14px;word-break:keep-all;font-size:.95rem}
+.sns-note{margin-top:26px;border-top:1px solid var(--ink);padding-top:18px;font-size:.94rem;word-break:keep-all}
+.sns-note .tags{font-family:"IBM Plex Mono",monospace;color:var(--red);font-weight:600}
+.mobile-bar{display:none}
+@media (max-width:860px){
+  .hg-grid{grid-template-columns:1fr 1fr;grid-template-rows:1.6fr 1fr 1fr;height:auto;min-height:0}
+  .hg-main{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}
+  .hg-wide{grid-column:span 1}
+  .hg-grid figure:not(.hg-main){aspect-ratio:1/1}
+  .hg-panel{position:static;max-width:none;border:0;border-top:2px solid var(--ink)}
+  .studio-tour{grid-template-columns:1fr}
+  .quick-strip div{flex-basis:45%;border-bottom:1px solid #ddd5c4}
+  table.options td:last-child{display:none}
+  .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:2px solid var(--ink);padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  .mobile-bar a{flex:1;text-align:center;padding:14px 4px;font-weight:700;text-decoration:none;font-size:.95rem}
+  .mobile-bar a.k{background:#fee500;color:#191919}
+  .mobile-bar a.b{background:var(--ink);color:var(--paper)}
+  body{padding-bottom:calc(56px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr}
+  .hero-text{justify-self:stretch;max-width:none;padding:40px 20px 36px}
+  .hero-photo{padding:30px 16px 14px}
+  .two,.book-grid,.photog{grid-template-columns:1fr;gap:40px}
+  .photog figure{max-width:320px}
+  section{padding:48px 0}
+  .f-a,.f-b{grid-column:span 12}
+  .f-c,.f-d,.f-e{grid-column:span 6}
+  .f-e{grid-column:span 12}.f-e img{aspect-ratio:3/2}
+  .field-row{grid-template-columns:1fr}
+  form.sheet-form{padding:22px 18px}
+  table.spec{min-width:0;font-size:.82rem}
+  table.spec th,table.spec td{padding:10px 7px;word-break:keep-all}
+  table.spec tbody th{width:64px;white-space:normal}
+  table.spec thead th{font-size:.95rem}
+  table.spec tr.price td{font-size:.95rem}
+  .hero-photo img{min-height:300px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-note">포트폴리오 데모 페이지입니다 — ‘스튜디오 무렵’은 가상의 업체이며 가격·일정은 예시입니다.</div>
+
+<header class="topbar">
+  <div class="brand">스튜디오 무렵<small>STUDIO MURYUP · CHEONGDAM</small></div>
+  <nav>
+    <a href="#sheet">촬영 샘플</a>
+    <a href="#price">상품·가격</a>
+    <a href="#schedule">예약 일정</a>
+    <a href="#faq">자주 묻는 질문</a>
+    <a href="#book">상담 신청</a>
+  </nav>
+  <div class="top-actions">
+    <a class="tel" href="tel:020000000">02-000-0000</a>
+    <a class="kakao-btn" href="#book">카카오채널 상담</a>
+  </div>
+</header>
+
+<div class="hero-gallery">
+  <div class="hg-grid">
+    <figure class="hg-main">
+      <img src="img/01.webp" alt="우드톤 실내 창가 세트에서 촬영한 웨딩 사진 — 신랑 무릎에 기대앉은 신부">
+      <figcaption>우드톤 실내 · 창가 세트</figcaption>
+    </figure>
+    <figure>
+      <img src="img/02.jpg" alt="호리존 배경 앞에서 전신으로 촬영한 웨딩 사진">
+      <figcaption>호리존 컷</figcaption>
+    </figure>
+    <figure>
+      <img src="img/03.webp" alt="정원 야외에서 촬영한 웨딩 사진 — 부케를 든 신부와 신랑">
+      <figcaption>정원 야외</figcaption>
+    </figure>
+    <figure class="hg-wide hg-bw">
+      <img src="img/04.jpg" alt="흑백으로 촬영한 웨딩 사진 — 앉은 신랑과 선 신부">
+      <figcaption>흑백 컷</figcaption>
+    </figure>
+  </div>
+  <div class="hg-panel">
+    <p class="when">2027년 상반기 주말 예약 접수 중</p>
+    <h1>포즈를 가르치지 않습니다.<br>웃는 타이밍을 기다립니다.</h1>
+    <p>청담동 웨딩스튜디오 무렵입니다. 하루 두 팀만 촬영하고, 원본은 전량 드립니다. 과한 보정 없이 피부 톤 그대로 남기는 사진을 찍습니다.</p>
+    <div class="hg-cta">
+      <a class="kakao-btn" href="#book">카카오채널 상담</a>
+      <a class="btn ghost" href="#price">상품·가격 보기</a>
+      <a class="btn" href="tel:020000000">전화 02-000-0000</a>
+    </div>
+  </div>
+</div>
+
+<div class="quick-strip">
+  <div class="wrap">
+    <div><small>하루 촬영 팀 수</small><b>2팀만</b></div>
+    <div><small>원본 제공</small><b>전량 · 추가금 없음</b></div>
+    <div><small>기본 상품</small><b>165만원부터</b></div>
+    <div><small>촬영 시간 (기본)</small><b>3시간</b></div>
+    <div><small>위치</small><b>청담역 9번 출구 도보 6분</b></div>
+  </div>
+</div>
+
+<section class="sheet-sec" id="sheet">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">ROLL 01</span>
+      <h2>셀렉은 이렇게 합니다</h2>
+      <p>촬영 다음 날 받는 콘택트시트 예시입니다. 보정 전 원본 색감이며, 사진을 누르면 크게 볼 수 있습니다.</p>
+    </div>
+    <div class="sheet">
+      <figure class="frame f-a" data-cap="04 · 창가 세트 — 드레스 1벌째, 촬영 시작 20분">
+        <img src="img/01.webp" alt="창가 세트에서 촬영한 웨딩 사진">
+        <figcaption><span>04 · 창가 세트</span><span class="pick">✓ 셀렉</span></figcaption>
+      </figure>
+      <figure class="frame f-b" data-cap="09 · 그레이 배경 — 정면 컷, 청첩장용으로 많이 고르십니다">
+        <img src="img/05.jpg" alt="회색 배경 앞에서 촬영한 웨딩 사진">
+        <figcaption><span>09 · 그레이 배경</span><span></span></figcaption>
+      </figure>
+      <figure class="frame f-c" data-cap="15 · 다크 배경 — 조명 한 개로 찍은 컷">
+        <img src="img/04.jpg" alt="어두운 배경에서 촬영한 웨딩 사진">
+        <figcaption><span>15 · 다크 배경</span><span class="pick">✓ 셀렉</span></figcaption>
+      </figure>
+      <figure class="frame f-d" data-cap="21 · 스튜디오 전신 — 드레스 라인이 다 보이는 컷">
+        <img src="img/02.jpg" alt="스튜디오에서 전신으로 촬영한 웨딩 사진">
+        <figcaption><span>21 · 전신</span><span></span></figcaption>
+      </figure>
+      <figure class="frame f-e" data-cap="26 · 블루그레이 배경 — 앉아서 찍는 컷, 구두가 안 보여 편합니다">
+        <img src="img/06.jpg" alt="블루그레이 배경 앞에서 앉아 촬영한 웨딩 사진">
+        <figcaption><span>26 · 블루그레이</span><span></span></figcaption>
+      </figure>
+      <figure class="frame f-f" data-cap="31 · 바닥 컷 — 드레스 자락을 펼치는 마지막 순서">
+        <img src="img/07.jpg" alt="바닥에 앉아 드레스 자락을 펼치고 촬영한 웨딩 사진">
+        <figcaption><span>31 · 바닥 컷</span><span class="pick">✓ 셀렉</span></figcaption>
+      </figure>
+    </div>
+    <p class="sheet-note">✓ 표시는 실제 고객이 앨범용으로 고른 컷입니다. <b>저희는 셀렉을 대신 해드리지 않습니다.</b> 촬영 다음 날 원본 전체를 보내드리면, 두 분이 집에서 천천히 고르시는 방식입니다. 고르기 어려우면 스튜디오에 오셔서 같이 보셔도 됩니다.</p>
+  </div>
+</section>
+
+<section style="padding-bottom:0">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">STUDIO</span><h2>스튜디오 둘러보기</h2><p>상담 오시기 전에 공간부터 보세요.</p></div>
+    <div class="studio-tour">
+      <figure>
+        <img src="img/08.webp" alt="웨딩 촬영 현장 — 조명 장비와 모니터 앞에서 촬영 중인 신랑 신부">
+        <figcaption><b>촬영 현장</b><span>촬영 중 모니터로 바로 확인할 수 있어, 마음에 안 드는 컷은 그 자리에서 다시 찍습니다.</span></figcaption>
+      </figure>
+      <figure>
+        <img src="img/09.webp" alt="드레스룸 — 행거에 걸린 웨딩드레스와 턱시도, 피팅 거울">
+        <figcaption><b>드레스룸</b><span>촬영용 드레스와 턱시도를 스튜디오 안에서 고르고 입어 봅니다. 피팅은 촬영 1주일 전입니다.</span></figcaption>
+      </figure>
+      <figure>
+        <img src="img/10.webp" alt="펼쳐진 웨딩 앨범과 액자">
+        <figcaption><b>앨범·액자</b><span>기본 상품 앨범은 12×12인치 20페이지, 액자는 20×24인치 1개가 포함됩니다.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="price">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">ROLL 02</span>
+      <h2>상품 구성표</h2>
+      <p>상담 전에 가격을 다 적어 두었습니다. 추가 비용은 헬퍼 비용과 아래 옵션표까지 모두 공개합니다.</p>
+    </div>
+    <div class="pick-col" role="group" aria-label="상품 강조 선택">
+      <span>궁금한 상품을 눌러 보세요</span>
+      <button type="button" data-col="1" aria-pressed="false">가볍게</button>
+      <button type="button" data-col="2" aria-pressed="true">기본</button>
+      <button type="button" data-col="3" aria-pressed="false">본식까지</button>
+    </div>
+    <div class="table-scroll">
+    <table class="spec" id="specTable">
+      <thead>
+        <tr><th scope="col">구성</th>
+        <th scope="col">가볍게<small>청첩장 사진만 필요할 때</small></th>
+        <th scope="col">기본<small>가장 많이 하시는 구성</small></th>
+        <th scope="col">본식까지<small>스튜디오 + 본식 당일</small></th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">촬영 시간</th><td>1시간 30분</td><td>3시간</td><td>3시간 + 본식 5시간</td></tr>
+        <tr><th scope="row">드레스 / 턱시도</th><td>2벌 / 1벌</td><td>3벌 / 2벌</td><td>3벌 / 2벌 + 본식 드레스 별도</td></tr>
+        <tr><th scope="row">배경 세트</th><td>2곳</td><td>4곳 (창가·그레이·다크·바닥) + 야외 1곳</td><td>4곳 + 야외 1곳 + 본식</td></tr>
+        <tr><th scope="row">원본 파일</th><td>전량 제공</td><td>전량 제공</td><td>전량 제공 (본식 포함)</td></tr>
+        <tr><th scope="row">보정본</th><td>10장</td><td>20장</td><td>20장 + 본식 40장</td></tr>
+        <tr><th scope="row">앨범</th><td>없음</td><td>12×12인치, 20페이지</td><td>12×12인치, 30페이지</td></tr>
+        <tr><th scope="row">액자</th><td>없음</td><td>20×24인치 1개</td><td>20×24인치 1개 + 양가용 2개</td></tr>
+        <tr><th scope="row">헤어·메이크업</th><td>별도 (제휴샵 안내)</td><td>신부·신랑 포함</td><td>신부·신랑 포함 (본식 포함)</td></tr>
+        <tr><th scope="row">헬퍼 비용</th><td>별도 15만원</td><td>별도 20만원</td><td>별도 20만원 (본식 헬퍼 별도)</td></tr>
+        <tr class="price"><th scope="row">가격</th>
+          <td>89만원<small>예약금 20만원</small></td>
+          <td>165만원<small>예약금 30만원</small></td>
+          <td>240만원<small>예약금 50만원</small></td></tr>
+      </tbody>
+    </table>
+    </div>
+    <ul class="spec-notes">
+      <li>원본 추가금, 드레스 업그레이드 강요, 액자 추가 권유는 하지 않습니다. 아래 옵션표에 없는 돈은 받지 않습니다.</li>
+      <li>헬퍼 비용은 상품 가격과 별도이며, 촬영 당일 헬퍼 실장님께 직접 드립니다.</li>
+      <li>부모님·반려동물 동반 촬영은 기본 상품부터 추가금 없이 가능합니다. (촬영 시간 안에서)</li>
+      <li>카드 결제와 현금영수증 모두 가능합니다. 잔금은 촬영 당일 결제입니다.</li>
+    </ul>
+    <table class="options">
+      <caption>옵션 가격표</caption>
+      <thead><tr><th scope="col">옵션</th><th scope="col" style="text-align:right">가격</th><th scope="col">안내</th></tr></thead>
+      <tbody>
+        <tr><td>추가 보정 1컷</td><td class="price-cell">3만원</td><td>셀렉 후 천천히 결정하셔도 됩니다</td></tr>
+        <tr><td>앨범 페이지 추가 (1페이지)</td><td class="price-cell">4만원</td><td>기본·본식 상품 앨범 기준</td></tr>
+        <tr><td>헬퍼 비용</td><td class="price-cell">15만~20만원</td><td>촬영 시간 기준, 당일 직접 결제</td></tr>
+        <tr><td>원본 긴급 제공 (촬영 당일)</td><td class="price-cell">5만원</td><td>기본 제공은 촬영 다음 날, 추가금 없음</td></tr>
+        <tr><td>야외 촬영 추가</td><td class="price-cell">20만원</td><td>스튜디오에서 차로 20분 이내 1곳은 기본 상품에 포함, 그 외 지역 기준</td></tr>
+        <tr><td>드레스 1벌 추가</td><td class="price-cell">20만원</td><td>촬영 시간 30분 연장 포함</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="schedule" style="padding-top:0">
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <div class="sec-head"><span class="no">ROLL 03</span><h2>촬영 당일 일정표</h2></div>
+        <table class="call">
+          <tr><td class="t">10:00</td><td>메이크업 시작<small>스튜디오 내 메이크업실에서 진행합니다. 맨얼굴로 오세요.</small></td></tr>
+          <tr><td class="t">11:30</td><td>드레스 피팅 확인<small>1주일 전 피팅한 드레스를 다시 입어 봅니다.</small></td></tr>
+          <tr><td class="t">12:00</td><td>촬영 시작 — 창가 세트<small>자연광이 가장 좋은 시간에 창가부터 찍습니다.</small></td></tr>
+          <tr><td class="t">13:30</td><td>쉬는 시간, 간식<small>김밥과 음료를 준비해 둡니다. 드레스 입고 드실 수 있게 잘라 드립니다.</small></td></tr>
+          <tr><td class="t">14:00</td><td>배경 세트 촬영<small>그레이·다크·바닥 컷 순서로 진행합니다.</small></td></tr>
+          <tr><td class="t">15:00</td><td>촬영 종료, 원본 확인<small>그날 찍은 사진을 모니터로 함께 봅니다.</small></td></tr>
+          <tr><td class="t">익일</td><td>원본 전체 다운로드 링크 발송<small>셀렉은 집에서 천천히 하세요. 기한은 예식 6주 전까지입니다.</small></td></tr>
+        </table>
+      </div>
+      <div>
+        <div class="sec-head"><span class="no">ROLL 04</span><h2>예약 가능 일정</h2></div>
+        <div class="cal-head" role="group" aria-label="월 선택">
+          <button type="button" data-month="jan" aria-pressed="true">2027년 1월</button>
+          <button type="button" data-month="feb" aria-pressed="false">2027년 2월</button>
+        </div>
+        <div id="calBox"></div>
+        <div class="legend">
+          <span><i style="background:var(--red)"></i>예약 가능 (주말)</span>
+          <span><i style="background:#e3d3a8"></i>상담 중</span>
+          <span><s>취소선</s> 마감</span>
+        </div>
+        <p style="font-size:.92rem;color:var(--grey);word-break:keep-all">평일은 대부분 가능합니다. 주말은 하루 두 팀이라 표시된 날짜만 남아 있습니다. 예식일이 정해지지 않았어도 상담은 가능합니다.</p>
+        <div class="cal-cta">
+          <p>정확한 일정은 카카오채널 상담으로 확정됩니다. 원하시는 날짜와 예식일을 보내 주시면 가능 여부를 바로 확인해 드립니다.</p>
+          <a class="kakao-btn" href="#book">카카오채널 상담하기</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">ROLL 05</span><h2>찍는 사람</h2></div>
+    <div class="photog">
+      <figure>
+        <img src="img/11.webp" alt="스튜디오에서 촬영한 웨딩 사진 클로즈업">
+        <figcaption>제가 찍은 사진 중, 두 분이 가장 오래 보신 컷</figcaption>
+      </figure>
+      <div>
+        <div class="letter">
+          <p>안녕하세요, 사진가 한무렵입니다. 대형 스튜디오에서 7년을 일하다가, 하루에 여섯 팀씩 찍어내는 방식이 싫어서 나왔습니다. 그때는 신부님 이름을 외울 새도 없었습니다.</p>
+          <p>지금은 상담부터 촬영, 보정까지 제가 직접 합니다. 그래서 하루 두 팀이 한계입니다. 대신 두 분이 어떤 사진을 싫어하시는지, 어느 쪽 얼굴을 더 좋아하시는지까지 기억하고 찍습니다.</p>
+          <p>사진이 어색할까 봐 걱정되시면, 상담 때 그냥 오셔서 차 한잔 하고 가세요. 계약 이야기는 그다음입니다.</p>
+          <p class="sign">— 한무렵 드림</p>
+        </div>
+        <div class="career">
+          <div><b>2014–2021</b><span>청담 대형 웨딩스튜디오 수석 포토그래퍼</span></div>
+          <div><b>2021</b><span>스튜디오 무렵 개업, 하루 두 팀 원칙 시작</span></div>
+          <div><b>누적</b><span>촬영 1,400여 팀 (2026년 11월 기준)</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">ROLL 06</span><h2>자주 묻는 질문</h2><p>상담 때 실제로 가장 많이 듣는 질문들입니다.</p></div>
+    <div class="faq">
+      <details><summary>원본 사진을 전부 받을 수 있나요?</summary><p class="a">네. 촬영한 원본 전체를 촬영 다음 날 다운로드 링크로 드립니다. 원본 추가금은 없습니다. 다만 눈을 감았거나 흔들린 컷은 정리하고 보내드립니다.</p></details>
+      <details><summary>촬영은 몇 시간 걸리나요?</summary><p class="a">기본 상품 기준 메이크업 시작부터 촬영 종료까지 약 5시간, 실제 촬영은 3시간입니다. 중간에 쉬는 시간과 간식 시간이 포함되어 있습니다.</p></details>
+      <details><summary>드레스와 턱시도는 포함인가요?</summary><p class="a">기본 상품에 드레스 3벌과 턱시도 2벌이 포함됩니다. 피팅은 촬영 1주일 전에 하며, 그때 입어 보고 마음에 안 들면 다른 드레스로 바꿀 수 있습니다.</p></details>
+      <details><summary>예약은 언제까지 해야 하나요?</summary><p class="a">하루 두 팀만 촬영해 주말은 보통 2~3개월 전에 마감됩니다. 앨범 제작 기간을 생각하면 예식일 기준 3개월 전 촬영을 권합니다.</p></details>
+      <details><summary>앨범은 언제 받나요?</summary><p class="a">보정본 확정 후 제작에 4주가 걸립니다. 예식 6주 전까지 셀렉을 마쳐 주시면 예식 전에 받으실 수 있습니다.</p></details>
+      <details><summary>야외 촬영도 가능한가요?</summary><p class="a">스튜디오에서 차로 20분 이내 장소 한 곳까지 추가금 없이 이동합니다. 그 외 지역은 거리 기준으로 상담 때 안내해 드립니다.</p></details>
+      <details><summary>날짜 변경이 가능한가요?</summary><p class="a">촬영 14일 전까지 1회 무료로 변경할 수 있습니다. 그 이후에는 예약금으로 일정 변경 수수료를 대신하며, 추가 금액은 없습니다.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">ROLL 07</span><h2>상담 신청</h2><p>아래 양식을 채우면 보낼 내용이 정리됩니다.</p></div>
+    <div class="book-grid">
+      <div class="book-info">
+        <p>상담은 30분 정도 걸립니다. 예식일과 대략의 예산만 정해 오시면, 상품을 강요하지 않고 두 분 일정에 맞는 구성만 말씀드립니다.</p>
+        <p>급하시면 전화가 빠릅니다. 촬영 중에는 전화를 못 받으니, 부재중이면 촬영이 끝나는 대로 다시 걸어드립니다.</p>
+        <div class="addr">
+          <div><b>주소</b><span>서울 강남구 청담동 도산대로 000, 지하 1층</span></div>
+          <div><b>전화</b><span class="mono">02-000-0000</span></div>
+          <div><b>상담 시간</b><span>매일 10:00–19:00 (촬영 중 제외)</span></div>
+          <div><b>주차</b><span>건물 뒤 2대 가능, 만차 시 인근 공영주차장 안내</span></div>
+        </div>
+        <div class="sns-note">
+          <p>촬영하신 사진은 인스타그램에 <span class="tags">#스튜디오무렵 #청담웨딩촬영</span> 해시태그로 올려 주세요. 실제 촬영 컷을 모아 두는 곳이라, 상담 전에 보시면 분위기를 가늠하기 좋습니다.</p>
+          <p>촬영 후기를 블로그나 웨딩 카페에 남겨 주시면 보정본 2컷을 추가로 드립니다. 후기 할인은 촬영 후 셀렉하실 때 말씀해 주세요.</p>
+        </div>
+      </div>
+      <form class="sheet-form" id="bookForm">
+        <h3>촬영 상담 신청서</h3>
+        <p class="sub">입력한 내용은 이 페이지 안에서만 정리됩니다. 복사해서 문자나 카카오톡으로 보내 주세요.</p>
+        <div class="field-row">
+          <div class="field"><label for="fName">이름</label><input id="fName" type="text" placeholder="예: 김서연" autocomplete="name"></div>
+          <div class="field"><label for="fPhone">연락처</label><input id="fPhone" type="tel" placeholder="010-0000-0000" autocomplete="tel"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="fWedding">예식일 (미정이면 비워 두세요)</label><input id="fWedding" type="date"></div>
+          <div class="field"><label for="fPlan">관심 상품</label>
+            <select id="fPlan">
+              <option>기본 (165만원)</option>
+              <option>가볍게 (89만원)</option>
+              <option>본식까지 (240만원)</option>
+              <option>아직 모르겠어요</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="fMemo">궁금한 점</label><textarea id="fMemo" rows="3" placeholder="예: 3월 예식인데 1월 주말 촬영 가능한가요?"></textarea></div>
+        <div class="form-actions">
+          <button type="submit" class="btn">신청 내용 정리하기</button>
+          <button type="button" class="btn ghost" id="copyBtn" hidden>복사하기</button>
+        </div>
+        <div class="form-out" id="formOut" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="brand">스튜디오 무렵</div>
+      <p>서울 강남구 청담동 도산대로 000, 지하 1층 · 02-000-0000</p>
+    </div>
+    <p>이 페이지는 홈페이지 제작 포트폴리오용 데모입니다.<br>업체·가격·일정은 모두 가상의 예시입니다.</p>
+  </div>
+</footer>
+
+<nav class="mobile-bar" aria-label="빠른 상담">
+  <a href="tel:020000000">전화하기</a>
+  <a class="k" href="#book">카카오채널 상담</a>
+  <a class="b" href="#price">상품·가격</a>
+</nav>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="사진 크게 보기">
+  <button type="button" id="lbClose">닫기 ✕</button>
+  <figure><img id="lbImg" alt=""><figcaption><span id="lbCap"></span><span>스튜디오 무렵</span></figcaption></figure>
+</div>
+
+<script>
+// 상품 열 강조
+var specTable = document.getElementById('specTable');
+function highlightCol(col){
+  var rows = specTable.querySelectorAll('tr');
+  rows.forEach(function(tr){
+    Array.prototype.forEach.call(tr.children, function(cell, i){
+      cell.classList.toggle('hl', i === col);
+    });
+  });
+}
+document.querySelectorAll('.pick-col button').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    document.querySelectorAll('.pick-col button').forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+    btn.setAttribute('aria-pressed','true');
+    highlightCol(parseInt(btn.dataset.col, 10));
+  });
+});
+highlightCol(2);
+
+// 예약 달력 (2027년 1·2월, 주말 상태는 예시)
+var calData = {
+  jan: { year:2027, month:1, startDow:5, days:31, full:[2,3,9,16,17,23,30], talk:[10,24], open:[31] },
+  feb: { year:2027, month:2, startDow:1, days:28, full:[6,7,13,20,21], talk:[14], open:[27,28] }
+};
+function renderCal(key){
+  var d = calData[key];
+  var html = '<table class="cal"><thead><tr><th>일</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th></tr></thead><tbody><tr>';
+  for (var i=0;i<d.startDow;i++) html += '<td class="dim"></td>';
+  var dow = d.startDow;
+  for (var day=1; day<=d.days; day++){
+    var cls = '';
+    if (d.full.indexOf(day)>-1) cls='full';
+    else if (d.talk.indexOf(day)>-1) cls='talk';
+    else if (d.open.indexOf(day)>-1) cls='open';
+    else if (dow===0||dow===6) cls='full';
+    html += '<td class="'+cls+'">'+day+'</td>';
+    dow++;
+    if (dow===7 && day<d.days){ html += '</tr><tr>'; dow=0; }
+  }
+  while (dow>0 && dow<7){ html += '<td class="dim"></td>'; dow++; }
+  html += '</tr></tbody></table>';
+  document.getElementById('calBox').innerHTML = html;
+}
+document.querySelectorAll('.cal-head button').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    document.querySelectorAll('.cal-head button').forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+    btn.setAttribute('aria-pressed','true');
+    renderCal(btn.dataset.month);
+  });
+});
+renderCal('jan');
+
+// 라이트박스
+var lb = document.getElementById('lightbox');
+document.querySelectorAll('.frame').forEach(function(fig){
+  fig.addEventListener('click', function(){
+    var img = fig.querySelector('img');
+    document.getElementById('lbImg').src = img.src;
+    document.getElementById('lbImg').alt = img.alt;
+    document.getElementById('lbCap').textContent = fig.dataset.cap || '';
+    lb.classList.add('on');
+  });
+});
+document.getElementById('lbClose').addEventListener('click', function(){ lb.classList.remove('on'); });
+lb.addEventListener('click', function(e){ if (e.target === lb) lb.classList.remove('on'); });
+document.addEventListener('keydown', function(e){ if (e.key === 'Escape') lb.classList.remove('on'); });
+
+// 상담 신청 정리
+var formOut = document.getElementById('formOut');
+var copyBtn = document.getElementById('copyBtn');
+document.getElementById('bookForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var name = document.getElementById('fName').value.trim() || '(이름 미입력)';
+  var phone = document.getElementById('fPhone').value.trim() || '(연락처 미입력)';
+  var wedding = document.getElementById('fWedding').value || '미정';
+  var plan = document.getElementById('fPlan').value;
+  var memo = document.getElementById('fMemo').value.trim();
+  var text = '[스튜디오 무렵 상담 신청]\n이름: ' + name + '\n연락처: ' + phone + '\n예식일: ' + wedding + '\n관심 상품: ' + plan + (memo ? '\n궁금한 점: ' + memo : '');
+  formOut.textContent = text;
+  formOut.style.display = 'block';
+  copyBtn.hidden = false;
+});
+copyBtn.addEventListener('click', function(){
+  var text = formOut.textContent;
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(function(){ copyBtn.textContent = '복사됐습니다'; });
+  } else {
+    copyBtn.textContent = '위 내용을 길게 눌러 복사해 주세요';
+  }
+});
+</script>
+</body>
+</html>

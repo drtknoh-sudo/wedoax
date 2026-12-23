@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, follow">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="성수동 카페 온결 — 화요일과 금요일에 직접 볶은 원두로 내리는 커피와 매일 아침 굽는 디저트. 영업시간, 메뉴, 위치, 단체·대관 문의 안내.">
+<link rel="icon" href="data:,">
+<title>카페 온결 | 성수동 로스터리 카페</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;900&family=Nanum+Pen+Script&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"카페 온결","description":"성수동 로스터리 카페. 직접 볶은 원두 커피와 매일 굽는 디저트.","servesCuisine":["커피","디저트"],"priceRange":"₩₩","telephone":"+82-2-000-0000","address":{"@type":"PostalAddress","streetAddress":"서울숲길 00, 1층","addressLocality":"성동구","addressRegion":"서울특별시","postalCode":"04769","addressCountry":"KR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"10:00","closes":"21:00"}],"acceptsReservations":"True"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"카페 온결은 어디에 있나요?","acceptedAnswer":{"@type":"Answer","text":"서울 성동구 서울숲길 00, 1층에 있습니다. 서울숲역 5번 출구에서 도보 4분 거리입니다."}},
+{"@type":"Question","name":"영업시간은 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"평일은 오전 8시부터 오후 9시까지, 주말은 오전 10시부터 오후 9시까지 영업합니다. 라스트 오더는 오후 8시 30분입니다."}},
+{"@type":"Question","name":"노트북 작업이 가능한가요?","acceptedAnswer":{"@type":"Answer","text":"창가 바 좌석과 2인 테이블에 콘센트가 있으며, 와이파이를 무료로 제공합니다. 주말 오후에는 좌석 이용을 2시간으로 안내하고 있습니다."}},
+{"@type":"Question","name":"단체 예약이나 공간 대관이 가능한가요?","acceptedAnswer":{"@type":"Answer","text":"8인 이상 단체 예약과 평일 저녁 공간 대관이 가능합니다. 전화 또는 문의 폼으로 날짜와 인원을 알려주세요."}},
+{"@type":"Question","name":"원두 구매도 가능한가요?","acceptedAnswer":{"@type":"Answer","text":"매장에서 로스팅한 원두를 200g 단위로 판매합니다. 홀빈과 분쇄 중 선택할 수 있습니다."}}]}
+</script>
+<style>
+:root{--paper:#f4f1ea;--sheet:#fdfcf8;--ink:#211c17;--ink-soft:#4c443b;--muted:#7a7061;--stamp:#a93428;--line:#d8d0bf;--bar:rgba(253,252,248,.94)}
+@media (prefers-color-scheme:dark){:root{--paper:#1b1713;--sheet:#262019;--ink:#ece3d3;--ink-soft:#cfc3ae;--muted:#a2937c;--stamp:#e0705f;--line:#4a4034;--bar:rgba(30,25,20,.94)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,sans-serif;line-height:1.65;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}figure{margin:0}
+:focus-visible{outline:2px solid var(--stamp);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section[id],div[id]{scroll-margin-top:84px}
+h2.sec{font-family:"Noto Serif KR",serif;font-weight:900;font-size:clamp(28px,3.8vw,38px);line-height:1.3;margin:0 0 10px;letter-spacing:-.01em}
+.sec-sub{color:var(--ink-soft);margin:0 0 34px;font-size:16px;max-width:640px}
+.hand{font-family:"Nanum Pen Script",cursive;color:var(--stamp);font-size:23px}
+.topbar{position:sticky;top:0;z-index:50;background:var(--bar);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:34px;min-height:62px}
+.logo{font-family:"Noto Serif KR",serif;font-weight:900;font-size:23px;text-decoration:none;white-space:nowrap}
+.logo em{font-style:normal;color:var(--stamp)}
+.mainnav{display:flex;gap:26px}
+.mainnav a{text-decoration:none;font-weight:600;font-size:15.5px;padding:8px 0}
+.mainnav a:hover{color:var(--stamp)}
+.top-actions{margin-left:auto;display:flex;align-items:center;gap:8px}
+.top-actions a{text-decoration:none;font-size:14px;font-weight:700;padding:8px 13px;border:1px solid var(--line);border-radius:4px;background:var(--sheet);white-space:nowrap}
+.top-actions a.call{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.top-actions a:hover{border-color:var(--stamp);color:var(--stamp)}
+.top-actions a.call:hover{background:var(--stamp);color:#fff}
+.notice-strip{background:var(--ink);color:var(--paper);font-size:14px}
+.notice-strip .wrap{display:flex;gap:14px;align-items:baseline;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.notice-strip b{color:#f0b8ae;white-space:nowrap}
+.notice-strip span{opacity:.92}
+.notice-strip a{margin-left:auto;font-weight:700;text-underline-offset:3px;white-space:nowrap}
+.hero{padding:52px 0 0}
+.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:52px;align-items:stretch}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;padding:12px 0 28px}
+.hero-copy .where{font-weight:700;font-size:14.5px;color:var(--stamp);margin:0 0 14px}
+.hero-copy h1{font-family:"Noto Serif KR",serif;font-weight:900;font-size:clamp(40px,5.6vw,66px);line-height:1.18;letter-spacing:-.015em;margin:0 0 22px}
+.hero-copy h1 .u{background:linear-gradient(transparent 63%,color-mix(in srgb,var(--stamp) 24%,transparent) 63%);padding:0 2px}
+.hero-copy p{margin:0 0 10px;font-size:16.5px;color:var(--ink-soft);max-width:470px}
+.hero-copy p b{color:var(--ink)}
+.today-line{margin:22px 0 0;padding:13px 0;border-top:1px dashed var(--muted);border-bottom:1px dashed var(--muted);font-size:15px;font-weight:600;display:flex;flex-wrap:wrap;gap:6px 18px}
+.today-line b{color:var(--stamp)}
+.hero-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 26px;border-radius:4px;text-decoration:none;font-weight:800;font-size:15.5px;border:1.5px solid var(--ink);background:transparent;cursor:pointer;font-family:inherit;color:var(--ink)}
+.btn.fill{background:var(--ink);color:var(--paper)}
+.btn:hover{border-color:var(--stamp);color:var(--stamp)}
+.btn.fill:hover{background:var(--stamp);color:#fff}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;height:100%;min-height:480px;object-fit:cover}
+.hero-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 18px 12px;background:linear-gradient(transparent,rgba(20,15,10,.62));color:#f6efe2;font-size:13.5px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.info-row{margin-top:44px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr)}
+.info-cell{padding:18px 20px 16px;border-left:1px solid var(--line)}
+.info-cell:first-child{border-left:none;padding-left:2px}
+.info-cell small{display:block;color:var(--muted);font-weight:700;font-size:13px;margin-bottom:3px}
+.info-cell b{font-size:16px}
+.info-cell span{display:block;color:var(--ink-soft);font-size:14px}
+.best{padding:84px 0 10px}
+.best-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.best-card{background:var(--sheet);border:1px solid var(--line)}
+.best-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.best-body{padding:18px 20px 20px}
+.best-body .cat{font-size:13px;font-weight:800;color:var(--stamp);margin:0 0 4px}
+.best-body h3{margin:0 0 6px;font-size:19px}
+.best-body p{margin:0 0 14px;color:var(--ink-soft);font-size:14.5px}
+.best-price{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:1px dashed var(--line);padding-top:12px}
+.best-price b{font-family:"Noto Serif KR",serif;font-size:19px;white-space:nowrap}
+.best-price span{color:var(--muted);font-size:13px;text-align:right}
+.menu-sec{padding:84px 0 10px}
+.menu-sheet{background:var(--sheet);position:relative;border:1px solid var(--line);box-shadow:0 16px 38px rgba(33,28,23,.10);padding:clamp(28px,5vw,54px) clamp(20px,6vw,68px) clamp(28px,4vw,44px);max-width:940px;margin:0 auto}
+.menu-sheet::before{content:"";position:absolute;inset:9px;border:1px solid var(--line);pointer-events:none}
+.menu-title{text-align:center}
+.menu-title h2{font-family:"Noto Serif KR",serif;font-weight:900;font-size:clamp(30px,4.6vw,42px);letter-spacing:.34em;text-indent:.34em;margin:0;line-height:1.2}
+.menu-title p{margin:10px auto 0;color:var(--muted);font-size:14.5px;max-width:520px}
+.tabs{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:22px 0 28px}
+.tab{font:inherit;font-family:"Noto Serif KR",serif;font-weight:600;font-size:17px;background:none;border:none;color:var(--muted);cursor:pointer;padding:8px 16px;position:relative;min-height:44px}
+.tab+.tab::before{content:"·";position:absolute;left:-7px;color:var(--line)}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{color:var(--ink);font-weight:900}
+.tab[aria-selected="true"]::after{content:"";position:absolute;left:10px;right:10px;bottom:2px;height:7px;border-bottom:3px solid var(--stamp);border-radius:50%;transform:rotate(-1deg)}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 52px}
+.item{padding:11px 0 9px}
+.item-line{display:flex;align-items:baseline;gap:10px}
+.item h3{margin:0;font-size:16.5px;font-weight:700;white-space:nowrap}
+.item h3 .tag{color:var(--stamp);font-size:12.5px;font-weight:800;margin-left:5px}
+.item .leader{flex:1;border-bottom:2px dotted var(--line);transform:translateY(-4px);min-width:18px}
+.item .price{font-family:"Noto Serif KR",serif;font-weight:900;font-size:16.5px;white-space:nowrap}
+.item p{margin:1px 0 0;color:var(--muted);font-size:13.5px;line-height:1.5}
+.menu-options{margin-top:26px;padding:14px 16px;background:var(--paper);font-size:13.5px;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:5px 22px}
+.menu-options b{color:var(--ink)}
+.menu-foot{margin-top:20px;padding-top:16px;border-top:1px dashed var(--muted);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13.5px;color:var(--ink-soft)}
+.beans{padding:92px 0 10px}
+.beans-grid{display:grid;grid-template-columns:5fr 7fr;gap:52px;align-items:start}
+.beans-photo img{width:100%;aspect-ratio:4/4.6;object-fit:cover}
+.beans-photo figcaption{color:var(--muted);font-size:13.5px;margin-top:10px}
+.bean-list{border-top:2px solid var(--ink)}
+.bean-row{display:grid;grid-template-columns:44px 1fr auto;gap:6px 16px;align-items:baseline;padding:19px 2px;border-bottom:1px solid var(--line)}
+.bean-row .no{font-family:"Noto Serif KR",serif;font-weight:900;color:var(--stamp);font-size:16px}
+.bean-row h3{margin:0;font-size:17.5px}
+.bean-row h3 span{color:var(--muted);font-size:13.5px;font-weight:600;margin-left:8px}
+.bean-row p{grid-column:2;margin:2px 0 0;color:var(--ink-soft);font-size:14.5px}
+.bean-row .bp{font-family:"Noto Serif KR",serif;font-weight:900;font-size:17px;white-space:nowrap}
+.bean-row .bp small{display:block;text-align:right;color:var(--muted);font-weight:600;font-size:12.5px}
+.beans-note{margin-top:18px;color:var(--ink-soft);font-size:14.5px}
+.beans-note b{color:var(--ink)}
+.space{padding:92px 0 10px}
+.space-grid{display:grid;grid-template-columns:7fr 5fr;gap:26px}
+.space-main img{width:100%;height:100%;min-height:420px;object-fit:cover}
+.space-side{display:grid;gap:26px}
+.space-side img{width:100%;aspect-ratio:16/10.4;object-fit:cover}
+.space figure{position:relative}
+.space figcaption{position:absolute;left:14px;bottom:14px;background:var(--bar);color:var(--ink);padding:8px 14px;font-size:14px;font-weight:700;border:1px solid var(--line)}
+.space figcaption span{color:var(--stamp)}
+.seat-info{margin-top:26px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.seat-info div{padding:16px 18px;border-left:1px solid var(--line);font-size:14.5px;color:var(--ink-soft)}
+.seat-info div:first-child{border-left:none;padding-left:2px}
+.seat-info b{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
+.about{padding:92px 0 10px}
+.about-grid{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:start}
+.about-text p{margin:0 0 16px;font-size:16.5px;color:var(--ink-soft);max-width:580px}
+.about-text p b{color:var(--ink)}
+.about-text .sign{font-family:"Nanum Pen Script",cursive;font-size:26px;color:var(--ink);margin-top:22px}
+.about-photo img{width:100%;aspect-ratio:4/3.2;object-fit:cover}
+.about-photo figcaption{color:var(--muted);font-size:13.5px;margin-top:10px}
+.visit{padding:92px 0 10px}
+.visit-grid{display:grid;grid-template-columns:5fr 7fr;gap:52px;align-items:start}
+.visit-list{border-top:2px solid var(--ink)}
+.visit-list .row{display:flex;gap:16px;padding:14px 2px;border-bottom:1px solid var(--line);font-size:15.5px}
+.visit-list .k{font-weight:800;min-width:92px;flex:none}
+.visit-list .v{color:var(--ink-soft)}
+.visit-list .v b{color:var(--ink)}
+.visit-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.sketch{background:var(--sheet);border:1px solid var(--line);padding:18px 18px 12px;transform:rotate(.4deg)}
+.sketch svg{width:100%;height:auto;display:block}
+.sketch text{font-family:"Nanum Pen Script",cursive;fill:var(--ink)}
+.sketch .lbl{font-size:24px}.sketch .lbl-sm{font-size:20px;fill:var(--ink-soft)}.sketch .lbl-red{font-size:26px;fill:var(--stamp)}
+.sketch p{margin:8px 2px 4px;color:var(--muted);font-size:13.5px}
+.order{padding:92px 0 10px}
+.order-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.order-card{border-top:3px solid var(--ink);padding-top:20px;display:flex;flex-direction:column}
+.order-card h3{font-family:"Noto Serif KR",serif;font-weight:900;font-size:21px;margin:0 0 10px}
+.order-card p{margin:0 0 12px;color:var(--ink-soft);font-size:15px}
+.order-card ul{margin:0 0 20px;padding:0;list-style:none;font-size:14.5px;color:var(--ink-soft)}
+.order-card li{padding:6px 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:14px}
+.order-card li b{color:var(--ink);white-space:nowrap}
+.order-card .btn{margin-top:auto;align-self:flex-start}
+.faq-sec{padding:92px 0 10px}
+.faq{max-width:760px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-of-type{border-top:2px solid var(--ink)}
+.faq summary{cursor:pointer;list-style:none;display:flex;gap:14px;align-items:baseline;padding:19px 2px;font-weight:700;font-size:16.5px;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .q{font-family:"Noto Serif KR",serif;font-weight:900;color:var(--stamp);font-size:19px;flex:none}
+.faq summary .plus{margin-left:auto;color:var(--muted);font-weight:400;font-size:20px;flex:none}
+.faq details[open] summary .plus{transform:rotate(45deg)}
+.faq details p{margin:0 2px 20px 38px;color:var(--ink-soft);font-size:15.5px;max-width:620px}
+.closing{padding:88px 0 72px}
+.closing-row{display:flex;align-items:center;gap:44px;flex-wrap:wrap}
+.closing h2{font-family:"Noto Serif KR",serif;font-weight:900;font-size:clamp(28px,4.2vw,40px);line-height:1.3;margin:0 0 12px}
+.closing p{margin:0;color:var(--ink-soft);font-size:16px;max-width:500px}
+.stamp-btn{flex:none;width:158px;height:158px;border-radius:50%;border:3px solid var(--stamp);color:var(--stamp);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-align:center;text-decoration:none;transform:rotate(-7deg);position:relative;margin-left:auto;transition:transform .15s ease}
+.stamp-btn::after{content:"";position:absolute;inset:6px;border:1px solid var(--stamp);border-radius:50%}
+.stamp-btn:hover{transform:rotate(-7deg) scale(1.04)}
+.stamp-btn small{font-size:12px;font-weight:800;letter-spacing:.2em}
+.stamp-btn b{font-family:"Noto Serif KR",serif;font-size:21px}
+.stamp-btn span{font-size:14px;font-weight:800}
+@media (prefers-reduced-motion:reduce){.stamp-btn{transition:none}html{scroll-behavior:auto}}
+footer{border-top:2px dashed var(--muted);padding:38px 0 48px}
+.foot-grid{display:grid;grid-template-columns:5fr 4fr 3fr;gap:40px;font-size:13.5px;color:var(--ink-soft)}
+.foot-grid .shop b{font-family:"Noto Serif KR",serif;font-size:19px;color:var(--ink)}
+.foot-grid h4{margin:0 0 10px;font-size:13px;color:var(--muted)}
+.foot-grid p{margin:0 0 6px;line-height:1.7}
+.foot-grid .demo{color:var(--muted)}
+.mobile-bar{display:none}
+@media (max-width:920px){
+.mainnav{display:none}
+.hero-grid{grid-template-columns:1fr;gap:30px}
+.hero-photo img{min-height:0;aspect-ratio:4/3}
+.info-row{grid-template-columns:1fr 1fr}
+.info-cell{border-left:none;padding-left:2px;border-top:1px solid var(--line)}
+.info-cell:nth-child(-n+2){border-top:none}
+.best-grid,.order-grid{grid-template-columns:1fr}
+.beans-grid,.space-grid,.about-grid,.visit-grid{grid-template-columns:1fr;gap:34px}
+.beans-photo img{aspect-ratio:4/3}
+.space-main img{min-height:0;aspect-ratio:4/3}
+.seat-info{grid-template-columns:1fr 1fr}
+.seat-info div{border-left:none;padding-left:2px;border-top:1px solid var(--line)}
+.seat-info div:nth-child(-n+2){border-top:none}
+.foot-grid{grid-template-columns:1fr;gap:26px}
+}
+@media (max-width:640px){
+.wrap{padding:0 18px}
+.topbar-in{gap:14px;min-height:56px}
+.logo{font-size:20px}
+.top-actions a{padding:7px 10px;font-size:13px}
+.top-actions a.ig{display:none}
+.notice-strip{font-size:13px}
+.notice-strip a{margin-left:0}
+.hero{padding-top:34px}
+.hero-copy h1{font-size:clamp(36px,10.5vw,46px)}
+.hero-btns .btn{flex:1;padding:12px 10px}
+.menu-grid{grid-template-columns:1fr}
+.menu-sheet::before{inset:6px}
+.bean-row{grid-template-columns:34px 1fr auto}
+.closing-row{gap:32px}
+.stamp-btn{margin:0 auto;width:146px;height:146px}
+body{padding-bottom:calc(64px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.mobile-bar{display:grid;grid-template-columns:1fr 1fr 1.25fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--bar);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.mobile-bar a{min-height:58px;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:800;font-size:15px;border-left:1px solid var(--line)}
+.mobile-bar a:first-child{border-left:none}
+.mobile-bar a.cake{background:var(--stamp);color:#fff;border-left:none}
+}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap topbar-in">
+<a class="logo" href="#top">카페 <em>온결</em></a>
+<nav class="mainnav" aria-label="주요 메뉴">
+<a href="#menu">차림표</a><a href="#beans">오늘의 원두</a><a href="#space">공간</a><a href="#visit">오시는 길</a>
+</nav>
+<div class="top-actions">
+<a class="ig" href="https://www.instagram.com/ongyeol_cafe" target="_blank" rel="noopener">인스타그램</a>
+<a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EC%88%B2%EC%97%AD" target="_blank" rel="noopener">네이버 지도</a>
+<a class="call" href="tel:+8220000000">전화 02-000-0000</a>
+</div>
+</div></header>
+
+<div class="notice-strip"><div class="wrap">
+<b>공지 · 12월 23일</b>
+<span>12월 25일(금)은 오전 10시–오후 6시 단축 영업합니다. 크리스마스 홀케이크 예약은 12월 24일 오후 6시에 마감합니다.</span>
+<a href="#order">홀케이크 예약 안내</a>
+</div></div>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div class="hero-grid">
+<div class="hero-copy">
+<p class="where">서울숲역 5번 출구에서 걸어서 4분 · 성수동 로스터리 카페</p>
+<h1>화요일과 금요일,<br>가게에서 직접<br><span class="u">원두를 볶습니다.</span></h1>
+<p>평일 아침 8시에 문을 열고 밤 9시에 닫습니다. 디저트는 그날 아침에 구운 것만 팔고, 볶은 지 <b>일주일 지난 원두는 팔지 않습니다.</b></p>
+<div class="today-line"><span>오늘 <b>08:00–21:00</b> 영업</span><span>마지막 주문 20:30</span><span>오늘의 원두 <b>에티오피아 예가체프</b></span></div>
+<div class="hero-btns"><a class="btn fill" href="#menu">차림표 보기</a><a class="btn" href="#visit">오시는 길</a></div>
+</div>
+<figure class="hero-photo">
+<img src="img/01.webp" alt="큰 창과 나무 테이블, 카운터 뒤 로스터가 보이는 카페 온결 매장 내부">
+<figcaption><span><b>카페 온결</b> · 전체 28석</span><span>카운터 뒤가 로스팅하는 자리입니다</span></figcaption>
+</figure>
+</div>
+<div class="info-row" aria-label="영업 안내 요약">
+<div class="info-cell"><small>영업시간</small><b>평일 08:00–21:00</b><span>주말·공휴일 10:00–21:00</span></div>
+<div class="info-cell"><small>쉬는 날</small><b>매월 마지막 주 월요일</b><span>임시 휴무는 인스타그램 공지</span></div>
+<div class="info-cell"><small>찾아오는 길</small><b>서울숲역 5번 출구</b><span>서울숲길 따라 도보 4분</span></div>
+<div class="info-cell"><small>전화 · 예약</small><b>02-000-0000</b><span>단체·홀케이크·대관 문의</span></div>
+</div>
+</div></div>
+
+<section class="best"><div class="wrap">
+<h2 class="sec">많이 찾으시는 것</h2>
+<p class="sec-sub">처음 오셨다면 이 셋 중 하나부터 드셔 보세요. 가격은 매장 기준입니다.</p>
+<div class="best-grid">
+<article class="best-card">
+<img src="img/02.jpg" alt="하트 모양 라테아트가 그려진 온결 라테 한 잔">
+<div class="best-body"><p class="cat">시그니처 음료</p><h3>온결 라테</h3>
+<p>거품을 얇게 올려 우유의 단맛을 살렸습니다. 온결 블렌드와 싱글 오리진 중 고르실 수 있습니다.</p>
+<div class="best-price"><b>6,000원</b><span>디카페인 변경 무료</span></div></div>
+</article>
+<article class="best-card">
+<img src="img/03.webp" alt="겉면을 진하게 구운 바스크 치즈케이크 한 조각과 커피">
+<div class="best-body"><p class="cat">매일 아침 굽는 디저트</p><h3>바스크 치즈케이크</h3>
+<p>겉은 진하게, 속은 크리미하게 굽습니다. 다 팔리면 그날은 끝이라 저녁 방문이면 전화로 빼 달라고 하세요.</p>
+<div class="best-price"><b>6,500원</b><span>홀케이크 38,000원부터</span></div></div>
+</article>
+<article class="best-card">
+<img src="img/04.webp" alt="원두 봉투 옆에서 갓 볶은 원두를 그릇에 붓는 모습">
+<div class="best-body"><p class="cat">오늘의 원두</p><h3>에티오피아 예가체프</h3>
+<p>자스민과 복숭아 향이 나는 싱글 오리진입니다. 핸드드립으로 내려 드리고 원두 카드도 함께 드립니다.</p>
+<div class="best-price"><b>7,000원</b><span>원두 200g 16,000원</span></div></div>
+</article>
+</div>
+</div></section>
+
+<section class="menu-sec" id="menu"><div class="wrap">
+<div class="menu-sheet">
+<div class="menu-title"><h2>차림표</h2>
+<p>커피는 온결 블렌드와 싱글 오리진 중 고르실 수 있습니다. 디카페인으로 바꿔도 값은 같습니다.</p></div>
+<div class="tabs" role="tablist" aria-label="메뉴 분류">
+<button class="tab" role="tab" aria-selected="true" data-cat="coffee">커피</button>
+<button class="tab" role="tab" aria-selected="false" data-cat="noncoffee">커피 아닌 것</button>
+<button class="tab" role="tab" aria-selected="false" data-cat="dessert">디저트</button>
+</div>
+<div class="menu-grid" id="menuGrid"></div>
+<div class="menu-options" aria-label="옵션 가격"><span><b>옵션</b></span><span>샷 추가 +500원</span><span>오트밀크 변경 +500원</span><span>디카페인 변경 무료</span><span>사이즈 업 +1,000원</span><span>텀블러 할인 −500원</span></div>
+<div class="menu-foot"><span>원두 200g 14,000원부터 · 홀빈/분쇄 선택</span><span class="hand">오늘의 케이크는 카운터에서 물어봐 주세요!</span></div>
+</div>
+</div></section>
+
+<section class="beans" id="beans"><div class="wrap">
+<h2 class="sec">원두 구매</h2>
+<p class="sec-sub">화요일과 금요일 오후에 볶아 그 주 안에만 팝니다. 매장에서 바로 사 가실 수 있고, 홀빈과 분쇄 중 고르실 수 있습니다.</p>
+<div class="beans-grid">
+<figure class="beans-photo">
+<img src="img/04.webp" alt="카운터 위 원두 봉투 세 개와 갓 볶은 원두를 붓는 손">
+<figcaption>볶은 날짜를 봉투에 적어 드립니다. 일주일 지난 원두는 팔지 않습니다.</figcaption>
+</figure>
+<div>
+<div class="bean-list">
+<div class="bean-row"><span class="no">01</span><h3>온결 블렌드<span>하우스 블렌드</span></h3><span class="bp">14,000원<small>200g</small></span><p>고소한 견과와 초콜릿 맛. 라테와 아메리카노 모두 무난합니다.</p></div>
+<div class="bean-row"><span class="no">02</span><h3>에티오피아 예가체프<span>오늘의 원두</span></h3><span class="bp">16,000원<small>200g</small></span><p>자스민, 복숭아, 홍차 같은 향. 핸드드립으로 추천합니다.</p></div>
+<div class="bean-row"><span class="no">03</span><h3>콜롬비아 수프리모</h3><span class="bp">15,000원<small>200g</small></span><p>카라멜 단맛과 묵직한 바디감. 아이스 커피에 잘 어울립니다.</p></div>
+<div class="bean-row"><span class="no">04</span><h3>디카페인 콜롬비아</h3><span class="bp">15,000원<small>200g</small></span><p>저녁에도 마실 수 있는 디카페인. 매장 음료 변경은 무료입니다.</p></div>
+</div>
+<p class="beans-note">인근 가게와 사무실 <b>원두 납품</b>도 합니다. 샘플 원두를 먼저 보내 드리니 드셔 보시고 정하세요. 납품 문의는 <a href="tel:+8220000000"><b>02-000-0000</b></a>으로 전화 주세요.</p>
+</div>
+</div>
+</div></section>
+
+<section class="space" id="space"><div class="wrap">
+<h2 class="sec">공간</h2>
+<p class="sec-sub">전체 28석입니다. 주말 오후에는 기다리는 분들이 많아 좌석 이용을 두 시간으로 안내하고 있습니다.</p>
+<div class="space-grid">
+<figure class="space-main">
+<img src="img/05.webp" alt="큰 창을 따라 놓인 나무 바 테이블과 스툴, 노트북을 펼친 손님 뒷모습">
+<figcaption>콘센트 바 자리 <span>5석</span> · 노트북 작업 가능</figcaption>
+</figure>
+<div class="space-side">
+<figure><img src="img/06.webp" alt="나무 테이블과 카운터가 보이는 카페 온결 창가 쪽 좌석"><figcaption>창가 2인석 <span>4자리</span></figcaption></figure>
+<figure><img src="img/01.webp" alt="카운터와 로스터, 큰 테이블이 보이는 카페 온결 안쪽"><figcaption>가운데 큰 테이블 <span>6인석</span></figcaption></figure>
+</div>
+</div>
+<div class="seat-info">
+<div><b>전체 28석</b>창가 바 5석, 2인석 4자리, 큰 테이블 6인석</div>
+<div><b>콘센트 · 와이파이</b>바 자리와 2인 테이블마다 콘센트, 비밀번호는 카운터에</div>
+<div><b>테라스</b>반려동물과 함께 앉을 수 있습니다. 물그릇은 카운터에 말씀해 주세요</div>
+<div><b>주말 안내</b>주말 오후에는 좌석 이용 두 시간까지 안내합니다</div>
+</div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+<div class="about-grid">
+<div class="about-text">
+<h2 class="sec">볶는 날에는 골목까지<br>커피 냄새가 납니다</h2>
+<p>화요일과 금요일 오후, 카운터 뒤 작은 로스터로 원두를 볶습니다. 그 시간에 오시면 갓 볶은 원두 향을 맡으면서 커피를 드실 수 있어요. 조금 시끄러울 수 있으니 양해 부탁드립니다.</p>
+<p>케이크와 스콘은 매일 아침 7시에 굽기 시작합니다. 다 팔리면 그날은 끝입니다. 저녁에 오실 거면 전화로 하나 빼 달라고 하셔도 됩니다.</p>
+<p class="sign">— 온결 사장 드림</p>
+</div>
+<figure class="about-photo">
+<img src="img/06.webp" alt="에스프레소 머신과 나무 카운터가 보이는 카페 온결 매장 안쪽">
+<figcaption>오후 세 시쯤, 창가 자리가 제일 좋습니다.</figcaption>
+</figure>
+</div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+<h2 class="sec">오시는 길</h2>
+<p class="sec-sub">5번 출구로 나와 서울숲길 쪽으로 쭉 걸어오시면, 초록 간판이 보이는 골목 입구에 있습니다. 골목 안쪽으로 한 집만 들어가시면 됩니다.</p>
+<div class="visit-grid">
+<div>
+<div class="visit-list">
+<div class="row"><span class="k">주소</span><span class="v"><b>서울특별시 성동구 서울숲길 00, 1층</b></span></div>
+<div class="row"><span class="k">가까운 역</span><span class="v">서울숲역 <b>5번 출구</b>에서 도보 <b>4분</b></span></div>
+<div class="row"><span class="k">영업시간</span><span class="v">평일 08:00–21:00 · 주말·공휴일 10:00–21:00<br>마지막 주문 20:30</span></div>
+<div class="row"><span class="k">쉬는 날</span><span class="v">매월 마지막 주 월요일</span></div>
+<div class="row"><span class="k">주차</span><span class="v">가게 앞 주차 불가 · 인근 공영주차장 이용</span></div>
+<div class="row"><span class="k">전화</span><span class="v"><b>02-000-0000</b></span></div>
+</div>
+<div class="visit-btns">
+<a class="btn fill" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EC%88%B2%EC%97%AD" target="_blank" rel="noopener">네이버 지도에서 보기</a>
+<button class="btn" type="button" id="copyAddr">주소 복사</button>
+</div>
+</div>
+<div class="sketch">
+<svg viewBox="0 0 560 380" role="img" aria-label="손그림 약도: 서울숲역 5번 출구에서 서울숲길을 따라 걸어 골목 입구의 카페 온결까지 도보 4분">
+<defs><pattern id="hatch" width="9" height="9" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="9" stroke="var(--line)" stroke-width="1.6"/></pattern></defs>
+<path d="M28,42 q70,-26 138,-8 q58,14 52,58 q-6,48 -66,58 q-72,12 -112,-22 q-30,-26 -12,-86z" fill="url(#hatch)" stroke="var(--ink-soft)" stroke-width="2" stroke-linecap="round"/>
+<text class="lbl" x="66" y="86">서울숲</text><text class="lbl-sm" x="58" y="112">산책하고 오세요</text>
+<path d="M96,196 C210,182 330,190 540,168" fill="none" stroke="var(--ink-soft)" stroke-width="2"/>
+<path d="M96,224 C220,210 340,218 540,196" fill="none" stroke="var(--ink-soft)" stroke-width="2"/>
+<text class="lbl-sm" x="300" y="188">서울숲길</text>
+<path d="M392,206 C394,258 390,300 396,352" fill="none" stroke="var(--ink-soft)" stroke-width="2"/>
+<path d="M424,204 C426,256 422,298 428,352" fill="none" stroke="var(--ink-soft)" stroke-width="2"/>
+<text class="lbl-sm" x="436" y="292">골목</text>
+<rect x="52" y="246" width="150" height="56" rx="10" fill="none" stroke="var(--ink)" stroke-width="2.4"/>
+<text class="lbl" x="72" y="272">서울숲역</text><text class="lbl-sm" x="72" y="294">5번 출구</text>
+<path d="M150,246 C168,222 250,208 330,206 C372,205 398,208 408,224 C414,238 410,258 412,278" fill="none" stroke="var(--stamp)" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"/>
+<text class="lbl-red" x="196" y="240">걸어서 4분</text>
+<path d="M452,252 l34,34 M486,252 l-34,34" stroke="var(--stamp)" stroke-width="4.5" stroke-linecap="round"/>
+<text class="lbl-red" x="440" y="238">카페 온결</text><text class="lbl-sm" x="438" y="318">초록 간판, 1층</text>
+<rect x="470" y="66" width="62" height="62" fill="none" stroke="var(--ink-soft)" stroke-width="2" stroke-dasharray="6 5"/>
+<text class="lbl" x="486" y="106">P</text><text class="lbl-sm" x="452" y="150">공영주차장</text>
+<path d="M522,30 l0,-18 M514,22 l8,-12 l8,12" fill="none" stroke="var(--ink-soft)" stroke-width="2" stroke-linecap="round"/>
+<text class="lbl-sm" x="514" y="52">북</text>
+</svg>
+<p>사장님이 직접 그린 약도입니다. 정확한 길은 네이버 지도를 확인해 주세요.</p>
+</div>
+</div>
+</div></section>
+
+<section class="order" id="order"><div class="wrap">
+<h2 class="sec">예약 · 문의</h2>
+<p class="sec-sub">전화 한 통이면 됩니다. 영업시간 안에 전화 주시면 바로 받습니다. 못 받으면 커피 내리는 중이니 잠시 뒤에 다시 걸어 주세요.</p>
+<div class="order-grid">
+<article class="order-card"><h3>홀케이크 예약</h3>
+<p>바스크 치즈케이크와 초콜릿 무스 케이크를 통째로 주문하실 수 있습니다. 픽업 날짜와 시간을 정해 전화 주세요.</p>
+<ul><li><span>예약 마감</span><b>픽업 이틀 전</b></li><li><span>가격</span><b>38,000원부터</b></li><li><span>취소</span><b>픽업 전날까지 무료</b></li></ul>
+<a class="btn fill" href="tel:+8220000000">케이크 예약 전화</a></article>
+<article class="order-card"><h3>단체 예약</h3>
+<p>8인 이상이면 큰 테이블을 붙여 놓겠습니다. 날짜와 시간, 인원만 알려주세요. 주말은 자리가 빨리 차니 미리 전화 주세요.</p>
+<ul><li><span>인원</span><b>8인 이상</b></li><li><span>최대</span><b>28석</b></li><li><span>취소</span><b>당일 2시간 전까지</b></li></ul>
+<a class="btn" href="tel:+8220000000">단체 예약 전화</a></article>
+<article class="order-card"><h3>공간 대관</h3>
+<p>평일 저녁에는 촬영, 소모임, 클래스로 가게를 빌려 드립니다. 음료 포함 조건으로 안내하고, 로스터는 건드리지 않는 조건입니다.</p>
+<ul><li><span>가능 시간</span><b>평일 저녁</b></li><li><span>최대 인원</span><b>28명</b></li><li><span>문의</span><b>전화 상담</b></li></ul>
+<a class="btn" href="tel:+8220000000">대관 문의 전화</a></article>
+</div>
+</div></section>
+
+<section class="faq-sec" id="faq"><div class="wrap">
+<div class="faq">
+<h2 class="sec">자주 묻는 질문</h2>
+<p class="sec-sub">많이들 물어보시는 것을 모아 두었습니다.</p>
+<details><summary><span class="q">Q.</span>카페 온결은 어디에 있나요?<span class="plus" aria-hidden="true">+</span></summary><p>서울 성동구 서울숲길 00, 1층에 있습니다. 서울숲역 5번 출구에서 도보 4분 거리입니다.</p></details>
+<details><summary><span class="q">Q.</span>영업시간은 어떻게 되나요?<span class="plus" aria-hidden="true">+</span></summary><p>평일은 오전 8시부터 오후 9시까지, 주말은 오전 10시부터 오후 9시까지 영업합니다. 라스트 오더는 오후 8시 30분입니다.</p></details>
+<details><summary><span class="q">Q.</span>노트북 작업이 가능한가요?<span class="plus" aria-hidden="true">+</span></summary><p>창가 바 좌석과 2인 테이블에 콘센트가 있으며 와이파이를 무료로 제공합니다. 주말 오후에는 좌석 이용을 2시간으로 안내하고 있습니다.</p></details>
+<details><summary><span class="q">Q.</span>단체 예약이나 공간 대관이 가능한가요?<span class="plus" aria-hidden="true">+</span></summary><p>8인 이상 단체 예약과 평일 저녁 공간 대관이 가능합니다. 전화로 날짜와 인원을 알려주시면 안내해 드립니다.</p></details>
+<details><summary><span class="q">Q.</span>원두 구매도 가능한가요?<span class="plus" aria-hidden="true">+</span></summary><p>매장에서 로스팅한 원두를 200g 단위로 판매합니다. 홀빈과 분쇄 중 선택할 수 있고, 텀블러를 가져오시면 음료 500원이 할인됩니다.</p></details>
+</div>
+</div></section>
+
+<section class="closing"><div class="wrap">
+<div class="closing-row">
+<div><h2>오늘 볶은 원두가<br>아직 남아 있습니다</h2>
+<p>홀케이크 예약, 단체 예약, 대관 문의는 전화로 받습니다. 원두가 떨어지기 전에 오세요.</p></div>
+<a class="stamp-btn" href="tel:+8220000000" aria-label="카페 온결에 전화하기 02-000-0000"><small>전화 주문 · 예약</small><b>전화하기</b><span>02-000-0000</span></a>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="foot-grid">
+<div class="shop"><b>카페 온결</b>
+<p>서울특별시 성동구 서울숲길 00, 1층 · 02-000-0000<br>평일 08:00–21:00 · 주말 10:00–21:00 · 매월 마지막 주 월요일 휴무</p>
+<p><a href="https://www.instagram.com/ongyeol_cafe" target="_blank" rel="noopener">인스타그램</a> · <a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EC%88%B2%EC%97%AD" target="_blank" rel="noopener">네이버 지도</a></p></div>
+<div><h4>사업자 정보</h4>
+<p>상호 카페 온결 · 대표 ○○○<br>사업자등록번호 000-00-00000<br>통신판매업신고 제0000-서울성동-0000호<br>이메일 hello@ongyeol.example</p></div>
+<div><h4>예약 취소 규정</h4>
+<p>홀케이크는 픽업 전날까지, 단체 예약은 당일 2시간 전까지 무료로 취소하실 수 있습니다. 그 이후 취소는 재료비만 받습니다.</p>
+<p class="demo">포트폴리오 데모 페이지입니다. 업체명·주소·전화번호·사업자 정보는 가상 정보입니다.</p></div>
+</div>
+</div></footer>
+
+<nav class="mobile-bar" aria-label="빠른 연락">
+<a href="tel:+8220000000">전화하기</a>
+<a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EC%88%B2%EC%97%AD" target="_blank" rel="noopener">네이버 지도</a>
+<a class="cake" href="#order">케이크 예약</a>
+</nav>
+
+<script>
+var MENU={
+coffee:[["온결 라테","시그니처","거품을 얇게 올려 단맛을 살렸습니다","6,000원"],["아메리카노","","온결 블렌드 또는 싱글 오리진 선택","4,500원"],["플랫화이트","","진한 에스프레소에 고운 거품","5,500원"],["바닐라빈 라테","","바닐라 시럽은 가게에서 끓입니다","6,500원"],["핸드드립","","오늘의 싱글 오리진, 원두 카드 드립니다","7,000원"],["콜드브루","","18시간 저온 추출, 초콜릿 맛이 납니다","5,500원"]],
+noncoffee:[["말차 라테","인기","제주 말차와 우유","6,500원"],["수제 레몬에이드","","레몬청은 매일 담급니다","6,000원"],["얼그레이 밀크티","","24시간 냉침한 홍차 베이스","6,000원"],["딸기 라테","","생딸기 청과 우유, 딸기 철에만 팝니다","7,000원"],["캐모마일·페퍼민트","","카페인 없는 허브티","5,000원"],["핫초콜릿","","벨기에 초콜릿을 녹여 만듭니다","6,000원"]],
+dessert:[["바스크 치즈케이크","시그니처","겉은 진하게, 속은 크리미하게","6,500원"],["초콜릿 무스 케이크","","베리를 올린 진한 초콜릿 층","7,000원"],["레몬 타르트","","상큼한 레몬 커드와 머랭","6,000원"],["버터 스콘","","클로티드 크림과 딸기잼 곁들임","4,500원"],["휘낭시에 (2개)","","브라운 버터의 고소한 맛","4,000원"],["오늘의 케이크","","계절 과일로 매일 바뀝니다. 카운터에서 확인해 주세요","변동"]]
+};
+var grid=document.getElementById("menuGrid");
+function render(cat){grid.innerHTML=MENU[cat].map(function(m){return '<div class="item"><div class="item-line"><h3>'+m[0]+(m[1]?'<span class="tag">['+m[1]+']</span>':'')+'</h3><span class="leader" aria-hidden="true"></span><span class="price">'+m[3]+'</span></div><p>'+m[2]+'</p></div>';}).join("");}
+document.querySelectorAll(".tab").forEach(function(t){t.addEventListener("click",function(){document.querySelectorAll(".tab").forEach(function(x){x.setAttribute("aria-selected","false")});t.setAttribute("aria-selected","true");render(t.dataset.cat);});});
+render("coffee");
+var copyBtn=document.getElementById("copyAddr");
+copyBtn.addEventListener("click",function(){
+var addr="서울특별시 성동구 서울숲길 00, 1층 카페 온결";
+function done(){copyBtn.textContent="복사됐습니다";setTimeout(function(){copyBtn.textContent="주소 복사";},2000);}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(addr).then(done,function(){copyBtn.textContent=addr;});}
+else{var ta=document.createElement("textarea");ta.value=addr;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done();}catch(e){copyBtn.textContent=addr;}document.body.removeChild(ta);}
+});
+</script>
+</body>
+</html>

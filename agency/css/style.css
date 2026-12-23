@@ -248,6 +248,12 @@ html[data-lang="ko"] .st-title{font-family:var(--sans);font-weight:800;letter-sp
 .ar-list time{display:block;margin-top:14px;font-family:var(--display);font-size:12px;color:var(--muted)}
 .ar-note{max-width:1500px;margin:40px auto 0;font-size:12.5px;color:var(--muted)}
 
+/* ───── portfolio (업종별 샘플, All Work 그리드 재사용) ───── */
+.portfolio{padding-bottom:clamp(40px,6vh,80px)}
+.pf-lead{margin:0;max-width:620px;font-size:15px;line-height:1.75;color:var(--muted)}
+.aw-grid .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.aw-grid li:hover .art img{transform:scale(1.04)}
+
 /* ───── contact ───── */
 .contact{min-height:100vh;display:flex;flex-direction:column;overflow:hidden;background:#0b0d12;color:#f1f3f6}
 .contact-glyphs{position:absolute;inset:0;width:100%;height:100%}

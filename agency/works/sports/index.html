@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, follow">
+<meta name="color-scheme" content="light">
+<meta name="description" content="수영장·볼링장·헬스장·찜질방·사우나를 한 건물에 담은 종합레저스포츠센터 가상 데모 홈페이지. 실사풍 시설 이미지와 층별 안내, 회원권 요금, 프로그램 시간표, 운영시간과 셔틀버스 안내.">
+<link rel="icon" href="data:,">
+<title>웨이브타워 종합스포츠센터 — 수영·볼링·헬스·찜질방</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SportsActivityLocation",
+      "name": "웨이브타워 종합스포츠센터 (가상 데모)",
+      "description": "수영장, 볼링장, 헬스장, 찜질방, 사우나를 갖춘 종합레저스포츠센터 가상 데모",
+      "telephone": "02-1234-5678",
+      "openingHoursSpecification": [
+        {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"05:30","closes":"23:00"},
+        {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59","description":"찜질방 24시간 운영 (예시)"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type":"Question","name":"회원권 없이 일일 입장도 가능한가요?","acceptedAnswer":{"@type":"Answer","text":"네. 수영·헬스 일일 입장과 찜질방, 볼링 게임 단위 이용이 가능합니다. 요금은 페이지의 요금표(예시)를 참고해 주세요."}},
+        {"@type":"Question","name":"찜질방은 24시간 운영하나요?","acceptedAnswer":{"@type":"Answer","text":"찜질방과 사우나는 24시간 운영하며, 심야 시간대에는 할증 요금이 적용됩니다. (예시 안내)"}},
+        {"@type":"Question","name":"수영 강습은 어떻게 신청하나요?","acceptedAnswer":{"@type":"Answer","text":"프로그램 시간표에서 원하는 반을 확인한 뒤 전화 또는 카카오톡 상담으로 신청할 수 있습니다. (예시 안내)"}},
+        {"@type":"Question","name":"셔틀버스는 어디서 타나요?","acceptedAnswer":{"@type":"Answer","text":"센터 정문 앞 셔틀 정류장에서 A·B 노선이 운행합니다. 운행 시간은 셔틀버스 안내를 참고해 주세요. (예시 안내)"}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#10293c; --ink2:#3d5a6e; --muted:#6b8598;
+  --bg:#f4f8fb; --paper:#ffffff; --line:#dce8f0;
+  --swim:#0284c7; --swim-l:#38bdf8; --swim-bg:#e0f2fe;
+  --bowl:#7c3aed; --bowl-r:#e11d48; --bowl-bg:#ede9fe;
+  --gym:#ea580c; --gym-l:#fb923c; --gym-bg:#ffedd5;
+  --jjim:#b45309; --jjim-l:#f59e0b; --jjim-bg:#fef3c7;
+  --navy:#0b2233;
+  --shadow:0 18px 40px -18px rgba(11,34,51,.35);
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;font-family:"Pretendard Variable",Pretendard,-apple-system,"Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+h1,h2,h3{line-height:1.18;margin:0}
+p{margin:0}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+button{font:inherit;cursor:pointer;min-height:2.25rem}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.display{font-family:"Black Han Sans",sans-serif;font-weight:400;letter-spacing:.01em}
+
+/* demo bar + header */
+.demo-bar{background:var(--navy);color:#bcd6e8;font-size:.8rem;text-align:center;padding:7px 16px}
+.demo-bar b{color:#7dd3fc}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:18px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.05rem;white-space:nowrap}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(145deg,var(--swim-l),var(--swim) 55%,var(--bowl));display:grid;place-items:center;box-shadow:0 8px 16px -8px rgba(2,132,199,.8)}
+.logo small{display:block;font-size:.68rem;font-weight:600;color:var(--muted);letter-spacing:.14em}
+nav.main{display:flex;gap:4px;margin-left:auto}
+nav.main a{text-decoration:none;font-weight:600;font-size:.95rem;padding:9px 12px;border-radius:10px;color:var(--ink2)}
+nav.main a:hover{background:var(--swim-bg);color:var(--swim)}
+.header-cta{margin-left:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:.92rem;padding:10px 16px;border-radius:12px;white-space:nowrap}
+@media(max-width:900px){nav.main{display:none}.header-cta{margin-left:auto}}
+@media(max-width:560px){.header-in{gap:10px}.logo{font-size:.98rem}.logo small{letter-spacing:.08em}.header-cta{padding:9px 12px;font-size:.85rem}}
+
+
+/* hero — layered photo parallax: bg photo / giant type / foreground subject */
+.hero{position:relative;overflow:hidden;background:#06283d;color:#fff;min-height:min(94svh,900px);display:flex;flex-direction:column}
+.hero-layer{position:absolute;inset:-4%;pointer-events:none;will-change:transform}
+.hero-layer img{width:100%;height:100%;object-fit:cover;object-position:62% 56%}
+.hero-fg{z-index:3;-webkit-mask-image:radial-gradient(ellipse 44% 38% at 67% 71%,#000 52%,transparent 73%);mask-image:radial-gradient(ellipse 44% 38% at 67% 71%,#000 52%,transparent 73%)}
+/* hero scenes: pool <-> bowling (roll -> strike) */
+.hero-scene{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity 1s ease,visibility 0s linear 1s}
+.hero-scene.on{opacity:1;visibility:visible;transition:opacity 1s ease}
+.hero-shade-bowl{background:linear-gradient(90deg,rgba(26,7,52,.8) 0%,rgba(26,7,52,.42) 42%,rgba(26,7,52,0) 72%),linear-gradient(0deg,rgba(22,6,44,.84) 0%,rgba(22,6,44,0) 48%),linear-gradient(180deg,rgba(22,6,44,.4) 0%,rgba(22,6,44,0) 32%)}
+.bowl-layer img{position:absolute;inset:0}
+.bowl-layer img.frame-roll{object-position:64% 54%}
+.bowl-layer img.frame-strike{object-position:64% 54%;opacity:0;transition:opacity .45s ease}
+.scene-bowl.strike .bowl-layer img.frame-strike{opacity:1}
+.scene-bowl.on .bowl-bg img.frame-roll{animation:bowlPush 2.4s ease-out forwards;transform-origin:72% 40%}
+.scene-bowl.strike .bowl-bg img.frame-strike{animation:strikeShake .5s ease-out;transform-origin:72% 40%}
+@keyframes bowlPush{from{transform:scale(1.01)}to{transform:scale(1.1)}}
+@keyframes strikeShake{0%{transform:scale(1.1)}30%{transform:scale(1.115) translate(4px,-3px)}55%{transform:scale(1.11) translate(-3px,2px)}100%{transform:scale(1.1)}}
+.hero-fg-bowl{z-index:3;-webkit-mask-image:radial-gradient(ellipse 22% 20% at 78% 39%,#000 50%,transparent 74%);mask-image:radial-gradient(ellipse 22% 20% at 78% 39%,#000 50%,transparent 74%)}
+.giant-strike{top:10%;left:39%;font-size:clamp(4rem,9.5vw,9rem);color:rgba(255,255,255,.95);text-shadow:0 18px 54px rgba(76,29,149,.75)}
+@keyframes bowlPan{from{object-position:46% 50%}to{object-position:74% 50%}}
+.giant-strike .giant-pop{display:block}
+.scene-bowl.strike .giant-pop{animation:strikeType .55s cubic-bezier(.2,1.5,.3,1)}
+@keyframes strikeType{0%{transform:scale(.92) rotate(-1.5deg)}55%{transform:scale(1.06) rotate(.6deg)}100%{transform:scale(1) rotate(0)}}
+.scene-switch{position:absolute;z-index:5;top:18px;right:20px;display:flex;gap:6px;background:rgba(6,28,43,.5);border:1px solid rgba(255,255,255,.32);backdrop-filter:blur(10px);border-radius:999px;padding:5px}
+.scene-switch button{border:0;background:transparent;color:#dbeafe;font-weight:800;font-size:.88rem;border-radius:999px;padding:8px 16px;min-height:2.25rem;transition:background .25s,color .25s}
+.scene-switch button.on{background:#fff;color:var(--ink)}
+.scene-switch button .sw-dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:1px}
+.hero-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(4,32,48,.72) 0%,rgba(4,32,48,.38) 42%,rgba(4,32,48,0) 72%),linear-gradient(0deg,rgba(4,32,48,.78) 0%,rgba(4,32,48,0) 46%),linear-gradient(180deg,rgba(4,32,48,.34) 0%,rgba(4,32,48,0) 30%)}
+.hero-giant{position:absolute;z-index:2;left:50%;top:19%;transform:translateX(-50%);white-space:nowrap;font-family:"Black Han Sans",sans-serif;font-size:clamp(4.2rem,11.6vw,11rem);line-height:1;letter-spacing:.015em;color:rgba(255,255,255,.94);text-shadow:0 18px 50px rgba(3,25,40,.45);pointer-events:none;will-change:transform}
+.hero-giant .giant-ko{display:block;text-align:left;margin-left:.12em;font-size:.30em;letter-spacing:.34em;color:#7dd3fc;margin-top:.18em;text-shadow:0 8px 26px rgba(3,25,40,.6)}
+.hero-content{position:relative;z-index:4;width:100%;margin-top:auto;padding-top:270px}
+.hero-copy{max-width:640px}
+.open-now{display:inline-flex;align-items:center;gap:8px;background:rgba(6,40,61,.55);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(8px);border-radius:999px;padding:7px 15px 7px 11px;font-size:.86rem;font-weight:700;color:#e0f2fe}
+.dot-live{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.55);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero h1{font-size:clamp(2.4rem,5.6vw,4.1rem);margin:18px 0 0;text-shadow:0 10px 34px rgba(3,25,40,.55)}
+.hero h1 .hl-swim{color:#7dd3fc}.hero h1 .hl-bowl{color:#c4b5fd}
+.hero h1 .hl-gym{color:#fdba74}.hero h1 .hl-jjim{color:#fcd34d}
+.hero-sub{font-size:1.06rem;color:#dbeafe;max-width:32rem;margin-top:14px;text-shadow:0 4px 18px rgba(3,25,40,.6)}
+.hero-sub b{color:#fff}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;border-radius:14px;padding:14px 22px;font-size:1rem;border:0;transition:transform .15s}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--swim);color:#fff;box-shadow:0 14px 26px -12px rgba(2,132,199,.9)}
+.btn-kakao{background:#fee500;color:#3a1d1d;box-shadow:0 14px 26px -14px rgba(190,160,0,.9)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.5);backdrop-filter:blur(8px)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:20px;font-size:.92rem;color:#bfdbfe;font-weight:600}
+.floor-nav{position:relative;z-index:4;width:100%;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:34px;padding-bottom:56px}
+.floor-nav a{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;background:rgba(6,40,61,.52);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(10px);border-radius:16px;padding:13px 16px;transition:background .2s,transform .2s}
+.floor-nav a:hover{background:rgba(6,40,61,.78);transform:translateY(-3px)}
+.floor-nav .fn-badge{flex:none;font-family:"Black Han Sans",sans-serif;font-size:1.05rem;border-radius:10px;padding:5px 10px;color:#fff}
+.floor-nav b{display:block;font-size:.98rem;line-height:1.3}
+.floor-nav small{display:block;color:#bfdbfe;font-size:.8rem;font-weight:600}
+@media(max-width:900px){.floor-nav{grid-template-columns:repeat(2,1fr)}.hero-content{padding-top:280px}}
+@media(max-width:560px){
+  .hero{min-height:92svh}
+  .hero-layer img{object-position:70% 52%}
+  .hero-fg{-webkit-mask-image:radial-gradient(ellipse 58% 34% at 66% 66%,#000 50%,transparent 74%);mask-image:radial-gradient(ellipse 58% 34% at 66% 66%,#000 50%,transparent 74%)}
+  .hero-giant{top:12%;font-size:11.2vw}
+  .giant-strike{top:13%;left:50%;font-size:13.5vw}
+  .bowl-layer img.frame-roll,.bowl-layer img.frame-strike{object-position:74% 50%}
+  .scene-bowl.on .bowl-layer img{animation:bowlPan 2.4s ease-out forwards}
+  .scene-bowl.on .bowl-bg img.frame-roll{animation:bowlPush 2.4s ease-out forwards,bowlPan 2.4s ease-out forwards}
+  .hero-fg-bowl{-webkit-mask-image:radial-gradient(ellipse 52% 30% at 68% 36%,#000 50%,transparent 74%);mask-image:radial-gradient(ellipse 52% 30% at 68% 36%,#000 50%,transparent 74%)}
+  .scene-switch{top:14px;right:14px}
+  .scene-switch button{padding:7px 12px;font-size:.82rem}
+  .hero-content{padding-top:200px}
+  .floor-nav{gap:8px;padding-bottom:44px}
+  .floor-nav a{padding:11px 12px;gap:9px}
+  .floor-nav small{display:none}
+}
+
+/* facility photos with scroll parallax */
+.fac-art{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/3;margin:0;background:#0b2233}
+.fac-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.18);will-change:transform}
+.fac-art img.crop-pool{object-position:74% 58%}
+.fac-art figcaption{position:absolute;left:14px;bottom:14px;z-index:2;display:flex;align-items:center;gap:9px;background:rgba(6,28,43,.66);color:#fff;backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 15px 7px 8px;font-size:.86rem;font-weight:700}
+.fac-art figcaption span{font-family:"Black Han Sans",sans-serif;border-radius:999px;padding:3px 10px;color:#fff}
+
+/* stats diagonal strip */
+.stats{background:var(--navy);color:#fff;transform:rotate(-1deg);margin:-30px 8px 0;border-radius:6px;box-shadow:0 24px 40px -24px rgba(11,34,51,.8);position:relative;z-index:3}
+.stats-in{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:30px 20px;max-width:1180px;margin:0 auto}
+.stat{text-align:center;padding:4px 6px}
+.stat .num{font-family:"Black Han Sans",sans-serif;font-size:clamp(1.7rem,4.4vw,2.6rem);line-height:1}
+.stat .num em{font-style:normal;font-size:.55em;margin-left:2px}
+.stat .lab{font-size:.86rem;color:#a9c6da;font-weight:600;margin-top:6px}
+.stat:nth-child(1) .num{color:#38bdf8}.stat:nth-child(2) .num{color:#c4b5fd}
+.stat:nth-child(3) .num{color:#fb923c}.stat:nth-child(4) .num{color:#fbbf24}
+@media(max-width:640px){.stats-in{grid-template-columns:repeat(2,1fr);gap:20px 6px}}
+
+/* sections */
+section{padding:84px 0 10px}
+.sec-head{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:30px}
+.sec-head h2{font-size:clamp(1.9rem,4.6vw,2.7rem)}
+.sec-head p{color:var(--ink2);max-width:34rem}
+.floor-chip{display:inline-grid;place-items:center;min-width:64px;height:44px;padding:0 14px;border-radius:13px;color:#fff;font-family:"Black Han Sans",sans-serif;font-size:1.1rem;transform:rotate(-2deg);box-shadow:0 12px 20px -12px rgba(11,34,51,.6)}
+.facility{display:grid;grid-template-columns:1.15fr 1fr;gap:34px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:30px;box-shadow:0 16px 34px -26px rgba(11,34,51,.45)}
+.facility.rev{direction:rtl}.facility.rev>*{direction:ltr}
+.fac-body h3{font-size:1.55rem;margin-bottom:8px}
+.fac-body>p{color:var(--ink2)}
+.spec-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:0}
+.spec-list li{display:flex;justify-content:space-between;gap:16px;padding:11px 2px;border-top:1px dashed var(--line);font-size:.96rem}
+.spec-list li b{font-weight:800;white-space:nowrap}
+.spec-list li span{color:var(--muted);font-weight:600}
+.fac-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.fac-tags span{font-size:.83rem;font-weight:700;border-radius:999px;padding:5px 12px}
+@media(max-width:880px){.facility{grid-template-columns:1fr;padding:20px}.facility.rev{direction:ltr}}
+.reveal{transition:opacity .7s ease,transform .7s ease}
+.reveal.pre{transform:translateY(22px)}
+.reveal.in{opacity:1;transform:none}
+
+/* pricing */
+.price-toggle{display:inline-flex;background:#e3eef6;border-radius:14px;padding:5px;gap:5px;margin-bottom:26px}
+.price-toggle button{border:0;background:transparent;font-weight:800;color:var(--ink2);border-radius:10px;padding:10px 20px}
+.price-toggle button.on{background:#fff;color:var(--ink);box-shadow:0 6px 14px -8px rgba(11,34,51,.5)}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.price-card{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:26px;position:relative}
+.price-card.best{border-color:var(--swim);box-shadow:0 24px 40px -26px rgba(2,132,199,.75);transform:translateY(-8px)}
+.best-tag{position:absolute;top:-14px;left:22px;background:var(--bowl-r);color:#fff;font-weight:800;font-size:.8rem;border-radius:999px;padding:4px 13px;transform:rotate(-2deg)}
+.price-card h3{font-size:1.12rem}
+.price-card .desc{color:var(--muted);font-size:.9rem;margin-top:4px;min-height:2.6em}
+.price{font-family:"Black Han Sans",sans-serif;font-size:2.1rem;margin:14px 0 2px}
+.price small{font-family:"Pretendard Variable",sans-serif;font-size:.9rem;font-weight:700;color:var(--muted)}
+.price-card ul{list-style:none;margin:16px 0 0;padding:16px 0 0;border-top:1px dashed var(--line);display:grid;gap:9px;font-size:.94rem;color:var(--ink2)}
+.price-card ul li::before{content:"✓ ";font-weight:900;color:var(--swim)}
+.price-card ul li.no{color:#b3c4d1}.price-card ul li.no::before{content:"— ";color:#c9d8e2}
+.note{font-size:.86rem;color:var(--muted);margin-top:16px}
+@media(max-width:880px){.price-grid{grid-template-columns:1fr}.price-card.best{transform:none}}
+
+/* timetable */
+.tt-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tt-tabs button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 18px;font-weight:800;color:var(--ink2)}
+.tt-tabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tt{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.tt-row{display:grid;grid-template-columns:128px 1fr auto;gap:14px;align-items:center;padding:16px 22px;border-top:1px solid #eef4f9}
+.tt-row:first-child{border-top:0}
+.tt-time{font-weight:900;font-size:1.02rem;white-space:nowrap}
+.tt-name{font-weight:700}.tt-name small{display:block;color:var(--muted);font-weight:600;font-size:.85rem}
+.tt-place{font-size:.82rem;font-weight:800;border-radius:999px;padding:5px 12px;white-space:nowrap}
+@media(max-width:560px){.tt-row{grid-template-columns:96px 1fr;padding:14px 16px}.tt-place{grid-column:2;justify-self:start}}
+
+/* hours + shuttle */
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.info-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.info-card h3{font-size:1.25rem;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.hour-row{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px dashed var(--line);font-size:.96rem}
+.hour-row:first-of-type{border-top:0}
+.hour-row b{white-space:nowrap}
+.hour-row span{color:var(--ink2);text-align:right}
+.route{display:flex;gap:14px;padding:13px 0;border-top:1px dashed var(--line)}
+.route:first-of-type{border-top:0}
+.route-badge{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#fff;font-family:"Black Han Sans",sans-serif}
+.route p{font-size:.93rem;color:var(--ink2)}
+.route b{color:var(--ink)}
+@media(max-width:880px){.info-grid{grid-template-columns:1fr}}
+
+/* faq */
+.faq-list{display:grid;gap:12px;max-width:820px}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:4px 22px}
+summary{cursor:pointer;font-weight:800;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;color:var(--swim);font-weight:400;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--ink2);padding:0 0 18px;font-size:.96rem}
+
+/* cta + footer */
+.cta{margin:90px 0 0;background:linear-gradient(120deg,var(--swim) 0%,#2563eb 45%,var(--bowl) 100%);color:#fff;border-radius:28px;padding:46px 40px;position:relative;overflow:hidden}
+.cta h2{font-size:clamp(1.8rem,4.4vw,2.6rem)}
+.cta p{color:#dbeafe;margin-top:10px;max-width:32rem}
+.cta .hero-actions{margin-top:24px}
+.cta .btn-primary{background:#fff;color:var(--swim);box-shadow:none}
+.cta-wave{position:absolute;right:-30px;bottom:-46px;width:420px;opacity:.35;pointer-events:none}
+footer{margin-top:70px;background:var(--navy);color:#9dbdd2;padding:44px 0 120px;font-size:.9rem}
+footer .f-logo{color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:10px}
+footer p{margin-top:4px}
+.floors-mini{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.floors-mini a{text-decoration:none;border:1px solid #2b4a61;border-radius:999px;padding:7px 14px;font-weight:700;color:#cfe5f2;font-size:.86rem}
+
+/* fixed contact */
+.side-contact{position:fixed;right:18px;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;display:flex;flex-direction:column;gap:10px}
+.side-contact a{display:flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;border-radius:16px;padding:13px 18px;box-shadow:0 16px 30px -14px rgba(11,34,51,.65);font-size:.95rem}
+.side-call{background:var(--ink);color:#fff}
+.side-kakao{background:#fee500;color:#3a1d1d}
+.mobile-bar{display:none}
+@media(max-width:760px){
+  .side-contact{display:none}
+  .mobile-bar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));box-shadow:0 -10px 26px -18px rgba(11,34,51,.5)}
+  .mobile-bar a{text-decoration:none;text-align:center;font-weight:800;padding:15px 6px;font-size:.95rem}
+  .mobile-bar a.call{background:var(--ink);color:#fff}
+  .mobile-bar a.kakao{background:#fee500;color:#3a1d1d}
+  body{padding-bottom:calc(56px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  footer{padding-bottom:60px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">포트폴리오용 <b>가상 데모</b> 페이지입니다 · 업체명·요금·시간·연락처는 모두 예시입니다</div>
+
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="#top" aria-label="웨이브타워 종합스포츠센터 홈">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M2 15c2.5-2.6 5-2.6 7.5 0s5 2.6 7.5 0 3.4-2.2 5-1" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><path d="M2 20c2.5-2.6 5-2.6 7.5 0s5 2.6 7.5 0 3.4-2.2 5-1" stroke="#bae6fd" stroke-width="2.4" stroke-linecap="round"/><circle cx="17.5" cy="6" r="3.4" fill="#fbbf24"/></svg>
+      </span>
+      <span>웨이브타워<small>SPORTS · LEISURE · SPA</small></span>
+    </a>
+    <nav class="main" aria-label="주요 메뉴">
+      <a href="#pool">수영장</a><a href="#bowling">볼링장</a><a href="#gym">헬스장</a>
+      <a href="#jjimjil">찜질방·사우나</a><a href="#price">요금</a><a href="#program">프로그램</a><a href="#info">운영안내</a>
+    </nav>
+    <a class="header-cta" href="tel:0212345678">☎ 02-1234-5678</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- ============ HERO : layered photo parallax ============ -->
+<div class="hero" id="hero">
+  <!-- scene 1: pool -->
+  <div class="hero-scene scene-pool on" data-scene="pool">
+    <div class="hero-layer hero-bg" data-depth="8"><img src="img/01.webp" alt="통창으로 햇빛이 들어오는 실내 수영장에서 자유형으로 수영하는 회원" fetchpriority="high"></div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="hero-giant" data-depth="-16" aria-hidden="true">WAVETOWER</div>
+    <div class="hero-layer hero-fg" data-depth="20" aria-hidden="true"><img src="img/01.webp" alt=""></div>
+  </div>
+  <!-- scene 2: bowling — ball rolls down the lane, then strike -->
+  <div class="hero-scene scene-bowl" data-scene="bowl" aria-hidden="true">
+    <div class="hero-layer bowl-layer bowl-bg" data-depth="8">
+      <img class="frame-roll" src="img/02.webp" alt="보라색 네온 조명 아래 빨간 볼링공이 레인을 굴러가 서 있는 볼링핀들을 향해 가는 볼링장">
+      <img class="frame-strike" src="img/03.webp" alt="볼링공이 핀을 맞혀 스트라이크로 볼링핀들이 공중으로 튀어 오르는 순간">
+    </div>
+    <div class="hero-shade hero-shade-bowl" aria-hidden="true"></div>
+    <div class="hero-giant giant-strike" data-depth="-16" aria-hidden="true"><span class="giant-pop">STRIKE!</span></div>
+    <div class="hero-layer bowl-layer hero-fg-bowl" data-depth="20" aria-hidden="true">
+      <img class="frame-roll" src="img/02.webp" alt="">
+      <img class="frame-strike" src="img/03.webp" alt="">
+    </div>
+  </div>
+  <div class="scene-switch" role="group" aria-label="히어로 장면 전환">
+    <button type="button" class="on" data-scene-btn="pool" aria-pressed="true"><span class="sw-dot" style="background:var(--swim-l)"></span>1F 수영장</button>
+    <button type="button" data-scene-btn="bowl" aria-pressed="false"><span class="sw-dot" style="background:#c4b5fd"></span>2F 볼링장</button>
+  </div>
+
+  <div class="wrap hero-content">
+    <div class="hero-copy">
+      <span class="open-now"><span class="dot-live"></span>지금 운영 중 · 찜질방 24시간</span>
+      <h1 class="display"><span class="hl-swim">수영</span>하고, <span class="hl-bowl">볼링</span> 치고,<br><span class="hl-gym">운동</span>하고, <span class="hl-jjim">찜질</span>까지.</h1>
+      <p class="hero-sub">한 건물 네 개 층에 <b>수영장·볼링장·헬스장·찜질방·사우나</b>가 다 들어 있습니다. 오늘은 어느 층에서 놀까요?</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#price">회원권 요금 보기</a>
+        <a class="btn btn-kakao" href="#faq">카카오톡 상담</a>
+        <a class="btn btn-ghost" href="#program">오늘 프로그램</a>
+      </div>
+      <div class="hero-meta">
+        <span>수영·헬스 05:30–23:00</span>
+        <span>볼링 새벽 2시까지</span>
+        <span>셔틀버스 2개 노선</span>
+      </div>
+    </div>
+  </div>
+
+  <nav class="wrap floor-nav" aria-label="층별 시설 바로가기">
+    <a href="#pool"><span class="fn-badge" style="background:var(--swim)">1F</span><span><b>수영장</b><small>25m 8레인 · 05:30–23:00</small></span></a>
+    <a href="#bowling"><span class="fn-badge" style="background:var(--bowl)">2F</span><span><b>볼링장</b><small>24레인 · 새벽 2시까지</small></span></a>
+    <a href="#gym"><span class="fn-badge" style="background:var(--gym)">3F</span><span><b>헬스장 · GX룸</b><small>머신 120대 · 05:30–23:00</small></span></a>
+    <a href="#jjimjil"><span class="fn-badge" style="background:var(--jjim)">4F</span><span><b>찜질방 · 사우나</b><small>불가마 · 24시간</small></span></a>
+  </nav>
+</div>
+
+<!-- stats -->
+<div class="stats" aria-label="센터 규모">
+  <div class="stats-in">
+    <div class="stat"><div class="num"><span data-count="8">8</span><em>레인</em></div><div class="lab">25m 실내 수영장</div></div>
+    <div class="stat"><div class="num"><span data-count="24">24</span><em>레인</em></div><div class="lab">볼링장 · 새벽 2시까지</div></div>
+    <div class="stat"><div class="num"><span data-count="120">120</span><em>대</em></div><div class="lab">헬스 머신 · 프리웨이트</div></div>
+    <div class="stat"><div class="num"><span data-count="24">24</span><em>시간</em></div><div class="lab">찜질방 · 사우나 연중무휴</div></div>
+  </div>
+</div>
+
+<!-- ============ 1F POOL ============ -->
+<section id="pool">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="floor-chip" style="background:var(--swim)">1F</span>
+      <h2 class="display">물살을 가르는 아침</h2>
+      <p>천창으로 햇빛이 들어오는 25m 풀. 새벽 자유수영부터 저녁 아쿠아로빅까지, 레인은 하루 종일 물결칩니다.</p>
+    </div>
+    <div class="facility reveal">
+      <figure class="fac-art">
+        <img src="img/01.webp" class="crop-pool" alt="자유형으로 물살을 가르며 수영하는 회원의 클로즈업" loading="lazy" data-parallax="0.07">
+        <figcaption><span style="background:var(--swim)">1F</span>실내 수영장 · 05:30–23:00</figcaption>
+      </figure><div class="fac-body">
+        <h3>실내 수영장</h3>
+        <p>수온 29도를 유지하는 온수풀이라 겨울 새벽에도 부담이 없습니다. 강습반은 레벨별로 나누고, 유아풀과 자쿠지가 따로 있어 가족 단위 이용도 편합니다.</p>
+        <ul class="spec-list">
+          <li><span>규격</span><b>25m × 8레인 (수심 1.1–1.4m)</b></li>
+          <li><span>운영</span><b>05:30 – 23:00</b></li>
+          <li><span>강습</span><b>새벽 · 오전 · 저녁, 초급–마스터즈</b></li>
+          <li><span>부대시설</span><b>유아풀 · 자쿠지 · 건식사우나</b></li>
+        </ul>
+        <div class="fac-tags"><span style="background:var(--swim-bg);color:var(--swim)">아쿠아로빅</span><span style="background:var(--swim-bg);color:var(--swim)">어린이 수영교실</span><span style="background:var(--swim-bg);color:var(--swim)">자유수영 전용 레인</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2F BOWLING ============ -->
+<section id="bowling">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="floor-chip" style="background:var(--bowl)">2F</span>
+      <h2 class="display">스트라이크의 밤</h2>
+      <p>낮에는 동호회 리그, 밤에는 네온 조명 아래 락볼링. 새벽 2시까지 레인이 멈추지 않습니다.</p>
+    </div>
+    <div class="facility rev reveal">
+      <figure class="fac-art">
+        <img src="img/04.webp" alt="네온 조명 아래 레인을 굴러가는 빨간 볼링공과 투구하는 회원" loading="lazy" data-parallax="0.07">
+        <figcaption><span style="background:var(--bowl)">2F</span>볼링장 · 새벽 2시까지</figcaption>
+      </figure><div class="fac-body">
+        <h3>볼링장 24레인</h3>
+        <p>최신 핀세터와 자동 스코어링, 어린이용 범퍼 레인을 갖췄습니다. 금·토요일 밤에는 조명을 낮추고 음악을 트는 락볼링으로 운영합니다.</p>
+        <ul class="spec-list">
+          <li><span>규모</span><b>24레인 (범퍼 레인 4개)</b></li>
+          <li><span>운영</span><b>10:00 – 익일 02:00</b></li>
+          <li><span>요금</span><b>게임당 4,500원부터 (예시)</b></li>
+          <li><span>단체</span><b>회사 워크숍 · 동호회 리그 대관</b></li>
+        </ul>
+        <div class="fac-tags"><span style="background:var(--bowl-bg);color:var(--bowl)">락볼링</span><span style="background:var(--bowl-bg);color:var(--bowl)">프로샵</span><span style="background:var(--bowl-bg);color:var(--bowl)">스낵바</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3F GYM ============ -->
+<section id="gym">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="floor-chip" style="background:var(--gym)">3F</span>
+      <h2 class="display">땀으로 채우는 층</h2>
+      <p>통창 너머로 강이 보이는 웨이트존과 GX룸. 출근 전 새벽 운동부터 퇴근 후 스피닝까지 이어집니다.</p>
+    </div>
+    <div class="facility reveal">
+      <figure class="fac-art">
+        <img src="img/05.webp" alt="통창 너머 강이 보이는 헬스장에서 러닝머신을 뛰는 회원" loading="lazy" data-parallax="0.07">
+        <figcaption><span style="background:var(--gym)">3F</span>헬스장 · GX룸</figcaption>
+      </figure><div class="fac-body">
+        <h3>헬스장 · GX룸</h3>
+        <p>유산소 머신 40대, 웨이트 머신 80대, 덤벨은 2kg부터 40kg까지. GX룸에서는 요가·줌바·스피닝 수업이 시간대별로 열립니다.</p>
+        <ul class="spec-list">
+          <li><span>규모</span><b>머신 120대 · 프리웨이트존</b></li>
+          <li><span>운영</span><b>05:30 – 23:00</b></li>
+          <li><span>GX</span><b>요가 · 줌바 · 스피닝 · 필라테스</b></li>
+          <li><span>PT</span><b>1:1 퍼스널 트레이닝 상담 가능</b></li>
+        </ul>
+        <div class="fac-tags"><span style="background:var(--gym-bg);color:var(--gym)">인바디 측정</span><span style="background:var(--gym-bg);color:var(--gym)">운동복·수건 제공</span><span style="background:var(--gym-bg);color:var(--gym)">샤워실·파우더룸</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4F JJIMJIL ============ -->
+<section id="jjimjil">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="floor-chip" style="background:var(--jjim)">4F</span>
+      <h2 class="display">노곤하게, 24시간</h2>
+      <p>운동 후 땀 빼고, 식혜 한 잔에 양머리 수건. 불가마부터 소금방까지, 밤새 쉬어 가는 층입니다.</p>
+    </div>
+    <div class="facility rev reveal">
+      <figure class="fac-art">
+        <img src="img/06.webp" alt="황토 불가마 앞에서 양머리 수건을 쓰고 쉬는 커플" loading="lazy" data-parallax="0.07">
+        <figcaption><span style="background:var(--jjim)">4F</span>찜질방 · 사우나 24시간</figcaption>
+      </figure><div class="fac-body">
+        <h3>찜질방 · 사우나</h3>
+        <p>황토 불가마, 소금방, 편백방, 아이스방까지 테마별로 골라 쉬는 재미가 있습니다. 남녀 사우나와 노천탕, 수면실과 식당이 함께 있어 밤새 머물기 좋습니다.</p>
+        <ul class="spec-list">
+          <li><span>테마방</span><b>불가마 · 소금방 · 편백방 · 아이스방</b></li>
+          <li><span>운영</span><b>24시간 연중무휴</b></li>
+          <li><span>사우나</span><b>건식 · 습식 · 노천탕</b></li>
+          <li><span>부대시설</span><b>식당 · 매점 · 수면실 · 만화방</b></li>
+        </ul>
+        <div class="fac-tags"><span style="background:var(--jjim-bg);color:var(--jjim)">심야 이용 가능</span><span style="background:var(--jjim-bg);color:var(--jjim)">찜질복 포함</span><span style="background:var(--jjim-bg);color:var(--jjim)">가족실 대여</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICE ============ -->
+<section id="price">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 class="display">요금 안내</h2>
+      <p>운동만 할지, 찜질까지 누릴지 고르세요. 아래 요금은 데모용 예시입니다.</p>
+    </div>
+    <div class="reveal">
+      <div class="price-toggle" role="tablist" aria-label="요금 종류">
+        <button type="button" class="on" data-price-tab="member" role="tab" aria-selected="true">월 회원권</button>
+        <button type="button" data-price-tab="daily" role="tab" aria-selected="false">일일 이용</button>
+      </div>
+
+      <div class="price-grid" data-price-panel="member">
+        <article class="price-card">
+          <h3>스포츠 회원권</h3>
+          <p class="desc">수영과 헬스, 매일 오는 분께</p>
+          <div class="price">89,000<small>원 / 월</small></div>
+          <ul>
+            <li>수영장 자유수영 무제한</li>
+            <li>헬스장 무제한</li>
+            <li>GX 수업 주 3회</li>
+            <li class="no">찜질방 별도</li>
+            <li class="no">볼링 별도</li>
+          </ul>
+        </article>
+        <article class="price-card best">
+          <span class="best-tag">가장 많이 선택</span>
+          <h3>올인원 회원권</h3>
+          <p class="desc">운동하고 찜질까지, 한 번에</p>
+          <div class="price">119,000<small>원 / 월</small></div>
+          <ul>
+            <li>수영장 · 헬스장 무제한</li>
+            <li>찜질방 · 사우나 무제한</li>
+            <li>GX 수업 무제한</li>
+            <li>볼링 게임 30% 할인</li>
+            <li>게스트 초대권 월 1매</li>
+          </ul>
+        </article>
+        <article class="price-card">
+          <h3>새벽 회원권</h3>
+          <p class="desc">출근 전 한 시간, 가볍게</p>
+          <div class="price">59,000<small>원 / 월</small></div>
+          <ul>
+            <li>05:30 – 09:00 수영 · 헬스</li>
+            <li>주말 종일 이용</li>
+            <li class="no">GX 수업 별도</li>
+            <li class="no">찜질방 별도</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="price-grid" data-price-panel="daily" hidden>
+        <article class="price-card">
+          <h3>수영 · 헬스 일일권</h3>
+          <p class="desc">오늘 하루만 운동하고 싶을 때</p>
+          <div class="price">15,000<small>원 / 일</small></div>
+          <ul>
+            <li>수영장 + 헬스장 종일</li>
+            <li>운동복 · 수건 포함</li>
+            <li class="no">찜질방 별도</li>
+          </ul>
+        </article>
+        <article class="price-card best">
+          <span class="best-tag">주말 인기</span>
+          <h3>찜질방 입장권</h3>
+          <p class="desc">사우나와 테마방, 식혜는 따로</p>
+          <div class="price">14,000<small>원 / 인</small></div>
+          <ul>
+            <li>찜질방 · 사우나 12시간</li>
+            <li>찜질복 포함</li>
+            <li>심야(20시 이후) +3,000원</li>
+            <li>소인(7세 이하) 9,000원</li>
+          </ul>
+        </article>
+        <article class="price-card">
+          <h3>볼링 게임</h3>
+          <p class="desc">친구들과 가볍게 한 게임</p>
+          <div class="price">4,500<small>원 / 게임</small></div>
+          <ul>
+            <li>평일 낮 기준, 인당</li>
+            <li>볼링화 대여 2,000원</li>
+            <li>주말 · 심야 5,500원</li>
+          </ul>
+        </article>
+      </div>
+      <p class="note">※ 위 요금은 포트폴리오 데모용 예시이며 실제 업체 요금이 아닙니다. 강습반 등록 시 회원권 할인, 가족 회원권 등 자세한 안내는 상담으로 도와드립니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROGRAM ============ -->
+<section id="program">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 class="display">프로그램 시간표</h2>
+      <p>요일을 눌러 오늘 열리는 수업을 확인하세요. 시간표는 예시입니다.</p>
+    </div>
+    <div class="reveal">
+      <div class="tt-tabs" id="ttTabs" role="tablist" aria-label="요일 선택"></div>
+      <div class="tt" id="ttBody" aria-live="polite"></div>
+      <p class="note">※ 강습반은 정원제로 운영되어 사전 신청이 필요합니다. 결석 시 보강은 월 2회까지 가능합니다. (예시 안내)</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INFO ============ -->
+<section id="info">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 class="display">운영 · 셔틀 안내</h2>
+      <p>시설마다 문 여는 시간이 다릅니다. 오시기 전에 한 번만 확인해 주세요.</p>
+    </div>
+    <div class="info-grid reveal">
+      <div class="info-card">
+        <h3>🕐 운영시간</h3>
+        <div class="hour-row"><b style="color:var(--swim)">1F 수영장</b><span>05:30 – 23:00</span></div>
+        <div class="hour-row"><b style="color:var(--bowl)">2F 볼링장</b><span>10:00 – 익일 02:00</span></div>
+        <div class="hour-row"><b style="color:var(--gym)">3F 헬스장</b><span>05:30 – 23:00</span></div>
+        <div class="hour-row"><b style="color:var(--jjim)">4F 찜질방·사우나</b><span>24시간 연중무휴</span></div>
+        <div class="hour-row"><b>정기 휴관</b><span>매월 둘째 월요일<br>(찜질방 제외, 예시)</span></div>
+        <div class="hour-row"><b>주차</b><span>지하 주차장 300대<br>이용 고객 4시간 무료</span></div>
+      </div>
+      <div class="info-card">
+        <h3>🚌 셔틀버스</h3>
+        <div class="route">
+          <span class="route-badge" style="background:var(--swim)">A</span>
+          <p><b>역전 노선</b> — 센터 정문 ↔ ○○역 3번 출구 ↔ ○○시장<br>05:20 첫차, 40분 간격, 막차 22:20</p>
+        </div>
+        <div class="route">
+          <span class="route-badge" style="background:var(--gym)">B</span>
+          <p><b>아파트 노선</b> — 센터 정문 ↔ ○○아파트 정문 ↔ ○○초등학교<br>06:00 첫차, 1시간 간격, 막차 21:00</p>
+        </div>
+        <div class="route">
+          <span class="route-badge" style="background:var(--jjim)">!</span>
+          <p><b>주말 운행</b> — 토·일은 A 노선만 1시간 간격으로 운행합니다. 정기 휴관일에는 셔틀이 쉽니다. (예시 안내)</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta reveal">
+      <svg class="cta-wave" viewBox="0 0 420 160" aria-hidden="true"><path d="M0 90 q35-40 70 0 t70 0 t70 0 t70 0 t70 0 t70 0" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/><path d="M0 140 q35-40 70 0 t70 0 t70 0 t70 0 t70 0 t70 0" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".6"/></svg>
+      <h2 class="display">오늘, 어느 층부터<br>가 보실래요?</h2>
+      <p>회원권 상담과 강습 신청, 단체 대관 문의는 전화나 카카오톡으로 편하게 남겨 주세요. 시설 투어도 예약할 수 있습니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tel:0212345678">☎ 02-1234-5678</a>
+        <a class="btn btn-kakao" href="#faq">카카오톡 상담하기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" style="padding-bottom:20px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 class="display">자주 묻는 질문</h2>
+    </div>
+    <div class="faq-list reveal">
+      <details>
+        <summary>회원권 없이 일일 입장도 가능한가요?</summary>
+        <p>네, 가능합니다. 수영·헬스 일일권, 찜질방 입장권, 볼링 게임 단위 이용 모두 현장에서 바로 구매할 수 있습니다. 요금은 위 요금표(예시)를 참고해 주세요.</p>
+      </details>
+      <details>
+        <summary>찜질방은 정말 24시간 운영하나요?</summary>
+        <p>찜질방과 사우나는 연중무휴 24시간 운영합니다. 저녁 8시 이후 입장하시면 심야 할증이 적용되고, 수면실과 식당은 밤에도 이용할 수 있습니다. (예시 안내)</p>
+      </details>
+      <details>
+        <summary>수영 강습은 어떻게 신청하나요?</summary>
+        <p>프로그램 시간표에서 원하는 반을 확인한 뒤 전화 또는 카카오톡으로 신청하시면 됩니다. 처음 오시는 분은 레벨 테스트 후 맞는 반을 안내해 드립니다. (예시 안내)</p>
+      </details>
+      <details>
+        <summary>운동복과 수건은 가져가야 하나요?</summary>
+        <p>헬스장 이용 시 운동복과 수건을 무료로 제공합니다. 수영복과 수영모, 개인 세면도구는 준비해 주세요. 찜질복은 입장 요금에 포함되어 있습니다.</p>
+      </details>
+      <details>
+        <summary>셔틀버스는 어디서 타나요?</summary>
+        <p>센터 정문 앞 셔틀 정류장에서 A·B 노선이 출발합니다. 노선과 운행 시간은 위 셔틀버스 안내(예시)를 확인해 주세요.</p>
+      </details>
+      <details>
+        <summary>볼링장 단체 대관이 가능한가요?</summary>
+        <p>회사 워크숍, 동호회 리그 등 10레인 이상 단체 이용 시 사전 예약으로 대관할 수 있습니다. 스낵바 케이터링도 함께 문의해 주세요. (예시 안내)</p>
+      </details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-logo">웨이브타워 종합스포츠센터</div>
+    <div class="floors-mini">
+      <a href="#pool">1F 수영장</a><a href="#bowling">2F 볼링장</a><a href="#gym">3F 헬스장</a><a href="#jjimjil">4F 찜질방·사우나</a><a href="#price">요금</a><a href="#program">프로그램</a>
+    </div>
+    <p>주소 · 전화 · 요금 · 운영시간은 모두 포트폴리오 데모용 예시이며, 실제 업체 정보가 아닙니다.</p>
+    <p>이 페이지는 홈페이지 제작 포트폴리오를 위한 가상 데모입니다. 시설 이미지는 AI로 생성한 실사풍 이미지입니다.</p>
+  </div>
+</footer>
+
+<div class="side-contact">
+  <a class="side-kakao" href="#faq">💬 카카오 상담</a>
+  <a class="side-call" href="tel:0212345678">☎ 전화 문의</a>
+</div>
+<nav class="mobile-bar" aria-label="빠른 연락">
+  <a class="call" href="tel:0212345678">☎ 전화</a>
+  <a class="kakao" href="#faq">💬 카카오 상담</a>
+  <a href="#price">요금 보기</a>
+</nav>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---- layered photo parallax (hero mouse + facility scroll) ---- */
+  if(!reduced){
+    var hero = document.getElementById("hero");
+    var layers = Array.prototype.slice.call(document.querySelectorAll("[data-depth]"));
+    if(hero && layers.length && window.matchMedia("(hover:hover)").matches){
+      var tx = 0, ty = 0, cx = 0, cy = 0, rafId = null;
+      function applyLayers(){
+        cx += (tx - cx) * .08; cy += (ty - cy) * .08;
+        layers.forEach(function(el){
+          var d = parseFloat(el.getAttribute("data-depth")) || 0;
+          var base = el.classList.contains("hero-giant") ? "translateX(-50%) " : "";
+          el.style.transform = base + "translate3d(" + (cx * d) + "px," + (cy * d * .6) + "px,0)";
+        });
+        if(Math.abs(tx - cx) > .001 || Math.abs(ty - cy) > .001){ rafId = requestAnimationFrame(applyLayers); }
+        else { rafId = null; }
+      }
+      hero.addEventListener("mousemove", function(e){
+        var r = hero.getBoundingClientRect();
+        tx = (e.clientX - r.left) / r.width - .5;
+        ty = (e.clientY - r.top) / r.height - .5;
+        if(!rafId) rafId = requestAnimationFrame(applyLayers);
+      });
+      hero.addEventListener("mouseleave", function(){
+        tx = 0; ty = 0;
+        if(!rafId) rafId = requestAnimationFrame(applyLayers);
+      });
+    }
+    var pxImgs = Array.prototype.slice.call(document.querySelectorAll("[data-parallax]"));
+    if(pxImgs.length){
+      var ticking = false;
+      function updateParallax(){
+        ticking = false;
+        var vh = window.innerHeight;
+        pxImgs.forEach(function(img){
+          var r = img.parentElement.getBoundingClientRect();
+          if(r.bottom < 0 || r.top > vh) return;
+          var progress = (r.top + r.height / 2 - vh / 2) / vh;
+          var speed = parseFloat(img.getAttribute("data-parallax")) || .07;
+          var shift = Math.max(-34, Math.min(34, -progress * speed * vh));
+          img.style.transform = "translate3d(0," + shift + "px,0) scale(1.18)";
+        });
+      }
+      window.addEventListener("scroll", function(){
+        if(!ticking){ ticking = true; requestAnimationFrame(updateParallax); }
+      }, {passive:true});
+      window.addEventListener("resize", updateParallax);
+      updateParallax();
+    }
+  }
+
+  /* ---- hero scenes: pool -> bowling roll -> strike -> pool ---- */
+  (function(){
+    var heroEl = document.getElementById("hero");
+    var poolScene = document.querySelector('[data-scene="pool"]');
+    var bowlScene = document.querySelector('[data-scene="bowl"]');
+    var btns = Array.prototype.slice.call(document.querySelectorAll("[data-scene-btn]"));
+    if(!heroEl || !poolScene || !bowlScene) return;
+    var timers = [];
+    function later(fn, ms){
+      timers.push(setTimeout(function(){
+        /* pause the cycle while the hero is off-screen or the tab is hidden */
+        var r = heroEl.getBoundingClientRect();
+        if(document.hidden || r.bottom < 80 || r.top > window.innerHeight - 80){
+          later(fn, 1200); return;
+        }
+        fn();
+      }, ms));
+    }
+    function clearTimers(){ timers.forEach(clearTimeout); timers = []; }
+    function setButtons(name){
+      btns.forEach(function(b){
+        var on = b.getAttribute("data-scene-btn") === name;
+        b.classList.toggle("on", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+    function showPool(){
+      clearTimers();
+      bowlScene.classList.remove("on", "strike");
+      bowlScene.setAttribute("aria-hidden", "true");
+      poolScene.classList.add("on");
+      poolScene.removeAttribute("aria-hidden");
+      setButtons("pool");
+      if(!reduced) later(showBowl, 5200);
+    }
+    function showBowl(){
+      clearTimers();
+      poolScene.classList.remove("on");
+      poolScene.setAttribute("aria-hidden", "true");
+      bowlScene.classList.remove("strike");
+      /* restart the roll push-in animation */
+      void bowlScene.offsetWidth;
+      bowlScene.classList.add("on");
+      bowlScene.removeAttribute("aria-hidden");
+      setButtons("bowl");
+      if(reduced){
+        bowlScene.classList.add("strike");
+      } else {
+        later(function(){ bowlScene.classList.add("strike"); }, 2100);
+        later(showPool, 6200);
+      }
+    }
+    btns.forEach(function(b){
+      b.addEventListener("click", function(){
+        if(b.getAttribute("data-scene-btn") === "bowl") showBowl(); else showPool();
+      });
+    });
+    if(!reduced) later(showBowl, 5200);
+  })();
+
+  /* ---- reveal on scroll ---- */
+  var revealEls = document.querySelectorAll(".reveal");
+  if("IntersectionObserver" in window && !reduced){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.remove("pre"); en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, {threshold:.08, rootMargin:"0px 0px -40px 0px"});
+    revealEls.forEach(function(el){
+      if(el.getBoundingClientRect().top > window.innerHeight * .92){ el.classList.add("pre"); }
+      io.observe(el);
+    });
+    setTimeout(function(){
+      revealEls.forEach(function(el){ el.classList.remove("pre"); el.classList.add("in"); });
+    }, 4000);
+  }
+
+  /* ---- counters ---- */
+  var counters = document.querySelectorAll("[data-count]");
+  function runCounter(el){
+    var target = parseInt(el.getAttribute("data-count"), 10) || 0;
+    if(reduced){ el.textContent = target; return; }
+    var start = null, dur = 1300;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+      if(p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if("IntersectionObserver" in window){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ runCounter(en.target); cio.unobserve(en.target); }
+      });
+    }, {threshold:.5});
+    counters.forEach(function(el){ cio.observe(el); });
+  } else {
+    counters.forEach(runCounter);
+  }
+
+  /* ---- price tabs ---- */
+  var priceTabs = document.querySelectorAll("[data-price-tab]");
+  priceTabs.forEach(function(tab){
+    tab.addEventListener("click", function(){
+      priceTabs.forEach(function(t){
+        var on = t === tab;
+        t.classList.toggle("on", on);
+        t.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      document.querySelectorAll("[data-price-panel]").forEach(function(panel){
+        panel.hidden = panel.getAttribute("data-price-panel") !== tab.getAttribute("data-price-tab");
+      });
+    });
+  });
+
+  /* ---- timetable ---- */
+  var PLACE = {
+    pool:{label:"1F 수영장", bg:"#e0f2fe", fg:"#0284c7"},
+    bowl:{label:"2F 볼링장", bg:"#ede9fe", fg:"#7c3aed"},
+    gym:{label:"3F GX룸", bg:"#ffedd5", fg:"#ea580c"},
+    jjim:{label:"4F 찜질방", bg:"#fef3c7", fg:"#b45309"}
+  };
+  var WEEK = {
+    "월":[["06:00","수영 강습 초급","새벽반 · 김○○ 코치","pool"],["09:30","아쿠아로빅","관절 부담 적은 수중 운동","pool"],["10:00","요가","GX룸 · 매트 제공","gym"],["18:30","스피닝","퇴근 후 땀 빼기","gym"],["19:00","수영 강습 중급","저녁반 · 자유형 교정","pool"],["20:00","볼링 동호회 리그","정기전 · 관전 가능","bowl"]],
+    "화":[["06:00","수영 강습 중급","새벽반 · 접영 입문","pool"],["10:00","줌바","GX룸 · 신나는 음악과 함께","gym"],["11:00","어린이 수영교실","유아풀 · 5–7세","pool"],["18:30","필라테스","GX룸 · 소도구 사용","gym"],["19:30","아쿠아로빅 저녁반","퇴근 후 수중 운동","pool"],["21:00","락볼링","조명·음악 볼링 시작","bowl"]],
+    "수":[["06:00","수영 강습 초급","새벽반 · 배영 입문","pool"],["09:30","아쿠아로빅","오전반","pool"],["10:00","요가","GX룸","gym"],["18:30","스피닝","GX룸","gym"],["19:00","수영 마스터즈","기록 측정 · 턴 연습","pool"],["20:00","찜질방 요가","편백방 · 찜질복 착용","jjim"]],
+    "목":[["06:00","수영 강습 중급","새벽반","pool"],["10:00","줌바","GX룸","gym"],["11:00","어린이 수영교실","유아풀 · 5–7세","pool"],["18:30","필라테스","GX룸","gym"],["19:30","아쿠아로빅 저녁반","수중 운동","pool"],["20:00","볼링 초보 강습","그립부터 스텝까지","bowl"]],
+    "금":[["06:00","수영 강습 초급","새벽반","pool"],["09:30","아쿠아로빅","오전반","pool"],["10:00","요가","GX룸","gym"],["18:30","스피닝","불금 스피닝","gym"],["19:00","수영 강습 중급","저녁반","pool"],["21:00","락볼링","금요일 밤 · 새벽 2시까지","bowl"]],
+    "토":[["09:00","어린이 수영교실","주말반 · 초등부","pool"],["10:30","가족 아쿠아 놀이","유아풀 · 보호자 동반","pool"],["11:00","줌바","주말 GX","gym"],["14:00","볼링 가족 리그","범퍼 레인 운영","bowl"],["16:00","요가","주말 오후반","gym"],["21:00","락볼링","토요일 밤","bowl"]],
+    "일":[["09:00","어린이 수영교실","주말반 · 초등부","pool"],["10:30","아쿠아로빅","주말반","pool"],["14:00","볼링 동호회 정기전","관전 가능","bowl"],["15:00","찜질방 가족실","사전 예약제","jjim"],["16:00","필라테스","주말 오후반","gym"]]
+  };
+  var days = ["월","화","수","목","금","토","일"];
+  var todayIdx = (new Date().getDay() + 6) % 7;
+  var tabsEl = document.getElementById("ttTabs"), bodyEl = document.getElementById("ttBody");
+  function renderDay(day){
+    bodyEl.innerHTML = WEEK[day].map(function(row){
+      var p = PLACE[row[3]];
+      return '<div class="tt-row"><div class="tt-time">' + row[0] + '</div>' +
+        '<div class="tt-name">' + row[1] + '<small>' + row[2] + '</small></div>' +
+        '<span class="tt-place" style="background:' + p.bg + ';color:' + p.fg + '">' + p.label + '</span></div>';
+    }).join("");
+    Array.prototype.forEach.call(tabsEl.children, function(btn){
+      var on = btn.getAttribute("data-day") === day;
+      btn.classList.toggle("on", on);
+      btn.setAttribute("aria-selected", on ? "true" : "false");
+    });
+  }
+  days.forEach(function(day, i){
+    var btn = document.createElement("button");
+    btn.type = "button"; btn.setAttribute("role","tab"); btn.setAttribute("data-day", day);
+    btn.textContent = day + "요일" + (i === todayIdx ? " · 오늘" : "");
+    btn.addEventListener("click", function(){ renderDay(day); });
+    tabsEl.appendChild(btn);
+  });
+  renderDay(days[todayIdx]);
+})();
+</script>
+</body>
+</html>

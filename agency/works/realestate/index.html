@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, follow">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>망원 한빛공인중개사사무소 — 망원·합정·연남 매물 안내</title>
+<meta name="description" content="망원동에서 18년째 같은 자리. 유리창에 붙은 매물은 전부 직접 가본 집만 올립니다. 매매·전세·월세 매물 목록, 중개보수 안내, 동네 생활 정보.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Nanum+Pen+Script&family=Noto+Serif+KR:wght@600;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"RealEstateAgent","name":"망원 한빛공인중개사사무소","description":"망원·합정·연남 매매·전세·월세 중개. 직접 확인한 매물만 안내합니다.","telephone":"+82-2-000-0000","address":{"@type":"PostalAddress","streetAddress":"월드컵로 00, 1층","addressLocality":"마포구","addressRegion":"서울특별시","addressCountry":"KR"},"openingHours":"Mo-Sa 09:30-19:00","areaServed":["망원동","합정동","연남동","성산동"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"유리창에 붙은 매물은 실제로 있는 집인가요?","acceptedAnswer":{"@type":"Answer","text":"네. 저희는 집주인에게 직접 확인하고, 직접 가서 본 집만 전단에 올립니다. 계약이 끝나면 그날 바로 떼어냅니다."}},
+{"@type":"Question","name":"전세 계약 전에 등기부는 어떻게 확인하나요?","acceptedAnswer":{"@type":"Answer","text":"계약 당일 아침에 등기부를 다시 떼어 근저당·압류 여부를 확인하고, 잔금일에도 한 번 더 확인합니다. 확인한 등기부는 사본을 드립니다."}},
+{"@type":"Question","name":"중개보수는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"법정 상한요율 안에서 거래금액에 따라 정해지며, 계약 전에 금액을 먼저 알려드립니다. 부가가치세는 별도입니다."}},
+{"@type":"Question","name":"주말에도 집을 볼 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"토요일은 오전 9시 30분부터 오후 7시까지 엽니다. 일요일은 예약하신 분만 안내하니 전날 전화 주세요."}},
+{"@type":"Question","name":"집 내놓을 때 수수료를 미리 내야 하나요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. 계약이 성사될 때만 중개보수를 받습니다. 매물 등록과 상담은 비용이 없습니다."}},
+{"@type":"Question","name":"망원동 전세 시세는 어느 정도인가요?","acceptedAnswer":{"@type":"Answer","text":"단지와 평형, 층에 따라 차이가 커서 한 줄로 말씀드리기 어렵습니다. 최근 실거래 기록을 사무실에서 같이 보면서 설명드립니다."}}
+]}
+</script>
+<style>
+:root{
+  --board:#ddd8c9; --paper:#fffef6; --paper2:#fdf6d8; --ink:#1a1a18; --sub:#55534a;
+  --red:#c81e1e; --marker:#ffe14d; --line:#1a1a18; --grayline:#c9c4b2;
+  --stamp:#b91c1c; --input:#fff;
+}
+@media (prefers-color-scheme:dark){
+  :root{--board:#23221e;--paper:#2c2b26;--paper2:#33301f;--ink:#f2efe4;--sub:#b8b3a2;--red:#ff6b5e;--marker:#8a7a00;--line:#f2efe4;--grayline:#4a483e;--stamp:#ff8a7a;--input:#22211d}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--board);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,sans-serif;line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+background-image:radial-gradient(var(--grayline) 1px,transparent 1px);background-size:22px 22px}
+a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px 64px}
+.sheet{background:var(--paper);border:2px solid var(--line);box-shadow:6px 6px 0 rgba(0,0,0,.18);margin-top:20px;padding:clamp(22px,5vw,52px)}
+/* 상단 전단 띠 */
+.topstrip{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;align-items:center;background:var(--ink);color:var(--paper);padding:10px 16px;margin-top:16px;font-size:14px;font-weight:600}
+.topstrip .tel{font-size:20px;font-weight:900;letter-spacing:.02em}
+.topstrip a{text-decoration:none}
+/* 히어로 = 매물 전단 */
+.kicker-note{font-family:"Nanum Pen Script",cursive;font-size:26px;color:var(--red);transform:rotate(-1.5deg);display:inline-block}
+h1{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:clamp(34px,6vw,60px);line-height:1.15;margin:10px 0 18px;letter-spacing:.01em;word-break:keep-all}
+h1 .hl{background:linear-gradient(transparent 55%,var(--marker) 55%);padding:0 4px}
+h1 .circ{position:relative;white-space:nowrap}
+h1 .circ svg{position:absolute;left:-6px;right:-6px;top:-4px;width:calc(100% + 12px);height:calc(100% + 10px);overflow:visible;pointer-events:none}
+h1 .circ ellipse{fill:none;stroke:var(--red);stroke-width:3.5;stroke-linecap:round;stroke-dasharray:600;stroke-dashoffset:0;transform:rotate(-2deg);transform-origin:center}
+.lede{font-size:clamp(16px,2.4vw,19px);max-width:640px;margin:0 0 8px}
+.lede b{color:var(--red)}
+.hero-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:36px;align-items:start}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr}}
+/* 오늘 붙인 전단 */
+.flyer{border:2px solid var(--line);background:var(--paper2);padding:18px 18px 14px;transform:rotate(1.2deg);box-shadow:4px 4px 0 rgba(0,0,0,.15);position:relative}
+.flyer::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:22px;background:rgba(255,225,77,.75);transform:translateX(-50%) rotate(-2deg);border-left:1px dashed rgba(0,0,0,.2);border-right:1px dashed rgba(0,0,0,.2)}
+.flyer h2{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:24px;margin:4px 0 10px;text-align:center}
+.flyer ul{list-style:none;margin:0;padding:0}
+.flyer li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px dashed var(--grayline);font-size:15px}
+.flyer li b{color:var(--red);white-space:nowrap}
+.flyer .foot{font-family:"Nanum Pen Script",cursive;font-size:21px;color:var(--red);text-align:right;margin-top:8px}
+.btnrow{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border:2px solid var(--line);background:var(--red);color:#fff;font-weight:800;font-size:16px;text-decoration:none;box-shadow:4px 4px 0 var(--line)}
+.btn.ghost{background:var(--paper);color:var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--line)}
+.hours{margin-top:18px;font-size:15px;color:var(--sub)}
+.hours b{color:var(--ink)}
+/* 섹션 제목 = 게시판 표제 */
+.sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:3px solid var(--line);padding-bottom:10px;margin-bottom:20px}
+.sec-head h2{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:clamp(28px,4.5vw,40px);margin:0}
+.sec-head .note{font-family:"Nanum Pen Script",cursive;font-size:23px;color:var(--red)}
+/* 매물 필터: 전단 탭 */
+.tabs{display:flex;flex-wrap:wrap;gap:0;margin-bottom:0}
+.tabs button{font:inherit;font-weight:800;font-size:16px;min-height:44px;padding:8px 22px;background:var(--paper);color:var(--sub);border:2px solid var(--line);border-bottom:none;cursor:pointer;margin-right:-2px}
+.tabs button[aria-selected="true"]{background:var(--marker);color:#1a1a18;position:relative;z-index:1}
+/* 매물 목록표 */
+.tablebox{border:2px solid var(--line);overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:15px}
+thead th{background:var(--ink);color:var(--paper);text-align:left;padding:11px 14px;font-size:14px;letter-spacing:.04em}
+tbody td{padding:14px;border-top:1px solid var(--grayline);vertical-align:top}
+tbody tr:nth-child(even){background:color-mix(in srgb,var(--paper2) 45%,transparent)}
+.price{font-weight:900;color:var(--red);font-size:17px;white-space:nowrap}
+.kind{font-weight:900;white-space:nowrap}
+.kind.sale{color:var(--red)} .kind.jeonse{color:#1d6fb8} @media(prefers-color-scheme:dark){.kind.jeonse{color:#7db8e8}}
+.memo{font-family:"Nanum Pen Script",cursive;font-size:20px;color:var(--red);line-height:1.3}
+tr.done td{opacity:.55}
+.stamp{display:inline-block;border:2.5px solid var(--stamp);color:var(--stamp);font-weight:900;padding:1px 8px;transform:rotate(-6deg);font-size:14px;letter-spacing:.15em;border-radius:3px}
+@media(max-width:720px){
+  thead{display:none}
+  tbody tr{display:block;padding:12px 14px;border-top:1px solid var(--grayline)}
+  tbody td{display:block;border:none;padding:2px 0}
+  tbody td::before{content:attr(data-l) " · ";color:var(--sub);font-size:13px;font-weight:700}
+  tbody td.nolabel::before{content:""}
+}
+.legal{font-size:13.5px;color:var(--sub);margin-top:14px;border:1px dashed var(--grayline);padding:12px 14px}
+/* 동네 생활 */
+.life{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+@media(max-width:720px){.life{grid-template-columns:1fr}}
+.life div{display:flex;justify-content:space-between;gap:14px;padding:13px 2px;border-bottom:1px dotted var(--grayline)}
+.life .place{font-weight:800}
+.life .desc{color:var(--sub);font-size:14.5px;display:block;font-weight:400}
+.life .walk{font-weight:900;color:var(--red);white-space:nowrap}
+.life-note{margin-top:18px;font-size:16px;max-width:680px}
+/* 계약서 조항 */
+.clauses{border:2px solid var(--line);padding:clamp(18px,4vw,36px);background:var(--paper)}
+.clauses .doc-title{font-family:"Noto Serif KR",serif;font-weight:900;font-size:24px;text-align:center;letter-spacing:.3em;margin:0 0 6px}
+.clauses .doc-sub{text-align:center;color:var(--sub);font-size:14px;margin:0 0 24px}
+.clause{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--grayline)}
+@media(max-width:560px){.clause{grid-template-columns:1fr;gap:4px}}
+.clause h3{font-family:"Noto Serif KR",serif;font-size:17px;margin:0}
+.clause p{margin:0}
+.sign{display:flex;justify-content:flex-end;align-items:center;gap:14px;margin-top:22px;font-family:"Noto Serif KR",serif}
+.seal{width:64px;height:64px;border:3px solid var(--stamp);border-radius:50%;color:var(--stamp);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;transform:rotate(-8deg);text-align:center;line-height:1.25}
+/* 보수표 + 계산기 */
+.fee-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:start}
+@media(max-width:820px){.fee-grid{grid-template-columns:1fr}}
+.fee-table td,.fee-table th{padding:10px 12px}
+.calc{border:2px solid var(--line);background:var(--paper2);padding:20px}
+.calc h3{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:22px;margin:0 0 14px}
+.calc label{display:block;font-weight:800;font-size:14px;margin:14px 0 6px}
+.calc select,.calc input{width:100%;font:inherit;font-size:17px;padding:11px 12px;border:2px solid var(--line);background:var(--input);color:var(--ink);min-height:48px;border-radius:0}
+.calc .result{margin-top:18px;border-top:2px dashed var(--grayline);padding-top:14px;font-size:15px}
+.calc .result b{font-size:26px;color:var(--red)}
+/* 대표 소개: 등기부 양식 */
+.registry{border:2px solid var(--line)}
+.registry table td:first-child{background:color-mix(in srgb,var(--paper2) 60%,transparent);font-weight:800;width:170px;white-space:nowrap}
+@media(max-width:720px){.registry tbody td{display:table-cell}.registry tbody tr{display:table-row;padding:0}.registry td::before{content:""!important}}
+.intro-letter{font-size:17px;max-width:720px}
+.intro-letter p{margin:0 0 14px}
+/* FAQ */
+details{border-bottom:1px solid var(--grayline)}
+details summary{cursor:pointer;font-weight:800;font-size:17px;padding:17px 4px;list-style:none;display:flex;gap:10px;align-items:baseline;min-height:44px}
+details summary::-webkit-details-marker{display:none}
+details summary::before{content:"Q";font-family:"Black Han Sans",sans-serif;color:var(--red);font-size:20px}
+details .a{padding:0 4px 18px 34px;color:var(--sub);max-width:760px}
+/* 상담 신청서 */
+.form-sheet{border:2px solid var(--line);padding:clamp(18px,4vw,36px)}
+.form-sheet .doc-title{font-family:"Noto Serif KR",serif;font-weight:900;font-size:24px;text-align:center;letter-spacing:.25em;margin:0 0 24px}
+.frow{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--grayline)}
+@media(max-width:560px){.frow{grid-template-columns:1fr;gap:6px}}
+.frow label{font-weight:800}
+.frow input,.frow select,.frow textarea{font:inherit;width:100%;padding:11px 12px;border:1.5px solid var(--grayline);background:var(--input);color:var(--ink);min-height:48px;border-radius:0}
+.frow textarea{min-height:84px;resize:vertical}
+#formOut{display:none;margin-top:20px;border:2px dashed var(--red);padding:16px;font-size:15px;white-space:pre-wrap}
+footer{margin-top:28px;font-size:13.5px;color:var(--sub);line-height:1.8}
+footer .demo{border:1.5px solid var(--sub);padding:10px 14px;margin-bottom:14px;color:var(--ink);font-weight:700}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* 매물 카드: 사진 중심 (실제 중개 사이트 문법) */
+.tabs{margin-bottom:18px}
+.tabs button{border-bottom:2px solid var(--line)}
+.listing-meta{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between;align-items:baseline;margin-bottom:14px;font-size:15px}
+.listing-meta b{font-size:18px}
+.listing-meta .asof{color:var(--sub)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}}
+.listing-card{border:2px solid var(--line);background:var(--paper);display:flex;flex-direction:column;overflow:hidden}
+.photo{position:relative;aspect-ratio:4/3;overflow:hidden;background:#ccc}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;top:10px;left:10px;color:#fff;font-weight:900;font-size:14px;padding:3px 12px;letter-spacing:.05em}
+.badge.sale{background:var(--red)} .badge.jeonse{background:#1d6fb8} .badge.monthly{background:#1e7a46}
+.photo .pricebar{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff;font-weight:900;font-size:24px;line-height:1.2}
+.photo .pricebar small{font-size:14px;font-weight:700}
+.card-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card-body h3{margin:0;font-size:17px;line-height:1.4}
+.spec{color:var(--sub);font-size:14.5px}
+.card-body .memo{font-size:20px}
+.card-btns{display:flex;gap:8px;margin-top:auto;padding-top:10px}
+.card-btns a{flex:1;text-align:center;text-decoration:none;font-weight:800;font-size:15px;min-height:44px;display:flex;align-items:center;justify-content:center;border:2px solid var(--line)}
+.card-btns .call{background:var(--red);color:#fff}
+.card-btns .sms{background:var(--paper);color:var(--ink)}
+.listing-card.done{opacity:.62}
+.listing-card.done .photo img{filter:grayscale(1)}
+.listing-card.done .stamp{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%) rotate(-8deg);background:rgba(255,255,255,.85);font-size:20px;padding:4px 16px}
+/* 대표 프로필 */
+.profile{display:grid;grid-template-columns:260px 1fr;gap:32px;align-items:start}
+@media(max-width:640px){.profile{grid-template-columns:1fr}}
+.profile img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border:2px solid var(--line);display:block}
+.profile h3{font-size:26px;margin:0 0 4px}
+.profile .role{color:var(--red);font-weight:800;margin:0 0 16px}
+.profile dl{margin:0;display:grid;grid-template-columns:110px 1fr;gap:8px 14px;font-size:15.5px}
+.profile dt{font-weight:800;color:var(--sub)} .profile dd{margin:0}
+/* 모바일 하단 고정 전화 바 */
+.callbar{display:none}
+@media(max-width:720px){
+  body{padding-bottom:calc(64px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--paper);border-top:2px solid var(--line);padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  .callbar a{flex:1;text-align:center;text-decoration:none;font-weight:900;font-size:17px;min-height:56px;display:flex;align-items:center;justify-content:center}
+  .callbar .call{background:var(--red);color:#fff}
+  .callbar .sms{color:var(--ink)}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topstrip">
+    <span>망원 한빛공인중개사사무소 · 등록번호 제11440-0000-00000호</span>
+    <a class="tel" href="tel:020000000">☎ 02-000-0000</a>
+  </div>
+
+  <!-- 전단 히어로 -->
+  <section class="sheet">
+    <div class="hero-grid">
+      <div>
+        <span class="kicker-note">망원시장 골목 끝, 파란 간판집입니다 ↓</span>
+        <h1>유리창에 붙은 매물은<br><span class="hl">전부 직접 가본 집</span>만<br><span class="circ">올립니다<svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="100" cy="30" rx="96" ry="26"/></svg></span></h1>
+        <p class="lede">망원동에서 <b>18년째 같은 자리</b>에서 중개하고 있습니다. 사진만 보고 올리는 매물은 없습니다. 수도 틀어보고, 낮에 해 들어오는지 보고, 밤에 골목 소음까지 듣고 나서 전단에 붙입니다.</p>
+        <p class="lede">그래서 매물 수는 적습니다. 대신 전화하시면 <b>그 집 얘기를 바로</b> 해드릴 수 있습니다.</p>
+        <div class="btnrow">
+          <a class="btn" href="#listings">지금 나온 매물 보기</a>
+          <a class="btn ghost" href="tel:020000000">☎ 02-000-0000 전화 상담</a>
+          <a class="btn ghost" href="#consult">상담 신청서 쓰기</a>
+        </div>
+        <p class="hours"><b>월–토</b> 오전 9:30 – 오후 7:00 · <b>일요일</b> 예약 안내만 · 서울 마포구 월드컵로 00, 1층 (망원역 2번 출구에서 도보 7분)</p>
+        <p class="hours"><b>등록 매물 12건</b> · 취급 지역 망원·합정·연남·성산 · 같은 자리 18년</p>
+      </div>
+      <aside class="flyer" aria-label="이번 주 새로 붙인 매물">
+        <h2>이번 주 새로 붙였습니다</h2>
+        <ul>
+          <li><span>망원 한강타운 24평 · 12층 남향</span><b>매매 9억 8천</b></li>
+          <li><span>합정역 도보 5분 오피스텔 · 풀옵션</span><b>보증금 1,000/월 70</b></li>
+          <li><span>연남동 주택 2층 · 테라스 있음</span><b>전세 4억 2천</b></li>
+          <li><span>성산 시영 18평 · 올수리 완료</span><b>전세 3억 6천</b></li>
+        </ul>
+        <p class="foot">— 계약되면 바로 뗍니다. 박 대표</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 매물 목록: 사진 카드 -->
+  <section class="sheet" id="listings">
+    <div class="sec-head"><h2>매물 목록</h2><span class="note">가격은 집주인과 마지막으로 확인한 금액입니다</span></div>
+    <div class="listing-meta"><span>등록 매물 <b>12건</b> (계약 완료 1건 포함)</span><span class="asof">2026년 12월 23일 기준 · 매물 사진은 현장에서 직접 촬영한 실사진만 올립니다</span></div>
+    <div class="tabs" role="tablist" aria-label="거래 종류">
+      <button role="tab" aria-selected="true" data-filter="all">전체</button>
+      <button role="tab" aria-selected="false" data-filter="sale">매매</button>
+      <button role="tab" aria-selected="false" data-filter="jeonse">전세</button>
+      <button role="tab" aria-selected="false" data-filter="monthly">월세</button>
+    </div>
+    <div class="cards">
+        <article class="listing-card" data-kind="sale">
+          <div class="photo"><img src="img/01.webp" alt="망원 한강타운 24평 실내 사진" loading="lazy" style="object-position:center"><span class="badge sale">매매</span><div class="pricebar">9억 8,000</div></div>
+          <div class="card-body">
+            <h3>망원 한강타운 24평</h3>
+            <p class="spec">전용 59㎡ · 방 3 · 10층대/15층 · 남향 · 즉시 입주<br>등록일 12월 22일</p>
+            <p class="memo">거실에서 한강이 살짝 보임. 샷시는 3년 전 교체.</p>
+            <div class="card-btns"><a class="call" href="tel:020000000">☎ 전화 문의</a><a class="sms" href="sms:020000000">문자 문의</a></div>
+          </div>
+        </article>
+        <article class="listing-card" data-kind="sale">
+          <div class="photo"><img src="img/01.webp" alt="합정 메세나폴리스 인근 주상복합 33평 실내 사진" loading="lazy" style="object-position:right center"><span class="badge sale">매매</span><div class="pricebar">16억 5,000</div></div>
+          <div class="card-body">
+            <h3>합정 메세나폴리스 인근 주상복합 33평</h3>
+            <p class="spec">전용 84㎡ · 방 3 · 20층대/32층 · 동남향 · 협의 입주<br>등록일 12월 21일</p>
+            <p class="memo">관리비가 월 28만 원쯤 나옴. 먼저 말씀드립니다.</p>
+            <div class="card-btns"><a class="call" href="tel:020000000">☎ 전화 문의</a><a class="sms" href="sms:020000000">문자 문의</a></div>
+          </div>
+        </article>
+        <article class="listing-card" data-kind="jeonse">
+          <div class="photo"><img src="img/02.webp" alt="연남동 주택 2층 21평 실내 사진" loading="lazy" style="object-position:center"><span class="badge jeonse">전세</span><div class="pricebar">4억 2,000</div></div>
+          <div class="card-body">
+            <h3>연남동 주택 2층 21평</h3>
+            <p class="spec">전용 69㎡ · 방 2 · 테라스 · 남서향 · 다음 달 중순 입주<br>등록일 12월 22일</p>
+            <p class="memo">집주인이 1층에 사심. 수리는 빠르나 사생활은 감안하세요.</p>
+            <div class="card-btns"><a class="call" href="tel:020000000">☎ 전화 문의</a><a class="sms" href="sms:020000000">문자 문의</a></div>
+          </div>
+        </article>
+        <article class="listing-card" data-kind="monthly">
+          <div class="photo"><img src="img/03.webp" alt="합정역 도보 5분 오피스텔 9평 실내 사진" loading="lazy" style="object-position:center"><span class="badge monthly">월세</span><div class="pricebar">보증금 1,000 / 월 70</div></div>
+          <div class="card-body">
+            <h3>합정역 도보 5분 오피스텔 9평</h3>
+            <p class="spec">전용 29㎡ · 풀옵션 분리형 · 8층대 · 서향 · 즉시 입주<br>등록일 12월 22일</p>
+            <p class="memo">서향이라 여름 오후엔 덥습니다. 에어컨은 새것. 관리비 8만 원 별도.</p>
+            <div class="card-btns"><a class="call" href="tel:020000000">☎ 전화 문의</a><a class="sms" href="sms:020000000">문자 문의</a></div>
+          </div>
+        </article>
+        <article class="listing-card" data-kind="jeonse">
+          <div class="photo"><img src="img/01.webp" alt="성산 시영아파트 18평 실내 사진" loading="lazy" style="object-position:left center"><span class="badge jeonse">전세</span><div class="pricebar">3억 6,000</div></div>
+          <div class="card-body">
+            <h3>성산 시영아파트 18평</h3>
+            <p class="spec">전용 49㎡ · 방 2 · 5층대/5층 · 남향 · 즉시 입주<br>등록일 12월 20일</p>
+            <p class="memo">도배·장판·싱크대 새로 함. 엘리베이터는 없음.</p>
+            <div class="card-btns"><a class="call" href="tel:020000000">☎ 전화 문의</a><a class="sms" href="sms:020000000">문자 문의</a></div>
+          </div>
+        </article>
+        <article class="listing-card" data-kind="sale">
+          <div class="photo"><img src="img/01.webp" alt="성산 시영아파트 18평 실내 사진" loading="lazy" style="object-position:center top"><span class="badge sale">매매</span><div class="pricebar">7억 2,000</div></div>
+          <div class="card-body">
+            <h3>성산 시영아파트 18평</h3>
+            <p class="spec">전용 49㎡ · 방 2 · 3층대/5층 · 남향 · 세입자 거주 중<br>등록일 12월 19일</p>
+            <p class="memo">전세 끼고 사는 조건. 수익률은 상담 때 계산해 드림.</p>
+            <div class="card-btns"><a class="call" href="tel:020000000">☎ 전화 문의</a><a class="sms" href="sms:020000000">문자 문의</a></div>
+          </div>
+        </article>
+        <article class="listing-card" data-kind="monthly">
+          <div class="photo"><img src="img/03.webp" alt="망원시장 인근 원룸 7평 실내 사진" loading="lazy" style="object-position:left center"><span class="badge monthly">월세</span><div class="pricebar">보증금 500 / 월 55</div></div>
+          <div class="card-body">
+            <h3>망원시장 인근 원룸 7평</h3>
+            <p class="spec">전용 23㎡ · 풀옵션 · 3층 · 동향 · 즉시 입주<br>등록일 12월 21일</p>
+            <p class="memo">시장 골목이라 장보기는 편함. 주말 낮엔 골목이 붐빕니다.</p>
+            <div class="card-btns"><a class="call" href="tel:020000000">☎ 전화 문의</a><a class="sms" href="sms:020000000">문자 문의</a></div>
+          </div>
+        </article>
+        <article class="listing-card" data-kind="sale">
+          <div class="photo"><img src="img/02.webp" alt="연남동 빌라 3층 26평 실내 사진" loading="lazy" style="object-position:right center"><span class="badge sale">매매</span><div class="pricebar">8억 9,000</div></div>
+          <div class="card-body">
+            <h3>연남동 빌라 3층 26평</h3>
+            <p class="spec">전용 72㎡ · 방 3 · 옥상 사용 가능 · 남서향<br>등록일 12월 18일</p>
+            <p class="memo">주차 1대 지정. 경의선숲길 도보 5분.</p>
+            <div class="card-btns"><a class="call" href="tel:020000000">☎ 전화 문의</a><a class="sms" href="sms:020000000">문자 문의</a></div>
+          </div>
+        </article>
+        <article class="listing-card" data-kind="jeonse">
+          <div class="photo"><img src="img/02.webp" alt="망원동 빌라 투룸 16평 실내 사진" loading="lazy" style="object-position:left center"><span class="badge jeonse">전세</span><div class="pricebar">3억 1,000</div></div>
+          <div class="card-body">
+            <h3>망원동 빌라 투룸 16평</h3>
+            <p class="spec">전용 44㎡ · 방 2 · 2층 · 남향 · 협의 입주<br>등록일 12월 17일</p>
+            <p class="memo">반지하 아님. 곰팡이 흔적 없어서 올렸습니다.</p>
+            <div class="card-btns"><a class="call" href="tel:020000000">☎ 전화 문의</a><a class="sms" href="sms:020000000">문자 문의</a></div>
+          </div>
+        </article>
+        <article class="listing-card" data-kind="monthly">
+          <div class="photo"><img src="img/02.webp" alt="연남동 투룸 14평 실내 사진" loading="lazy" style="object-position:center bottom"><span class="badge monthly">월세</span><div class="pricebar">보증금 2,000 / 월 95</div></div>
+          <div class="card-body">
+            <h3>연남동 투룸 14평</h3>
+            <p class="spec">전용 40㎡ · 방 2 · 4층 · 남동향 · 다음 달 입주<br>등록일 12월 19일</p>
+            <p class="memo">신혼·룸메이트 문의 많은 집. 관리비 5만 원.</p>
+            <div class="card-btns"><a class="call" href="tel:020000000">☎ 전화 문의</a><a class="sms" href="sms:020000000">문자 문의</a></div>
+          </div>
+        </article>
+        <article class="listing-card" data-kind="jeonse">
+          <div class="photo"><img src="img/03.webp" alt="합정동 오피스텔 12평 실내 사진" loading="lazy" style="object-position:right center"><span class="badge jeonse">전세</span><div class="pricebar">2억 4,000</div></div>
+          <div class="card-body">
+            <h3>합정동 오피스텔 12평</h3>
+            <p class="spec">전용 33㎡ · 분리형 · 10층대 · 북서향 · 즉시 입주<br>등록일 12월 16일</p>
+            <p class="memo">전세보증보험 가입 가능 여부 확인해 둔 집.</p>
+            <div class="card-btns"><a class="call" href="tel:020000000">☎ 전화 문의</a><a class="sms" href="sms:020000000">문자 문의</a></div>
+          </div>
+        </article>
+        <article class="listing-card done" data-kind="monthly">
+          <div class="photo"><img src="img/02.webp" alt="망원동 빌라 투룸 14평 실내 사진" loading="lazy" style="object-position:center"><span class="badge monthly">월세</span><span class="stamp">계약 완료</span><div class="pricebar">보증금 2,000 / 월 85</div></div>
+          <div class="card-body">
+            <h3>망원동 빌라 투룸 14평</h3>
+            <p class="spec">전용 40㎡ · 방 2 · 3층 · 동향<br>등록일 12월 10일</p>
+            <p class="memo">계약이 끝나 전단은 떼었습니다. 비슷한 집 나오면 연락드립니다.</p>
+            <div class="card-btns"><a class="call" href="tel:020000000">☎ 전화 문의</a><a class="sms" href="sms:020000000">문자 문의</a></div>
+          </div>
+        </article>
+    </div>
+    <p class="legal">위 매물은 상담 시점의 확인 금액이며, 집주인 사정에 따라 가격이 바뀌거나 거래가 종료될 수 있습니다. 정확한 동·호수는 개인정보 보호를 위해 공개하지 않고 층 구간으로만 표기하며, 상담 시 안내드립니다. 계약 전 등기부와 건축물대장을 함께 확인해 드립니다. 표시·광고와 실제가 다르면 계약하지 않으셔도 됩니다 — 그게 저희 원칙입니다.</p>
+  </section>
+
+  <!-- 동네 생활 정보 -->
+  <section class="sheet">
+    <div class="sec-head"><h2>이 동네, 살아보면</h2><span class="note">지도 앱 시간 말고, 제 걸음으로 잰 시간입니다</span></div>
+    <div class="life">
+      <div><span class="place">망원역 6호선<span class="desc">2번 출구 기준. 비 오는 날은 2분 더 잡으세요</span></span><span class="walk">도보 7분</span></div>
+      <div><span class="place">망원시장<span class="desc">오후 4시쯤 가면 떨이 반찬이 나옵니다</span></span><span class="walk">도보 4분</span></div>
+      <div><span class="place">망원초등학교<span class="desc">큰길 건너지 않고 골목으로만 갑니다</span></span><span class="walk">도보 6분</span></div>
+      <div><span class="place">한강 망원지구<span class="desc">자전거 타고 가면 5분, 걸으면 12분</span></span><span class="walk">도보 12분</span></div>
+      <div><span class="place">합정역 2·6호선<span class="desc">홍대 방면 버스도 월드컵로에서 바로 탑니다</span></span><span class="walk">도보 14분</span></div>
+      <div><span class="place">연남동 경의선숲길<span class="desc">주말엔 사람 많습니다. 평일 아침이 좋습니다</span></span><span class="walk">도보 16분</span></div>
+    </div>
+    <p class="life-note">단점도 말씀드립니다. 시장 골목 쪽은 <b>주말 낮에 차가 밀리고</b>, 월드컵로 변은 밤에 버스 소리가 들립니다. 조용한 집을 찾으시면 대로변 매물은 처음부터 빼고 보여드립니다.</p>
+  </section>
+
+  <!-- 거래 약속: 계약서 조항 문법 -->
+  <section class="sheet">
+    <div class="clauses">
+      <p class="doc-title">거래 약속</p>
+      <p class="doc-sub">계약서에 적기 전에, 저희가 먼저 지키는 것들</p>
+      <div class="clause"><h3>제1조 (확인)</h3><p>계약 당일 아침 등기부를 다시 떼어 근저당·압류를 확인합니다. 잔금일에도 한 번 더 확인하고, 확인한 등기부 사본을 드립니다.</p></div>
+      <div class="clause"><h3>제2조 (고지)</h3><p>누수 이력, 관리비, 주차 사정처럼 살면서 불편할 것은 계약 전에 먼저 말씀드립니다. 나중에 아는 것보다 지금 아는 게 낫습니다.</p></div>
+      <div class="clause"><h3>제3조 (가격)</h3><p>최근 실거래 기록을 같이 보면서 가격을 설명드립니다. 집주인 희망가와 실거래가가 다르면, 다르다고 말씀드립니다.</p></div>
+      <div class="clause"><h3>제4조 (보수)</h3><p>중개보수는 계약 전에 금액을 확정해 알려드립니다. 계약이 성사되지 않으면 받지 않습니다.</p></div>
+      <div class="sign"><span>망원 한빛공인중개사사무소 대표 박정순</span><span class="seal">한빛<br>중개</span></div>
+    </div>
+  </section>
+
+  <!-- 중개보수 -->
+  <section class="sheet">
+    <div class="sec-head"><h2>중개보수 안내</h2><span class="note">법정 상한요율 기준, 부가세 별도입니다</span></div>
+    <div class="fee-grid">
+      <div class="tablebox">
+        <table class="fee-table">
+          <thead><tr><th>거래</th><th>거래금액</th><th>상한요율</th></tr></thead>
+          <tbody>
+            <tr><td data-l="거래"><b>매매</b></td><td data-l="금액">5천만 원 미만</td><td data-l="요율">0.6% (상한 25만 원)</td></tr>
+            <tr><td data-l="거래"><b>매매</b></td><td data-l="금액">5천만 원 이상 ~ 2억 원 미만</td><td data-l="요율">0.5% (상한 80만 원)</td></tr>
+            <tr><td data-l="거래"><b>매매</b></td><td data-l="금액">2억 원 이상 ~ 9억 원 미만</td><td data-l="요율">0.4%</td></tr>
+            <tr><td data-l="거래"><b>매매</b></td><td data-l="금액">9억 원 이상 ~ 12억 원 미만</td><td data-l="요율">0.5%</td></tr>
+            <tr><td data-l="거래"><b>매매</b></td><td data-l="금액">12억 원 이상 ~ 15억 원 미만</td><td data-l="요율">0.6%</td></tr>
+            <tr><td data-l="거래"><b>매매</b></td><td data-l="금액">15억 원 이상</td><td data-l="요율">0.7%</td></tr>
+            <tr><td data-l="거래"><b>전세·월세</b></td><td data-l="금액">5천만 원 미만</td><td data-l="요율">0.5% (상한 20만 원)</td></tr>
+            <tr><td data-l="거래"><b>전세·월세</b></td><td data-l="금액">5천만 원 이상 ~ 1억 원 미만</td><td data-l="요율">0.4% (상한 30만 원)</td></tr>
+            <tr><td data-l="거래"><b>전세·월세</b></td><td data-l="금액">1억 원 이상 ~ 6억 원 미만</td><td data-l="요율">0.3%</td></tr>
+            <tr><td data-l="거래"><b>전세·월세</b></td><td data-l="금액">6억 원 이상 ~ 12억 원 미만</td><td data-l="요율">0.4%</td></tr>
+            <tr><td data-l="거래"><b>전세·월세</b></td><td data-l="금액">12억 원 이상 ~ 15억 원 미만</td><td data-l="요율">0.5%</td></tr>
+            <tr><td data-l="거래"><b>전세·월세</b></td><td data-l="금액">15억 원 이상</td><td data-l="요율">0.6%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="calc">
+        <h3>내 거래는 얼마쯤 나올까요?</h3>
+        <label for="feeKind">거래 종류</label>
+        <select id="feeKind"><option value="sale">매매</option><option value="lease">전세·월세(보증금 기준)</option></select>
+        <label for="feeAmt">거래금액 (만 원)</label>
+        <input id="feeAmt" type="number" inputmode="numeric" placeholder="예: 98000" min="0">
+        <div class="result" id="feeOut">금액을 넣으면 상한 기준 보수를 계산해 드립니다.</div>
+      </div>
+    </div>
+    <p class="legal">월세는 보증금 + (월세 × 100)으로 환산한 금액이 기준이며, 환산액이 5천만 원 미만이면 보증금 + (월세 × 70)으로 계산합니다. 실제 보수는 상한 안에서 협의해 계약 전에 확정합니다.</p>
+  </section>
+
+  <!-- 대표 소개 -->
+  <section class="sheet">
+    <div class="sec-head"><h2>대표 소개</h2><span class="note">자격증은 사무실 벽에 걸려 있습니다</span></div>
+    <div class="profile">
+      <img src="img/04.webp" alt="사무실에서 찍은 박정순 대표 사진" loading="lazy">
+      <div>
+        <h3>박정순</h3>
+        <p class="role">망원 한빛공인중개사사무소 대표 · 공인중개사</p>
+        <p class="intro-letter">망원시장 골목 끝 파란 간판집에서 18년째 일하고 있습니다. 큰 사무소처럼 매물이 많지는 않습니다. 대신 한 집 한 집 사정을 알고 있습니다. 집을 내놓으실 때도, 구하실 때도 먼저 전화 한 통 주세요.</p>
+        <dl>
+          <dt>등록번호</dt><dd>제11440-0000-00000호 (마포구청 등록)</dd>
+          <dt>취급 지역</dt><dd>망원동 · 합정동 · 연남동 · 성산동</dd>
+          <dt>소재지</dt><dd>서울특별시 마포구 월드컵로 00, 1층</dd>
+          <dt>전화</dt><dd><a href="tel:020000000">02-000-0000</a> · 월–토 09:30–19:00</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sheet">
+    <div class="sec-head"><h2>자주 묻는 질문</h2><span class="note">전화로 가장 많이 받는 질문들입니다</span></div>
+    <details><summary>유리창에 붙은 매물은 실제로 있는 집인가요?</summary><p class="a">네. 집주인에게 직접 확인하고, 직접 가서 본 집만 전단에 올립니다. 계약이 끝나면 그날 바로 떼어냅니다. 헛걸음하시게 하면 그다음부터 저희를 안 믿으실 테니까요.</p></details>
+    <details><summary>전세 계약 전에 등기부는 어떻게 확인하나요?</summary><p class="a">계약 당일 아침에 등기부를 다시 떼어 근저당·압류 여부를 확인하고, 잔금일에도 한 번 더 확인합니다. 확인한 등기부는 사본을 드리니 보관해 두세요. 전세보증보험 가입 가능 여부도 같이 봐드립니다.</p></details>
+    <details><summary>중개보수는 얼마인가요?</summary><p class="a">법정 상한요율 안에서 거래금액에 따라 정해지며, 계약 전에 금액을 먼저 알려드립니다. 위쪽 계산기로 대략적인 금액을 확인하실 수 있습니다. 부가가치세는 별도입니다.</p></details>
+    <details><summary>주말에도 집을 볼 수 있나요?</summary><p class="a">토요일은 오전 9시 30분부터 오후 7시까지 엽니다. 일요일은 예약하신 분만 안내하니 전날 전화 주세요. 세입자가 사는 집은 하루 전에 양해를 구해야 합니다.</p></details>
+    <details><summary>집을 내놓을 때 수수료를 미리 내야 하나요?</summary><p class="a">아닙니다. 계약이 성사될 때만 중개보수를 받습니다. 매물 등록과 상담, 실거래가 확인은 비용이 없습니다.</p></details>
+    <details><summary>망원동 전세 시세는 어느 정도인가요?</summary><p class="a">단지와 평형, 층에 따라 차이가 커서 한 줄로 말씀드리기 어렵습니다. 사무실에 오시면 최근 실거래 기록을 같이 보면서, 찾으시는 조건에 맞는 범위를 설명드립니다.</p></details>
+  </section>
+
+  <!-- 상담 신청서 -->
+  <section class="sheet" id="consult">
+    <div class="form-sheet">
+      <p class="doc-title">상담 신청서</p>
+      <form id="consultForm">
+        <div class="frow"><label for="fName">성함</label><input id="fName" required placeholder="예: 김민준"></div>
+        <div class="frow"><label for="fPhone">연락처</label><input id="fPhone" type="tel" required placeholder="010-0000-0000"></div>
+        <div class="frow"><label for="fKind">찾으시는 거래</label>
+          <select id="fKind"><option>매매로 집을 구합니다</option><option>전세로 집을 구합니다</option><option>월세로 집을 구합니다</option><option>집을 내놓고 싶습니다</option><option>시세만 먼저 알고 싶습니다</option></select></div>
+        <div class="frow"><label for="fMemo">희망 조건</label><textarea id="fMemo" placeholder="예: 망원역 도보 10분 안쪽, 방 2개 이상, 전세 4억 안쪽으로 보고 있습니다."></textarea></div>
+        <div class="btnrow"><button class="btn" type="submit">신청 내용 정리하기</button>
+        <a class="btn ghost" href="tel:020000000">전화가 빠릅니다 · 02-000-0000</a></div>
+      </form>
+      <div id="formOut" role="status"></div>
+    </div>
+  </section>
+
+  <footer>
+    <p class="demo">이 페이지는 홈페이지 제작 포트폴리오용 가상 업체 데모입니다. 상호·매물·가격·연락처는 모두 예시이며 실제 거래 대상이 아닙니다.</p>
+    <p>망원 한빛공인중개사사무소 · 대표 박정순 · 등록번호 제11440-0000-00000호<br>
+    서울특별시 마포구 월드컵로 00, 1층 · 전화 02-000-0000 · 월–토 09:30–19:00 (일요일 예약 안내)</p>
+  </footer>
+</div>
+
+<nav class="callbar" aria-label="빠른 상담">
+  <a class="call" href="tel:020000000">☎ 전화 상담 02-000-0000</a>
+  <a class="sms" href="sms:020000000">문자 문의</a>
+</nav>
+<script>
+// 매물 필터
+var tabs=document.querySelectorAll('.tabs button');
+tabs.forEach(function(btn){
+  btn.addEventListener('click',function(){
+    tabs.forEach(function(b){b.setAttribute('aria-selected','false')});
+    btn.setAttribute('aria-selected','true');
+    var f=btn.getAttribute('data-filter');
+    document.querySelectorAll('.listing-card').forEach(function(row){
+      row.style.display=(f==='all'||row.getAttribute('data-kind')===f)?'':'none';
+    });
+  });
+});
+// 중개보수 계산 (법정 상한요율)
+function feeRate(kind,amt){ // amt: 만원
+  if(kind==='sale'){
+    if(amt<5000)return{rate:.006,cap:25};
+    if(amt<20000)return{rate:.005,cap:80};
+    if(amt<90000)return{rate:.004};
+    if(amt<120000)return{rate:.005};
+    if(amt<150000)return{rate:.006};
+    return{rate:.007};
+  }
+  if(amt<5000)return{rate:.005,cap:20};
+  if(amt<10000)return{rate:.004,cap:30};
+  if(amt<60000)return{rate:.003};
+  if(amt<120000)return{rate:.004};
+  if(amt<150000)return{rate:.005};
+  return{rate:.006};
+}
+function calcFee(){
+  var kind=document.getElementById('feeKind').value;
+  var amt=parseFloat(document.getElementById('feeAmt').value);
+  var out=document.getElementById('feeOut');
+  if(!amt||amt<=0){out.textContent='금액을 넣으면 상한 기준 보수를 계산해 드립니다.';return;}
+  var r=feeRate(kind,amt);
+  var fee=amt*r.rate;
+  if(r.cap&&fee>r.cap)fee=r.cap;
+  var vat=fee*1.1;
+  out.innerHTML='상한요율 '+(r.rate*100).toFixed(1)+'% 기준<br>중개보수 상한 <b>'+Math.round(fee).toLocaleString()+'만 원</b><br>부가세 포함 약 '+Math.round(vat).toLocaleString()+'만 원 (협의 가능)';
+}
+document.getElementById('feeKind').addEventListener('change',calcFee);
+document.getElementById('feeAmt').addEventListener('input',calcFee);
+// 상담 신청서 정리
+document.getElementById('consultForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var name=document.getElementById('fName').value.trim();
+  var phone=document.getElementById('fPhone').value.trim();
+  var kind=document.getElementById('fKind').value;
+  var memo=document.getElementById('fMemo').value.trim();
+  var out=document.getElementById('formOut');
+  out.style.display='block';
+  out.textContent=name+'님, 신청 내용이 정리됐습니다.\n· 연락처: '+phone+'\n· 상담 내용: '+kind+(memo?'\n· 희망 조건: '+memo:'')+'\n\n전화(02-000-0000)로 이 내용을 말씀해 주시면 바로 상담이 시작됩니다. 영업시간(월–토 09:30–19:00) 안에 연락 주세요.';
+  out.scrollIntoView({behavior:'smooth',block:'center'});
+});
+</script>
+</body>
+</html>

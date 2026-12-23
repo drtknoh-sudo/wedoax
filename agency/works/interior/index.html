@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, follow">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>도면대로 인테리어 — 견적서에 없는 돈은 받지 않습니다</title>
+<meta name="description" content="목수 출신 대표가 직접 시공하는 주거 인테리어. 평형별 견적 범위, 공사 일정표, 현장 일지를 그대로 공개합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;600&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"도면대로 인테리어","description":"목수 출신 대표가 직접 시공하는 주거 인테리어 업체. 계약 전 도면과 자재 목록을 확정하고, 견적서에 없는 추가금은 받지 않습니다.","telephone":"+82-2-000-0000","address":{"@type":"PostalAddress","streetAddress":"연남로 00길 00, 1층","addressLocality":"마포구","addressRegion":"서울특별시","addressCountry":"KR"},"openingHours":"Mo-Sa 09:00-19:00","priceRange":"₩₩₩"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"32평 아파트 전체 리모델링 비용은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"욕실 1곳, 샷시 교체를 제외한 전체 리모델링 기준 3,800만~4,600만 원입니다. 자재 등급과 철거 범위에 따라 달라지며, 실측 후 항목별 견적서로 확정합니다."}},
+{"@type":"Question","name":"공사 중 추가금이 발생하는 경우는 언제인가요?","acceptedAnswer":{"@type":"Answer","text":"철거 후 발견되는 배관·전기 노후처럼 계약 전 확인이 불가능한 경우뿐입니다. 발생 시 사진과 비용을 먼저 보여드리고, 동의 없이는 진행하지 않습니다."}},
+{"@type":"Question","name":"공사 기간은 얼마나 걸리나요?","acceptedAnswer":{"@type":"Answer","text":"32평 전체 리모델링 기준 평일 18~21일입니다. 계약 시 공정별 일정표를 드리고, 지연 사유가 생기면 그날 바로 알려드립니다."}},
+{"@type":"Question","name":"살면서 공사할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"도배·장판 같은 부분 공사는 가능하지만, 욕실과 주방이 포함되면 거주 중 공사를 권하지 않습니다. 먼지와 단수 일정 때문입니다."}},
+{"@type":"Question","name":"하자보수는 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"시공 하자는 준공 후 2년간 무상 보수합니다. 자재 자체 결함은 제조사 보증 기간을 따르며, 접수 후 3일 안에 방문 일정을 잡습니다."}},
+{"@type":"Question","name":"상담과 실측은 무료인가요?","acceptedAnswer":{"@type":"Answer","text":"전화 상담과 첫 실측, 항목별 견적서 작성까지 무료입니다. 계약하지 않으셔도 견적서는 그대로 가져가셔도 됩니다."}}
+]}
+</script>
+<style>
+:root{
+  --paper:#f7f5ef; --paper2:#fffdf7; --ink:#1c2733; --ink2:#54626f;
+  --blue:#1d4066; --blue2:#16324f; --line:#c9c2b2; --red:#b3402e;
+  --hl:#f3d34a; --grid:rgba(29,64,102,.07);
+}
+@media (prefers-color-scheme: dark){
+  :root{--paper:#141a21;--paper2:#1a222c;--ink:#e8e4d8;--ink2:#9aa7b4;--line:#39434e;--grid:rgba(140,180,220,.06);--hl:#8a7420}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans KR",sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.mono{font-family:"IBM Plex Mono",monospace}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+button,input,select,summary{min-height:40px;font:inherit}
+
+/* 상단 바 */
+.topbar{border-bottom:2px solid var(--ink);background:var(--paper)}
+.topbar .wrap{display:flex;align-items:center;gap:14px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:20px;letter-spacing:-.02em}
+.logo span{color:var(--red)}
+.topbar nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+.topbar nav a{text-decoration:none;font-size:14px;font-weight:500;padding:9px 10px}
+.topbar nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.demo-tag{font-size:11px;border:1px dashed var(--ink2);color:var(--ink2);padding:2px 7px;transform:rotate(-1.5deg)}
+
+/* 히어로: 청사진 */
+.hero{background:var(--blue2);color:#eaf1f8;position:relative;overflow:hidden;
+ background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+ background-size:28px 28px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;padding-top:56px;padding-bottom:48px;align-items:center}
+.hero .sheet{font-family:"IBM Plex Mono",monospace;font-size:12px;color:#9db8d2;letter-spacing:.08em}
+.hero h1{font-size:clamp(32px,5.4vw,54px);line-height:1.18;margin:14px 0 18px;font-weight:900;letter-spacing:-.03em}
+.hero h1 mark{background:none;color:var(--hl);box-shadow:inset 0 -3px 0 var(--hl)}
+.hero p{color:#c6d6e6;max-width:34em;margin:0 0 26px}
+.hero p b{color:#fff}
+.cta-row{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;padding:12px 20px;font-weight:700;text-decoration:none;border:2px solid #eaf1f8;min-height:48px}
+.btn.solid{background:var(--hl);border-color:var(--hl);color:#22250f}
+.btn.ghost{color:#eaf1f8}
+.btn:hover{transform:translate(-1px,-1px)}
+.spec-strip{border-top:1px solid rgba(255,255,255,.25);margin-top:38px;padding-top:16px;display:flex;gap:26px;flex-wrap:wrap;font-size:14px;color:#c6d6e6}
+.spec-strip b{color:#fff;display:block;font-size:17px}
+.plan{width:100%;height:auto}
+.plan text{font-family:"IBM Plex Mono",monospace;fill:#9db8d2}
+.plan .wall{stroke:#eaf1f8;stroke-width:3;fill:none}
+.plan .thin{stroke:#7fa3c4;stroke-width:1.2;fill:none}
+.plan .dim{stroke:#f3d34a;stroke-width:1}
+.plan .room{fill:rgba(255,255,255,.04)}
+.plan .note{font-family:"Nanum Pen Script",cursive;fill:#f3d34a;font-size:21px}
+
+/* 섹션 공통 */
+section{padding:64px 0}
+.sec-head{display:flex;align-items:baseline;gap:16px;border-bottom:3px solid var(--ink);padding-bottom:10px;margin-bottom:28px;flex-wrap:wrap}
+.sec-head .no{font-family:"IBM Plex Mono",monospace;color:var(--red);font-weight:600;font-size:14px}
+.sec-head h2{margin:0;font-size:clamp(24px,3.6vw,34px);font-weight:900;letter-spacing:-.02em}
+.sec-head p{margin:0 0 0 auto;color:var(--ink2);font-size:14px;max-width:30em}
+
+/* 견적 표 */
+table{width:100%;border-collapse:collapse;background:var(--paper2)}
+th,td{border:1px solid var(--line);padding:12px 14px;text-align:left;font-size:15px}
+th{background:var(--blue);color:#fff;font-weight:700}
+td.num,th.num{text-align:right;font-family:"IBM Plex Mono",monospace;white-space:nowrap}
+tr td:first-child{font-weight:700}
+.table-note{font-size:13.5px;color:var(--ink2);margin-top:12px}
+.table-note li{margin:3px 0}
+
+/* 계산기 = 견적서 양식 */
+.estimate{background:var(--paper2);border:2px solid var(--ink);box-shadow:6px 6px 0 rgba(28,39,51,.16);padding:28px;position:relative}
+.estimate::before{content:"견 적 서 (예상)";position:absolute;top:-14px;left:22px;background:var(--paper2);padding:0 10px;font-weight:900;letter-spacing:.35em;font-size:15px}
+.est-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.field{margin-bottom:20px}
+.field label{display:block;font-weight:700;font-size:14px;margin-bottom:8px}
+.field .val{font-family:"IBM Plex Mono",monospace;color:var(--red);font-weight:600}
+input[type=range]{width:100%;accent-color:var(--blue);height:40px}
+.radio-row{display:flex;gap:8px;flex-wrap:wrap}
+.radio-row label{border:1.5px solid var(--ink);padding:10px 14px;cursor:pointer;font-weight:500;margin:0;display:inline-flex;align-items:center;gap:7px;min-height:44px}
+.radio-row input{accent-color:var(--red);width:17px;height:17px}
+.radio-row label:has(input:checked){background:var(--ink);color:var(--paper)}
+select{width:100%;padding:10px;border:1.5px solid var(--ink);background:var(--paper2);color:var(--ink)}
+.check{display:flex;gap:10px;align-items:center;cursor:pointer;font-weight:500;padding:8px 0;min-height:44px}
+.check input{width:20px;height:20px;accent-color:var(--red)}
+.est-lines{border-top:2px dashed var(--line);padding-top:14px;font-size:15px}
+.est-lines .row{display:flex;justify-content:space-between;padding:5px 0}
+.est-lines .row span:last-child{font-family:"IBM Plex Mono",monospace}
+.est-total{border-top:3px double var(--ink);margin-top:12px;padding-top:14px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.est-total .sum{font-family:"IBM Plex Mono",monospace;font-size:clamp(20px,3.4vw,28px);font-weight:600;color:var(--red)}
+.stamp{position:absolute;right:22px;bottom:20px;width:74px;height:74px;border:3px solid var(--red);border-radius:50%;color:var(--red);
+ display:flex;align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:13px;line-height:1.25;transform:rotate(-9deg);opacity:.85;pointer-events:none}
+.est-disclaimer{font-size:13px;color:var(--ink2);margin-top:16px;max-width:44em}
+
+/* 공사 일지 */
+.log{background-image:linear-gradient(var(--grid) 1px,transparent 1px);background-size:100% 34px}
+.log-entry{display:grid;grid-template-columns:170px 1fr;gap:26px;padding:28px 0;border-bottom:1px solid var(--line)}
+.log-entry:first-of-type{padding-top:4px}
+.log-meta{font-family:"IBM Plex Mono",monospace;font-size:13.5px;color:var(--ink2);line-height:1.9}
+.log-meta b{color:var(--ink);font-size:15px}
+.log-entry h3{margin:0 0 8px;font-size:20px;font-weight:900}
+.log-entry p{margin:0 0 10px;max-width:46em}
+.log-entry .diary{font-family:"Nanum Pen Script",cursive;font-size:21px;color:var(--blue);line-height:1.5}
+@media(prefers-color-scheme:dark){.log-entry .diary{color:#9db8d2}}
+.done-stamp{display:inline-block;border:2px solid var(--red);color:var(--red);font-weight:900;font-size:12px;padding:1px 8px;transform:rotate(-3deg);margin-left:8px;vertical-align:2px}
+
+/* 일정표 */
+.sched td:first-child{font-family:"IBM Plex Mono",monospace;white-space:nowrap;font-weight:600}
+.bar-cell{min-width:150px}
+.bar{height:14px;background:var(--blue);position:relative}
+.bar.red{background:var(--red)}
+.bar.light{background:#8fb0cf}
+
+/* 계약 방식 */
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+.rule{padding:20px 0;border-bottom:1px solid var(--line)}
+.rule h3{margin:0 0 6px;font-size:17px}
+.rule h3::before{content:"§ ";color:var(--red);font-family:"IBM Plex Mono",monospace}
+.rule p{margin:0;color:var(--ink2);font-size:15px}
+.rule p b{color:var(--ink)}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;padding:16px 4px;list-style:none;display:flex;gap:12px;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"Q";font-family:"IBM Plex Mono",monospace;color:var(--red);font-weight:600}
+summary::after{content:"+";margin-left:auto;font-family:"IBM Plex Mono",monospace;color:var(--ink2)}
+details[open] summary::after{content:"−"}
+details .a{padding:0 4px 18px 30px;color:var(--ink2);max-width:48em}
+details .a b{color:var(--ink)}
+
+/* 상담 신청서 */
+.apply{background:var(--paper2);border:2px solid var(--ink);padding:28px;position:relative}
+.apply::before{content:"상담 신청서";position:absolute;top:-14px;left:22px;background:var(--paper2);padding:0 10px;font-weight:900;letter-spacing:.3em;font-size:15px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.form-grid .full{grid-column:1/-1}
+.form-grid label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+.form-grid input[type=text],.form-grid input[type=tel],.form-grid textarea{width:100%;padding:11px 12px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:inherit}
+.form-grid input:focus,.form-grid textarea:focus{outline:2px solid var(--blue);outline-offset:1px}
+.apply button{background:var(--red);color:#fff;border:none;padding:14px 26px;font-weight:900;cursor:pointer;min-height:50px}
+.apply button:hover{filter:brightness(1.08)}
+#applyResult{display:none;margin-top:20px;border:1.5px dashed var(--ink2);padding:16px;white-space:pre-wrap;font-family:"IBM Plex Mono",monospace;font-size:14px}
+#copyBtn{background:none;color:var(--ink);border:1.5px solid var(--ink);padding:10px 18px;font-weight:700;margin-top:12px;display:none}
+
+footer{border-top:3px solid var(--ink);padding:34px 0 44px;font-size:13.5px;color:var(--ink2)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between}
+footer b{color:var(--ink)}
+
+@media(max-width:760px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:40px}
+  .est-grid,.rules,.form-grid{grid-template-columns:1fr}
+  .log-entry{grid-template-columns:1fr;gap:8px}
+  .sec-head p{margin-left:0}
+  th,td{padding:9px 6px;font-size:12.5px;word-break:keep-all}
+  td.num,th.num{white-space:normal}
+  .bar-cell{display:none}
+  .estimate,.apply{padding:22px 18px}
+  section{padding:48px 0}
+}
+
+/* 실제 업체형 히어로·사례·후기 */
+.hero-photo{position:relative;color:#fff;overflow:hidden;background:#222}
+.hero-photo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,24,32,.78) 0%,rgba(16,24,32,.55) 46%,rgba(16,24,32,.05) 78%)}
+.hero-photo .wrap{position:relative;z-index:1;padding-top:72px;padding-bottom:56px}
+.hero-photo .sheet{font-family:"IBM Plex Mono",monospace;font-size:12px;color:#f3d34a;letter-spacing:.08em}
+.hero-photo h1{font-size:clamp(32px,5.4vw,54px);line-height:1.18;margin:14px 0 18px;font-weight:900;letter-spacing:-.03em;max-width:12em}
+.hero-photo h1 mark{background:none;color:var(--hl);box-shadow:inset 0 -3px 0 var(--hl)}
+.hero-photo p{color:#eef3f8;max-width:34em;margin:0 0 26px}
+.hero-photo p b{color:#fff}
+.hero-photo .spec-strip{border-top:1px solid rgba(255,255,255,.4)}
+.trust{background:var(--blue2);color:#eaf1f8}
+.trust .wrap{display:flex;gap:14px 34px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px;font-size:14px}
+.trust b{color:var(--hl)}
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.case{border:1px solid var(--line);background:var(--paper2)}
+.case img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.case .body{padding:16px 18px 18px}
+.case h3{margin:0 0 6px;font-size:17px}
+.case .meta{font-size:13.5px;color:var(--ink2);line-height:1.7}
+.case .price{font-family:"IBM Plex Mono",monospace;font-weight:600;color:var(--red);margin-top:8px}
+.design-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.design-box{background:var(--blue2);padding:22px}
+.design-box .plan{width:100%}
+.materials-img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border:1px solid var(--line)}
+.steps{margin:18px 0 0;padding:0;list-style:none}
+.steps li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.steps b{font-family:"IBM Plex Mono",monospace;color:var(--red);margin-right:10px}
+.review-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.review{border:1px solid var(--line);background:var(--paper2);padding:20px 22px}
+.review .stars{color:#d99a16;letter-spacing:2px}
+.review p{margin:8px 0 12px}
+.review .who{font-size:13.5px;color:var(--ink2)}
+.est-cta{display:inline-flex;margin-top:16px;background:var(--red);color:#fff;padding:12px 20px;font-weight:900;text-decoration:none;min-height:48px;align-items:center}
+@media(max-width:760px){.case-grid,.review-grid,.design-grid{grid-template-columns:1fr}.hero-photo .wrap{padding-top:44px}}
+.site-fig{margin:0 0 8px;border:1px solid var(--line);background:var(--paper2);padding:10px 10px 0}
+.site-fig img{width:100%;aspect-ratio:16/8.2;object-fit:cover;object-position:50% 42%;display:block}
+.site-fig figcaption{display:flex;gap:8px 18px;flex-wrap:wrap;padding:11px 4px 12px;font-size:13.5px;color:var(--ink2)}
+.site-fig figcaption b{color:var(--ink);font-family:"IBM Plex Mono",monospace;font-weight:600}
+@media(max-width:760px){.site-fig img{aspect-ratio:4/3}}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <div class="logo">도면<span>대로</span> 인테리어</div>
+    <span class="demo-tag">가상 업체 데모</span>
+    <nav>
+      <a href="#cases">시공사례</a>
+      <a href="#price">견적 범위</a>
+      <a href="#calc">견적 계산</a>
+      <a href="#log">공사 일지</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="#apply">상담 신청</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero-photo">
+  <img src="img/01.webp" alt="리모델링을 마친 32평 아파트 거실과 주방, 우드 바닥과 오전 자연광">
+  <div class="wrap">
+    <div class="sheet">마포구 연남동 · 주거 인테리어 전문</div>
+    <h1>견적서에 없는 돈은<br><mark>받지 않습니다.</mark></h1>
+    <p>목수 14년, 대표가 직접 현장에 들어갑니다. 계약 전에 <b>도면과 자재 목록을 확정</b>하고, 추가금이 생길 수 있는 조건은 계약서에 먼저 적습니다. 32평 전체 리모델링 기준 <b>3,800만 원부터</b>, 공사 기간은 평일 18~21일입니다.</p>
+    <div class="cta-row">
+      <a class="btn solid" href="#calc">연락처 없이 30초 견적 계산</a>
+      <a class="btn ghost" href="#apply">무료 실측·상담 신청</a>
+      <a class="btn ghost" href="tel:02-000-0000">전화 02-000-0000</a>
+    </div>
+    <div class="spec-strip">
+      <div><b>동시 진행 2현장</b>그 이상은 받지 않습니다</div>
+      <div><b>하자보수 2년</b>접수 후 3일 내 방문</div>
+      <div><b>실측·견적 무료</b>견적서는 가져가셔도 됩니다</div>
+    </div>
+  </div>
+</div>
+<div class="trust"><div class="wrap">
+  <span><b>실내건축공사업 면허</b> 보유 업체 (데모 표기)</span>
+  <span><b>하자보증 2년</b> · 자재 결함은 제조사 보증</span>
+  <span><b>A/S</b> 접수 후 3일 안에 방문 일정 확정</span>
+  <span><b>추가금 조건</b> 계약서에 사전 명시</span>
+</div></div>
+
+<section id="cases">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">A-00</span><h2>시공사례</h2><p>단지명·금액·기간은 데모용 가상 사례입니다. 실제 업체라면 준공 사진과 함께 이렇게 공개합니다.</p></div>
+    <div class="case-grid">
+      <article class="case"><img src="img/01.webp" alt="망원동 32평 거실 완공 사진"><div class="body"><h3>망원 한강타운(가상) 32평</h3><div class="meta">전체 리모델링 · 샷시 유지, 단열 보강<br>평일 18일</div><div class="price">총액 4,120만 원</div></div></article>
+      <article class="case"><img src="img/02.webp" alt="연남동 24평 주방 완공 사진" style="object-position:30% 50%"><div class="body"><h3>연남 숲길빌라(가상) 24평</h3><div class="meta">주방·욕실 부분 공사<br>평일 12일</div><div class="price">총액 1,860만 원</div></div></article>
+      <article class="case"><img src="img/03.webp" alt="응암동 24평 욕실 완공 사진"><div class="body"><h3>응암 백련아파트(가상) 24평</h3><div class="meta">전체 리모델링 · 인력 운반 포함<br>평일 15일</div><div class="price">총액 3,340만 원</div></div></article>
+      <article class="case"><img src="img/02.webp" alt="합정동 45평 주방 완공 사진" style="object-position:75% 50%"><div class="body"><h3>합정 리버뷰(가상) 45평</h3><div class="meta">주방 구조 변경 · 대면형 아일랜드<br>평일 20일</div><div class="price">총액 5,980만 원</div></div></article>
+      <article class="case"><img src="img/01.webp" alt="성산동 34평 거실 완공 사진" style="object-position:70% 50%"><div class="body"><h3>성산 월드타운(가상) 34평</h3><div class="meta">전체 리모델링 · 발코니 확장<br>평일 21일</div><div class="price">총액 4,760만 원</div></div></article>
+      <article class="case"><img src="img/03.webp" alt="연희동 단독주택 욕실 완공 사진" style="object-position:30% 50%"><div class="body"><h3>연희동 단독주택(가상) 45평</h3><div class="meta">욕실 2곳 · 도배·장판<br>평일 10일</div><div class="price">총액 1,980만 원</div></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="price">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">A-01</span><h2>평형별 견적 범위</h2>
+      <p>전화 상담에서 먼저 말씀드리는 숫자입니다. 실측 후 항목별 견적서로 확정됩니다.</p>
+    </div>
+    <table>
+      <thead><tr><th>평형</th><th class="num">도배·장판만</th><th class="num">부분 공사<br><small>(욕실 1 + 주방)</small></th><th class="num">전체 리모델링</th><th class="num">공사 기간</th></tr></thead>
+      <tbody>
+        <tr><td>24평</td><td class="num">280만~</td><td class="num">1,450만~1,900만</td><td class="num">2,900만~3,600만</td><td class="num">14~17일</td></tr>
+        <tr><td>32평</td><td class="num">360만~</td><td class="num">1,800만~2,400만</td><td class="num">3,800만~4,600만</td><td class="num">18~21일</td></tr>
+        <tr><td>45평</td><td class="num">510만~</td><td class="num">2,600만~3,400만</td><td class="num">5,400만~6,800만</td><td class="num">24~30일</td></tr>
+      </tbody>
+    </table>
+    <ul class="table-note">
+      <li>기준 자재: 실크벽지, 강마루, 대림·아메리칸스탠다드 도기, 한샘·리바트 중급 싱크대. 자재를 올리면 그만큼만 오릅니다.</li>
+      <li>샷시 전체 교체는 별도입니다. 32평 기준 650만~900만 원이 추가됩니다.</li>
+      <li>엘리베이터 없는 4층 이상, 사다리차 사용이 안 되는 현장은 운반비가 붙을 수 있어 실측 때 먼저 말씀드립니다.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="calc" style="padding-top:8px">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">A-02</span><h2>예상 견적 계산</h2>
+      <p>연락처 없이 30초면 됩니다. 조건을 고르면 항목별로 나눠 보여드립니다.</p>
+    </div>
+    <div class="estimate">
+      <div class="est-grid">
+        <div>
+          <div class="field">
+            <label for="pyeong">전용 면적 <span class="val" id="pyeongVal">32평</span></label>
+            <input type="range" id="pyeong" min="15" max="60" value="32" step="1">
+          </div>
+          <div class="field">
+            <label>공사 범위</label>
+            <div class="radio-row" id="scopeRow">
+              <label><input type="radio" name="scope" value="paper"> 도배·장판만</label>
+              <label><input type="radio" name="scope" value="partial"> 부분 공사</label>
+              <label><input type="radio" name="scope" value="full" checked> 전체 리모델링</label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="bath">욕실 개수</label>
+            <select id="bath">
+              <option value="0">욕실 공사 없음</option>
+              <option value="1" selected>1곳</option>
+              <option value="2">2곳</option>
+            </select>
+          </div>
+          <label class="check"><input type="checkbox" id="sash"> 샷시 전체 교체 포함</label>
+          <label class="check"><input type="checkbox" id="expand"> 발코니 확장 포함</label>
+        </div>
+        <div>
+          <div class="est-lines" id="estLines"></div>
+          <div class="est-total">
+            <span>예상 범위 (부가세 포함)</span>
+            <span class="sum" id="estSum">—</span>
+          </div>
+          <a class="est-cta" href="#apply">이 조건으로 무료 실측 상담 신청하기</a>
+          <p class="est-disclaimer">자재 등급은 중급 기준입니다. 철거 후 배관·전기 상태에 따라 달라질 수 있으며, 그 경우에도 사진과 비용을 먼저 보여드리고 동의 후 진행합니다.</p>
+        </div>
+      </div>
+      <div class="stamp">실측 후<br>확정</div>
+    </div>
+  </div>
+</section>
+
+<section id="log" class="log">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">A-03</span><h2>공사 일지</h2>
+      <p>끝난 현장을 기간·범위·총액까지 그대로 적습니다. 잘된 얘기만 골라 쓰지 않습니다.</p>
+    </div>
+
+    <figure class="site-fig">
+      <img src="img/04.webp" alt="아파트 거실에서 작업자 두 명이 뒷모습으로 도배와 목공 작업을 하는 공사 현장, 발코니 창에서 먼지 낀 자연광이 들어온다" loading="lazy">
+      <figcaption><b>현장 기록</b><span>도배·목공 공정 중 — 바닥은 보양재로 덮고, 공정별 사진을 그날 공유합니다.</span></figcaption>
+    </figure>
+
+    <article class="log-entry">
+      <div class="log-meta"><b>2026.11.03 ~ 11.26</b><br>마포구 망원동<br>32평 아파트 · 평일 18일<br>총액 4,120만 원</div>
+      <div>
+        <h3>욕실 배관에서 새는 물, 철거 첫날 발견<span class="done-stamp">준공</span></h3>
+        <p>전체 리모델링, 샷시는 유지하고 단열만 보강했습니다. 철거 첫날 욕실 배관 이음부에서 미세 누수를 발견해 아래층 천장까지 확인했고, 배관 교체 비용 38만 원을 사진과 함께 먼저 알려드린 뒤 진행했습니다. 이 현장의 추가금은 이 38만 원이 전부였습니다.</p>
+        <p class="diary">3일차 — 안방 붙박이장 뒤 곰팡이. 단열재 다시 깔고 방습 처리. 입주 후에도 냄새 안 나게.</p>
+      </div>
+    </article>
+
+    <article class="log-entry">
+      <div class="log-meta"><b>2026.09.14 ~ 10.07</b><br>은평구 응암동<br>24평 아파트 · 평일 15일<br>총액 3,340만 원</div>
+      <div>
+        <h3>엘리베이터 없는 5층, 운반비부터 계약서에<span class="done-stamp">준공</span></h3>
+        <p>사다리차가 닿지 않는 골목이라 자재를 인력으로 올렸습니다. 운반비 90만 원을 견적서에 별도 항목으로 적고 시작했고, 공사 중 추가 청구는 없었습니다. 주방은 싱크대 위치를 옮기지 않아 배관 공사비를 아꼈습니다.</p>
+        <p class="diary">7일차 — 타일 양중 완료. 이웃분들께 소음 안내문 다시 붙임. 오후 5시 이후 해머 금지 지킴.</p>
+      </div>
+    </article>
+
+    <article class="log-entry">
+      <div class="log-meta"><b>2026.07.06 ~ 07.17</b><br>서대문구 연희동<br>45평 단독주택 · 평일 10일<br>총액 1,980만 원</div>
+      <div>
+        <h3>전체를 뜯지 않고, 욕실 2곳과 도배만<span class="done-stamp">준공</span></h3>
+        <p>예산이 정해져 있어 우선순위를 같이 정했습니다. 누수 위험이 있던 욕실 2곳과 도배·장판을 먼저 하고, 주방은 내년으로 미뤘습니다. 안 해도 되는 공사는 안 해도 된다고 말씀드리는 게 저희 방식입니다.</p>
+        <p class="diary">마지막 날 — 실리콘 마감 다시 확인. 주인분이 직접 보시고 서명. 하자 접수 방법 종이로 드림.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="design" style="padding-top:8px">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">A-03-1</span><h2>설계·자재 확정 과정</h2><p>계약 전에 도면과 자재 샘플을 실물로 확인합니다. 이 단계가 끝나야 금액이 고정됩니다.</p></div>
+    <div class="design-grid">
+      <div class="design-box"><svg class="plan" viewBox="0 0 460 380" role="img" aria-label="32평 아파트 평면도 도면">
+      <rect class="room" x="60" y="50" width="340" height="280"/>
+      <rect class="wall" x="60" y="50" width="340" height="280"/>
+      <path class="thin" d="M60 190 H210 M210 50 V190 M210 250 H400 M300 250 V330 M130 190 V330"/>
+      <path class="thin" d="M90 80 h90 v60 h-90 z M320 80 h55 v45 h-55 z M85 275 h40 v35 h-40 z"/>
+      <path class="thin" d="M210 190 a42 42 0 0 1 42 42 M300 250 a36 36 0 0 0 -36 36"/>
+      <text x="105" y="145" font-size="15" fill="#eaf1f8">안방</text>
+      <text x="228" y="125" font-size="15" fill="#eaf1f8">거실</text>
+      <text x="322" y="215" font-size="15" fill="#eaf1f8">주방</text>
+      <text x="150" y="300" font-size="14" fill="#eaf1f8">작은방</text>
+      <text x="228" y="300" font-size="14" fill="#eaf1f8">욕실</text>
+      <text x="78" y="72" font-size="11">붙박이장 철거</text>
+      <!-- 치수선 -->
+      <path class="dim" d="M60 28 H400 M60 20 V36 M400 20 V36"/>
+      <text x="205" y="22" font-size="13" fill="#f3d34a">10,240</text>
+      <path class="dim" d="M34 50 V330 M26 50 H42 M26 330 H42"/>
+      <text x="8" y="195" font-size="13" fill="#f3d34a" transform="rotate(-90 14 190)">8,610</text>
+      <text class="note" x="222" y="168">샷시 유지, 단열 보강</text>
+      <text class="note" x="86" y="252">여기 곰팡이 확인!</text>
+    </svg></div>
+      <div>
+        <img class="materials-img" src="img/05.webp" alt="바닥재·벽지·타일 자재 샘플을 펼쳐 놓은 작업대">
+        <ol class="steps">
+          <li><b>01</b>전화 상담 — 평형·범위·예산 먼저 확인</li>
+          <li><b>02</b>무료 실측 — 배관·전기·단열 상태 점검</li>
+          <li><b>03</b>도면·자재 확정 — 샘플 실물로 고르고 견적서에 자재명 명시</li>
+          <li><b>04</b>계약 — 추가금 조건과 공정 일정표 첨부</li>
+          <li><b>05</b>시공·준공 — 공정별 사진 공유, 함께 걸으며 하자 점검</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="schedule">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">A-04</span><h2>표준 공사 일정표</h2>
+      <p>32평 전체 리모델링 평일 20일 기준입니다(현장 조건에 따라 18~21일). 계약 시 우리 집 일정표로 다시 그려 드립니다.</p>
+    </div>
+    <table class="sched">
+      <thead><tr><th>일차</th><th>공정</th><th class="bar-cell">진행</th><th>확인할 것</th></tr></thead>
+      <tbody>
+        <tr><td>1~2일</td><td>철거·폐기물 반출</td><td class="bar-cell"><div class="bar red" style="width:16%;margin-left:0"></div></td><td>배관·전기 상태 사진 공유</td></tr>
+        <tr><td>3~5일</td><td>설비·전기·단열</td><td class="bar-cell"><div class="bar" style="width:22%;margin-left:14%"></div></td><td>콘센트 위치 최종 확정</td></tr>
+        <tr><td>6~9일</td><td>목공·욕실 방수/타일</td><td class="bar-cell"><div class="bar" style="width:28%;margin-left:34%"></div></td><td>방수 담수 테스트 결과</td></tr>
+        <tr><td>11~15일</td><td>도배·바닥·주방 설치</td><td class="bar-cell"><div class="bar light" style="width:28%;margin-left:58%"></div></td><td>자재 실물과 견적서 대조</td></tr>
+        <tr><td>16~18일</td><td>조명·도기·가구 설치</td><td class="bar-cell"><div class="bar light" style="width:20%;margin-left:78%"></div></td><td>수평·마감 상태 점검</td></tr>
+        <tr><td>19~20일</td><td>청소·하자 점검·인수인계</td><td class="bar-cell"><div class="bar red" style="width:14%;margin-left:86%"></div></td><td>함께 걸으며 체크리스트 서명</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="rules" style="padding-top:8px">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">A-05</span><h2>계약할 때 지키는 것</h2>
+    </div>
+    <div class="rules">
+      <div class="rule"><h3>추가금 조건을 먼저 적습니다</h3><p>철거 후 발견되는 배관·전기 노후처럼 <b>계약 전 확인이 불가능한 경우</b>에만 추가금이 생길 수 있고, 그 조건을 계약서에 명시합니다.</p></div>
+      <div class="rule"><h3>자재는 실물로 확인합니다</h3><p>견적서의 자재명과 실제 들어오는 자재가 같은지, <b>포장 라벨 사진</b>으로 공유합니다. 등급을 몰래 낮추지 않습니다.</p></div>
+      <div class="rule"><h3>돈은 공정 따라 나눠 받습니다</h3><p>계약금 30%, 목공 완료 후 40%, <b>준공 확인 후 30%</b>. 공사가 끝나기 전에 전액을 받지 않습니다.</p></div>
+      <div class="rule"><h3>동시에 두 현장까지만</h3><p>대표가 직접 들어가기 때문에 <b>동시 진행은 2곳</b>이 한계입니다. 일정이 안 맞으면 솔직히 말씀드립니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" style="padding-top:8px">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">A-05-1</span><h2>고객 후기</h2><p>데모용 가상 후기입니다. 실제 업체라면 준공 후 받은 후기를 그대로 올립니다.</p></div>
+    <div class="review-grid">
+      <article class="review"><div class="stars" aria-label="별점 5점">★★★★★</div><p>철거 후 배관 누수를 사진으로 먼저 보여주고 비용을 알려줘서 불안하지 않았습니다. 추가금은 그 38만 원이 전부였어요.</p><div class="who">망원동 32평 · 전체 리모델링</div></article>
+      <article class="review"><div class="stars" aria-label="별점 5점">★★★★★</div><p>엘리베이터 없는 5층이라 운반비가 걱정됐는데, 견적서에 처음부터 적혀 있어서 공사 중 말이 바뀌지 않았습니다.</p><div class="who">응암동 24평 · 전체 리모델링</div></article>
+      <article class="review"><div class="stars" aria-label="별점 4점">★★★★☆</div><p>일정이 이틀 밀렸지만 그날 바로 연락이 왔고, 입주 날짜는 지켰습니다. 자재 포장 라벨 사진을 보내주는 게 좋았어요.</p><div class="who">합정동 45평 · 주방 구조 변경</div></article>
+      <article class="review"><div class="stars" aria-label="별점 5점">★★★★★</div><p>예산이 정해져 있어 주방은 내년에 하자고 먼저 제안해 주셨습니다. 안 해도 되는 공사를 안 권하는 게 신뢰가 갔어요.</p><div class="who">연희동 45평 · 욕실·도배</div></article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">A-06</span><h2>자주 묻는 질문</h2>
+      <p>전화 상담에서 가장 많이 받는 질문들입니다.</p>
+    </div>
+    <details><summary>32평 아파트 전체 리모델링 비용은 얼마인가요?</summary><div class="a">욕실 1곳, 샷시 교체를 제외한 전체 리모델링 기준 <b>3,800만~4,600만 원</b>입니다. 자재 등급과 철거 범위에 따라 달라지며, 실측 후 항목별 견적서로 확정합니다.</div></details>
+    <details><summary>공사 중 추가금이 발생하는 경우는 언제인가요?</summary><div class="a">철거 후 발견되는 배관·전기 노후처럼 계약 전 확인이 불가능한 경우뿐입니다. 발생 시 <b>사진과 비용을 먼저 보여드리고</b>, 동의 없이는 진행하지 않습니다.</div></details>
+    <details><summary>공사 기간은 얼마나 걸리나요?</summary><div class="a">32평 전체 리모델링 기준 <b>평일 18~21일</b>입니다. 계약 시 공정별 일정표를 드리고, 지연 사유가 생기면 그날 바로 알려드립니다.</div></details>
+    <details><summary>살면서 공사할 수 있나요?</summary><div class="a">도배·장판 같은 부분 공사는 가능하지만, 욕실과 주방이 포함되면 거주 중 공사를 권하지 않습니다. 먼지와 단수 일정 때문입니다.</div></details>
+    <details><summary>하자보수는 어떻게 되나요?</summary><div class="a">시공 하자는 준공 후 <b>2년간 무상 보수</b>합니다. 자재 자체 결함은 제조사 보증 기간을 따르며, 접수 후 3일 안에 방문 일정을 잡습니다.</div></details>
+    <details><summary>상담과 실측은 무료인가요?</summary><div class="a">전화 상담과 첫 실측, 항목별 견적서 작성까지 무료입니다. 계약하지 않으셔도 <b>견적서는 그대로 가져가셔도</b> 됩니다.</div></details>
+  </div>
+</section>
+
+<section id="apply" style="padding-top:8px">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">A-07</span><h2>상담 신청</h2>
+      <p>월~토 09:00~19:00 · 서울 마포구 연남로 00길 00, 1층 · 02-000-0000</p>
+    </div>
+    <form class="apply" id="applyForm">
+      <div class="form-grid">
+        <div><label for="fName">성함</label><input type="text" id="fName" placeholder="홍길동" required></div>
+        <div><label for="fTel">연락처</label><input type="tel" id="fTel" placeholder="010-0000-0000" required></div>
+        <div><label for="fArea">집 위치와 평형</label><input type="text" id="fArea" placeholder="예: 마포구 망원동, 32평 아파트"></div>
+        <div><label for="fWhen">희망 공사 시기</label><input type="text" id="fWhen" placeholder="예: 내년 2월 입주 전"></div>
+        <div class="full"><label for="fMemo">하고 싶은 공사</label><textarea id="fMemo" rows="3" placeholder="예: 욕실 1곳과 주방, 도배·장판. 샷시는 그대로 두고 싶어요."></textarea></div>
+      </div>
+      <p style="margin:20px 0 0"><button type="submit">신청 내용 정리하기</button></p>
+      <div id="applyResult" role="status"></div>
+      <button type="button" id="copyBtn">신청 내용 복사하기</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>도면대로 인테리어</b> · 대표 김도현 · 서울 마포구 연남로 00길 00, 1층 · 02-000-0000<br>월~토 09:00~19:00 (일요일 휴무, 현장 일정에 따라 변동)</div>
+    <div>이 페이지는 포트폴리오용 <b>가상 업체 데모</b>입니다.<br>업체명·연락처·시공 사례·금액은 예시 정보입니다.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var pyeong=document.getElementById('pyeong'), pyeongVal=document.getElementById('pyeongVal');
+  var bath=document.getElementById('bath'), sash=document.getElementById('sash'), expand=document.getElementById('expand');
+  var lines=document.getElementById('estLines'), sum=document.getElementById('estSum');
+  function man(n){return Math.round(n).toLocaleString('ko-KR')+'만 원';}
+  function calc(){
+    var p=+pyeong.value; pyeongVal.textContent=p+'평';
+    var scope=document.querySelector('input[name=scope]:checked').value;
+    var items=[];
+    if(scope==='paper'){
+      items.push(['도배·장판 (실크벽지·장판)', p*11]);
+      items.push(['걸레받이·문틀 도장', 45]);
+    }else if(scope==='partial'){
+      items.push(['철거·폐기물', p*4.5]);
+      items.push(['주방 싱크대·타일', 620]);
+      items.push(['도배·바닥 마감', p*16]);
+      items.push(['조명·전기 부분 교체', 180]);
+    }else{
+      items.push(['철거·폐기물', p*6]);
+      items.push(['설비·전기·단열', p*16]);
+      items.push(['목공 (문·붙박이·몰딩)', p*26]);
+      items.push(['주방 싱크대·타일', 780]);
+      items.push(['도배·강마루 마감', p*28]);
+      items.push(['조명·스위치·콘센트', 260]);
+    }
+    var b=+bath.value;
+    if(b>0 && scope!=='paper') items.push(['욕실 공사 '+b+'곳 (방수·타일·도기)', b*460]);
+    if(sash.checked) items.push(['샷시 전체 교체', p*24]);
+    if(expand.checked) items.push(['발코니 확장 (단열·바닥)', 380]);
+    var total=items.reduce(function(s,i){return s+i[1];},0);
+    lines.innerHTML=items.map(function(i){
+      return '<div class="row"><span>'+i[0]+'</span><span>'+man(i[1])+'</span></div>';
+    }).join('');
+    sum.textContent=man(total*0.97)+' ~ '+man(total*1.17);
+  }
+  [pyeong,bath,sash,expand].forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc);});
+  document.querySelectorAll('input[name=scope]').forEach(function(el){el.addEventListener('change',calc);});
+  calc();
+
+  var form=document.getElementById('applyForm'), result=document.getElementById('applyResult'), copyBtn=document.getElementById('copyBtn');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var text='[상담 신청] 도면대로 인테리어\n'
+      +'성함: '+document.getElementById('fName').value+'\n'
+      +'연락처: '+document.getElementById('fTel').value+'\n'
+      +'집 위치·평형: '+(document.getElementById('fArea').value||'-')+'\n'
+      +'희망 시기: '+(document.getElementById('fWhen').value||'-')+'\n'
+      +'하고 싶은 공사: '+(document.getElementById('fMemo').value||'-');
+    result.textContent=text; result.style.display='block';
+    copyBtn.style.display='inline-block'; copyBtn.textContent='신청 내용 복사하기';
+    result.scrollIntoView({behavior:'smooth',block:'nearest'});
+  });
+  copyBtn.addEventListener('click',function(){
+    if(navigator.clipboard){navigator.clipboard.writeText(result.textContent).then(function(){copyBtn.textContent='복사됐습니다';});}
+  });
+})();
+</script>
+</body>
+</html>
