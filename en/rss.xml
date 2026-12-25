@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WEDOAX Insight</title>
+    <link>https://wedoax.com/en/insight.html</link>
+    <atom:link href="https://wedoax.com/en/rss.xml" rel="self" type="application/rss+xml"/>
+    <description>We read AI news, announcements and research reports and review them through a human-centered AX lens, covering what to learn and how to apply it. The newest posts appear at the top.</description>
+    <language>en</language>
+    <item>
+      <title>A Smarter Claude with Tighter Safeguards: Reviewing the Opus 5.6 and Sonnet 5.6 Launch</title>
+      <link>https://wedoax.com/en/insight/claude-opus-5-6-sonnet-5-6.html</link>
+      <guid isPermaLink="true">https://wedoax.com/en/insight/claude-opus-5-6-sonnet-5-6.html</guid>
+      <description>Our summary of Anthropic's Claude Opus 5.6 and Sonnet 5.6 launch, read through a human-centered AX lens: what improved, real task comparisons, new safeguards, honesty results, and six steps for your company.</description>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>Talk and Your Computer Moves: OpenAI's Skydive Launch and the Eight Days After</title>
+      <link>https://wedoax.com/en/insight/openai-skydive.html</link>
+      <guid isPermaLink="true">https://wedoax.com/en/insight/openai-skydive.html</guid>
+      <description>A summary and analysis of OpenAI’s Skydive announcement: how it works and how to use it, why the launch matters, its market impact, the wave of similar services and open-source clones in the eight days after launch, and six steps for your company.</description>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>What We Can Learn from a Company Where 43,000 Agents Work Together</title>
+      <link>https://wedoax.com/en/insight/scaling-agents.html</link>
+      <guid isPermaLink="true">https://wedoax.com/en/insight/scaling-agents.html</guid>
+      <description>Our review of the Anthropic Institute report “Evidence from scaling agents at Anthropic”, with human-centered AX lessons: the team scaling factor, bottlenecks, review structure and six steps to apply it.</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+  </channel>
+</rss>

@@ -44,6 +44,10 @@ Q1 무엇을 없앨까 → Q2 무엇을 AI에 맡길까 → Q3 무엇을 사람�
 - [홈](https://wedoax.com/): 고객 대상, 문제 정의, 다섯 가지 질문, 서비스, 진행 방식, AIDX 9-Cell
 - [About](https://wedoax.com/about.html): AIDX Modeling 근본 정의 5가지, 다섯 가지 질문, 서비스 상세, 단계별 산출물, 일하는 원칙
 - [FAQ](https://wedoax.com/faq.html): AX 컨설팅·기간·성과 검증·데이터 관리·AI 기본법·기밀 관리·AI-EO 등 자주 묻는 질문
+- [Insight](https://wedoax.com/insight.html): AI 뉴스와 발표 자료, 리서치 리포트를 사람 중심 AX 관점에서 리뷰하는 글 모음 (RSS: https://wedoax.com/rss.xml)
+  - [더 똑똑해진 Claude, 더 촘촘해진 안전장치: Opus 5.6 · Sonnet 5.6 발표 리뷰](https://wedoax.com/insight/claude-opus-5-6-sonnet-5-6.html)
+  - [말하면 컴퓨터가 움직인다: OpenAI Skydive 출시와 그 뒤 8일](https://wedoax.com/insight/openai-skydive.html)
+  - [에이전트 4만 3천 개가 함께 일하는 회사에서 배울 것](https://wedoax.com/insight/scaling-agents.html)
 - [Work](https://wedoax.com/work.html): 프로젝트 사례 (현재 6건은 모두 가상 시나리오이며 실제 고객 사례가 아닙니다)
 - [Glocalisation](https://wedoax.com/glocalisation.html): 글로벌 기업·투자자와 한국 기업의 공동 개발·공동 진출 모델
 - [Contact](https://wedoax.com/contact.html): 프로젝트 문의
@@ -53,6 +57,7 @@ Q1 무엇을 없앨까 → Q2 무엇을 AI에 맡길까 → Q3 무엇을 사람�
 - [Home](https://wedoax.com/en/)
 - [About](https://wedoax.com/en/about.html)
 - [FAQ](https://wedoax.com/en/faq.html)
+- [Insight](https://wedoax.com/en/insight.html) (RSS: https://wedoax.com/en/rss.xml)
 - [Work (illustrative cases)](https://wedoax.com/en/work.html)
 - [Glocalisation](https://wedoax.com/en/glocalisation.html)
 - [Start a Project](https://wedoax.com/en/contact.html)

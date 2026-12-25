@@ -1,7 +1,14 @@
-# wedoax.com
+# WEDOAX (위두에이엑스) · AIDX Modeling Studio
 
-위두에이엑스(WEDOAX) · AIDX Modeling Studio 공식 웹사이트.
-인공지능 전환(AX) 컨설팅과 구축·외주 대행을 소개하는 정적 웹사이트입니다.
+**공식 웹사이트: https://wedoax.com** (영어: https://wedoax.com/en/)
+
+WEDOAX(위두에이엑스)는 AIDX Modeling Studio라는 브랜드로 일하는 인공지능 전환(AX) 컨설팅·구축 스튜디오입니다. AI가 맡을 일과 사람이 책임질 일을 나눠 중소기업·스타트업·개인사업자의 일하는 방식을 다시 설계·구축하고, 그 성과를 도입 전 기준선과 비교해 고객과 함께 검증합니다. 회사와 서비스 소개는 [About](https://wedoax.com/about.html), 자주 묻는 질문은 [FAQ](https://wedoax.com/faq.html), 문의는 [프로젝트 문의](https://wedoax.com/contact.html)에서 볼 수 있습니다.
+
+WEDOAX is an AI transformation (AX) consulting and build studio in Korea, operating as AIDX Modeling Studio. Official website: https://wedoax.com/en/
+
+---
+
+이 저장소는 위 공식 웹사이트의 소스 코드입니다.
 
 - 언어: 한국어(원본, 루트 `*.html`) / 영어(번역본, `en/*.html`) — 헤더 오른쪽 언어 선택 메뉴로 같은 페이지의 다른 언어판으로 이동
 - 페이지: 홈 · About · Work · Insight · FAQ · 프로젝트 문의

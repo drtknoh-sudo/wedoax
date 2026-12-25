@@ -201,6 +201,10 @@ CNAME             GitHub Pages 커스텀 도메인 (Hostinger에서는 미사용
 - `llms.txt`: AI 엔진용 회사·서비스 요약(한국어 위주, 영어 링크 포함). 서비스·진행 방식·대상 문구를 바꾸면 이 파일도 함께 고친다. 사이트에 없는 사실은 넣지 않는다.
 - 모든 페이지 `<head>`: `rel="canonical"`(= og:url) + `hreflang="x-default"`(한국어판). 새 페이지에도 넣는다. 사례 상세는 gen.js 템플릿에 반영되어 있다.
 - JSON-LD: 홈(Organization + WebSite), FAQ(FAQPage — **FAQ 문답을 바꾸면 JSON-LD의 같은 문답도 함께 고친다**, 자리표시자 `[ ]`는 넣지 않음), About(AboutPage), Contact(ContactPage), Work·Insight(CollectionPage), Glocalisation(WebPage). 한·영 모두.
+- RSS (2026-12-25): `rss.xml`(한국어), `en/rss.xml`(영어). 네이버·다음 제출용. **Insight 글을 추가하면 두 파일 맨 위에 `<item>`을 넣고** `llms.txt`의 Insight 목록도 함께 고친다. 모든 페이지 `<head>`에 RSS 링크가 있다.
+- 공유 이미지 (2026-12-25): 전용 이미지가 없는 페이지는 `og:image`로 `assets/img/og-default.png`(1200x630, 검정 바탕에 흰 공식 로고)를 쓴다. 새 페이지에는 `og:description`, `og:image`를 꼭 넣는다.
+- IndexNow (2026-12-25): 루트의 `b86118a94f9320ac1ef98af40c6841ba.txt`가 인증 키 파일이다(공개용이라 비밀이 아님, 지우지 않는다). 새 글을 올린 뒤 `https://api.indexnow.org/indexnow`에 바뀐 주소를 보내면 네이버·빙 등에 함께 전달된다.
+- 네이버 소유확인 메타태그(`index.html`의 `naver-site-verification`)는 지우지 않는다.
 - 푸터 자리표시자(대표자명·사업자등록번호)가 채워지면 Organization JSON-LD에 `founder`, `taxID` 등을 추가할 수 있다.
 
 ## Work 가상 사례 (2026-12-13)

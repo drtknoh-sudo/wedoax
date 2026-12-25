@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WEDOAX(위두에이엑스) Insight</title>
+    <link>https://wedoax.com/insight.html</link>
+    <atom:link href="https://wedoax.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <description>인공지능 관련 뉴스와 발표 자료, 리서치 리포트를 읽고 사람 중심 AX 관점에서 리뷰합니다. 무엇을 배우고 어떻게 활용할지까지 함께 정리하며, 가장 최근 글이 맨 위에 옵니다.</description>
+    <language>ko</language>
+    <item>
+      <title>더 똑똑해진 Claude, 더 촘촘해진 안전장치: Opus 5.6 · Sonnet 5.6 발표 리뷰</title>
+      <link>https://wedoax.com/insight/claude-opus-5-6-sonnet-5-6.html</link>
+      <guid isPermaLink="true">https://wedoax.com/insight/claude-opus-5-6-sonnet-5-6.html</guid>
+      <description>Anthropic의 Claude Opus 5.6 · Sonnet 5.6 발표 한국어 정리와 사람 중심 AX 관점의 인사이트: 성능 변화, 실제 작업 비교, 새 안전장치, 정직성 평가, 우리 회사 적용 6단계.</description>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>말하면 컴퓨터가 움직인다: OpenAI Skydive 출시와 그 뒤 8일</title>
+      <link>https://wedoax.com/insight/openai-skydive.html</link>
+      <guid isPermaLink="true">https://wedoax.com/insight/openai-skydive.html</guid>
+      <description>OpenAI Skydive 발표 정리와 분석: 작동 방식과 사용법, 출시의 의의, 시장에 미치는 영향, 출시 뒤 8일 동안 쏟아진 유사 서비스와 오픈소스 복제품, 그리고 우리 회사 적용 6단계.</description>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>에이전트 4만 3천 개가 함께 일하는 회사에서 배울 것</title>
+      <link>https://wedoax.com/insight/scaling-agents.html</link>
+      <guid isPermaLink="true">https://wedoax.com/insight/scaling-agents.html</guid>
+      <description>Anthropic Institute 보고서 「Evidence from scaling agents at Anthropic」 한국어 정리와 사람 중심 AX 관점의 인사이트: 팀 확장 계수, 병목, 검토 구조, 적용 6단계.</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+  </channel>
+</rss>
